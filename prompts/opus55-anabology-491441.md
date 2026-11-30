@@ -1,12 +1,14 @@
 # Music led progress montage
 
+<img src="../assets/previews/opus55-anabology-491441.webp" alt="Music led progress montage" width="720" />
+
 ## Metadata
 
 - **Collection:** Awesome Opus 5.6 Videos
-- **Category:** motion
+- **Category:** Motion
 - **Model / Baseline:** Claude Opus 5.5 Baseline
 - **Tags:** canvas, ai-image
-- **Creator:** [anabology](https://x.com/anabology/status/2103534482930491441)
+- **Creator Credit:** @anabology
 
 ## Notes
 
@@ -15,11 +17,11 @@ A motion piece built around a supplied song and reference clip, with Canvas and 
 ## Prompt
 
 ~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/anabology-491441.md
+Gave Opus 5.5 donald's prompt, Midjourney, and a moodboard 
 
-Summary: A motion piece built around a supplied song and reference clip, with Canvas and image assets.
+12 hours later, woke up to this:
 ~~~~
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Back to gallery](../README.md)

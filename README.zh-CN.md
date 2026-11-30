@@ -8,10 +8,10 @@
 
 由 [BeatAPI](https://beatapi.io) 维护的 **Claude Opus 5.6** 创意编程视频、Three.js 3D 场景、SVG 动效与交互作品追踪库——当前先收录 **Claude Opus 5.5 与 Fable 5.2** 核验基线案例。
 
-**[BeatAPI Claude Opus 5.5 API](https://beatapi.io/zh/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)** · **[BeatAPI Claude Fable 5.2 API](https://beatapi.io/zh/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)** · **[JSON 数据源](./data/cases.json)** · **[投稿 Opus 5.6 案例](https://github.com/BeatAPI/awesome-opus-5-6-videos/issues/new?template=prompt.yml)**
+**60 条自托管精选案例** · **[BeatAPI Claude Opus 5.5 API](https://beatapi.io/zh/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)** · **[BeatAPI Claude Fable 5.2 API](https://beatapi.io/zh/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)** · **[JSON 数据源](./data/cases.json)** · **[投稿 Opus 5.6 案例](https://github.com/BeatAPI/awesome-opus-5-6-videos/issues/new?template=prompt.yml)**
 
 > **预发布追踪中 · 已捕获 `Opus 5.5 Extra` 灰度信号 · 基线已就绪等待 5.6 首日对比**
-> **这里的「视频」指创意编程渲染：** 让 Claude 编写 HTML、Canvas、SVG、Three.js 或 Remotion 代码生成动态画面与交互场景，而非原生扩散文生视频。11 月 24–25 日起社区陆续捕获疑似 `Opus 5.5 Extra` 灰度实测，但 Anthropic 尚未官宣 `claude-opus-5-6` API ID。下方所有案例均明确标注为 **Fable 5.2 / Opus 5.5 基线**，5.6 发布当天即刻上线同 Prompt 对比。
+> **这里的「视频」指创意编程渲染：** 让 Claude 编写 HTML、Canvas、SVG、Three.js 或 Remotion 代码生成动态画面与交互场景。11 月 24–25 日起社区陆续捕获疑似 `Opus 5.5 Extra` 灰度实测。下方 60 张卡片全部由 BeatAPI 自托管预览图（含 42 段 BeatAPI 自有 WebM 样片），零外部聚合站链接，5.6 发布当天即刻上线对比。
 
 ## Claude Opus 5.6 灰度与发布追踪
 
@@ -23,11 +23,11 @@
 
 ## 目录
 
-- [动效与代码动画（基线）](#) (9)
-- [原理讲解与可视化（基线）](#) (6)
-- [3D 场景与 Three.js（基线）](#3d-three-js) (6)
-- [小游戏与交互演示（基线）](#) (6)
-- [Claude Opus 5.5 经典索引](#claude-opus-5-5) (9)
+- [动效与代码动画（基线）](#) (27)
+- [原理讲解与可视化（基线）](#) (10)
+- [3D 场景与 Three.js（基线）](#3d-three-js) (9)
+- [小游戏与交互演示（基线）](#) (14)
+- [查看全部提示词索引表](./prompts/README.md) (60)
 - [如何使用提示词](#)
 - [BeatAPI 预占位与常青开源矩阵](#beatapi)
 - [版权与署名说明](#)
@@ -37,44 +37,128 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/0cad56fab1d973c38929251539212800b19e69c48793a25e37309c0e7394ec3b.jpg" alt="FBPlot 软件宣传片" width="100%"></a><br><a href="./prompts/fable52-fbplot-launch-film.md"><strong>FBPlot 软件宣传片</strong></a><br>
-<a href="https://x.com/al_maxgo/status/2119891197317591040">@al_maxgo</a> · <a href="./prompts/fable52-fbplot-launch-film.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 28s · HyperFrames · HTML</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm"><img src="./assets/previews/fable52-fbplot-launch-film.webp" alt="FBPlot 软件宣传片" width="100%"></a><br><a href="./prompts/fable52-fbplot-launch-film.md"><strong>FBPlot 软件宣传片</strong></a><br>
+@al_maxgo · <a href="./prompts/fable52-fbplot-launch-film.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 28s · HyperFrames · HTML</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/93b41af9c9063005fd99b124ae5b58d26d368e8cf19edd2b7d0581c218ba3dfb.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/c38dfcb63c59cef9f9b20c39acebaff2285f8ff3f0993e7658b77a9e40d3ce90.jpg" alt="书法歌词音乐视频" width="100%"></a><br><a href="./prompts/fable52-calligraphy-lyric-mv.md"><strong>书法歌词音乐视频</strong></a><br>
-<a href="https://x.com/cryptoninjanime/status/2120030522395296118">@cryptoninjanime</a> · <a href="./prompts/fable52-calligraphy-lyric-mv.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/93b41af9c9063005fd99b124ae5b58d26d368e8cf19edd2b7d0581c218ba3dfb.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 49s · Claude Code · ElevenLabs</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/93b41af9c9063005fd99b124ae5b58d26d368e8cf19edd2b7d0581c218ba3dfb.webm"><img src="./assets/previews/fable52-calligraphy-lyric-mv.webp" alt="书法歌词音乐视频" width="100%"></a><br><a href="./prompts/fable52-calligraphy-lyric-mv.md"><strong>书法歌词音乐视频</strong></a><br>
+@cryptoninjanime · <a href="./prompts/fable52-calligraphy-lyric-mv.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/93b41af9c9063005fd99b124ae5b58d26d368e8cf19edd2b7d0581c218ba3dfb.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 49s · Claude Code · ElevenLabs</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/eccc1facf727356bdaea499d7c5b1e2cd2bceb7943f2372193fea2cfd1f1e613.jpg" alt="手机维修素材剪辑" width="100%"></a><br><a href="./prompts/fable52-phone-repair-edit.md"><strong>手机维修素材剪辑</strong></a><br>
-<a href="https://x.com/_jong_hyun_park/status/2120030330707226715">@_jong_hyun_park</a> · <a href="./prompts/fable52-phone-repair-edit.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 121s</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/cca6ab14fcba2be8c4ea46e867a94f12ce2c66336254c5f84e217ff0523573a6.jpg" alt="Claude 吉祥物演化动画对比" width="100%"></a><br><a href="./prompts/fable52-mascot-evolution.md"><strong>Claude 吉祥物演化动画对比</strong></a><br>
-<a href="https://x.com/Dubibubiii/status/2120028715258425413">@Dubibubiii</a> · <a href="./prompts/fable52-mascot-evolution.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 89s · Fish Audio MCP</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/35c1d99dc8a1f8b8f2d9a63e9ffbecd6a6209813f76fc1a794af8867cd5257a4.jpg" alt="已有歌曲的音乐视频" width="100%"></a><br><a href="./prompts/fable52-supplied-song-mv.md"><strong>已有歌曲的音乐视频</strong></a><br>
-<a href="https://x.com/Sirbost/status/2120028393131712653">@Sirbost</a> · <a href="./prompts/fable52-supplied-song-mv.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 65s</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/d22dd3980bac2ea141e31491bdab24baf3894bf59ecc8dc3d022b115cd39a23c.jpg" alt="猫咪动作动画对比" width="100%"></a><br><a href="./prompts/fable52-cat-motion-comparison.md"><strong>猫咪动作动画对比</strong></a><br>
-<a href="https://x.com/taka_claudecode/status/2120028265310290374">@taka_claudecode</a> · <a href="./prompts/fable52-cat-motion-comparison.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 6s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm"><img src="./assets/previews/fable52-phone-repair-edit.webp" alt="手机维修素材剪辑" width="100%"></a><br><a href="./prompts/fable52-phone-repair-edit.md"><strong>手机维修素材剪辑</strong></a><br>
+@_jong_hyun_park · <a href="./prompts/fable52-phone-repair-edit.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 121s</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/8bb662fa070cdf41bfdb038f6c4c6b5a0e94183ba1d08a3b2431c973746fc24c.jpg" alt="可复用发布片场景" width="100%"></a><br><a href="./prompts/fable52-launch-film-skill.md"><strong>可复用发布片场景</strong></a><br>
-<a href="https://x.com/yihui_indie/status/2119964172171755762">@yihui_indie</a> · <a href="./prompts/fable52-launch-film-skill.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 18s · Skillry</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm"><img src="./assets/previews/fable52-mascot-evolution.webp" alt="Claude 吉祥物演化动画对比" width="100%"></a><br><a href="./prompts/fable52-mascot-evolution.md"><strong>Claude 吉祥物演化动画对比</strong></a><br>
+@Dubibubiii · <a href="./prompts/fable52-mascot-evolution.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 89s · Fish Audio MCP</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/d9a3a74f9382eb4a84b6734abe18552b6c498ad496e5b603aaa30f514585c93e.jpg" alt="动态设计作品集短片" width="100%"></a><br><a href="./prompts/fable52-motion-portfolio.md"><strong>动态设计作品集短片</strong></a><br>
-<a href="https://x.com/Leviwoyun/status/2119955625820258308">@Leviwoyun</a> · <a href="./prompts/fable52-motion-portfolio.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 30s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm"><img src="./assets/previews/fable52-supplied-song-mv.webp" alt="已有歌曲的音乐视频" width="100%"></a><br><a href="./prompts/fable52-supplied-song-mv.md"><strong>已有歌曲的音乐视频</strong></a><br>
+@Sirbost · <a href="./prompts/fable52-supplied-song-mv.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 65s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/cfba4200f6c8c219c72646a9e22ebdc12fdd0c1b6bae8363d0b20ad3f5c2e222.jpg" alt="剑齿虎捕猎动画" width="100%"></a><br><a href="./prompts/fable52-sabertooth-hunt.md"><strong>剑齿虎捕猎动画</strong></a><br>
-<a href="https://x.com/wshuyi/status/2120014892040417720">@wshuyi</a> · <a href="./prompts/fable52-sabertooth-hunt.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 28s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm"><img src="./assets/previews/fable52-cat-motion-comparison.webp" alt="猫咪动作动画对比" width="100%"></a><br><a href="./prompts/fable52-cat-motion-comparison.md"><strong>猫咪动作动画对比</strong></a><br>
+@taka_claudecode · <a href="./prompts/fable52-cat-motion-comparison.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 6s</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm"><img src="./assets/previews/fable52-launch-film-skill.webp" alt="可复用发布片场景" width="100%"></a><br><a href="./prompts/fable52-launch-film-skill.md"><strong>可复用发布片场景</strong></a><br>
+@yihui_indie · <a href="./prompts/fable52-launch-film-skill.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 18s · Skillry</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm"><img src="./assets/previews/fable52-motion-portfolio.webp" alt="动态设计作品集短片" width="100%"></a><br><a href="./prompts/fable52-motion-portfolio.md"><strong>动态设计作品集短片</strong></a><br>
+@Leviwoyun · <a href="./prompts/fable52-motion-portfolio.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 30s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm"><img src="./assets/previews/fable52-sabertooth-hunt.webp" alt="剑齿虎捕猎动画" width="100%"></a><br><a href="./prompts/fable52-sabertooth-hunt.md"><strong>剑齿虎捕猎动画</strong></a><br>
+@wshuyi · <a href="./prompts/fable52-sabertooth-hunt.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 28s</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb8f3af97d1eb0f17da55d93b6cd2baa130db6412ec805441f5d45a488c7c217.webm"><img src="./assets/previews/fable52-cycling-peacock.webp" alt="骑车孔雀" width="100%"></a><br><a href="./prompts/fable52-cycling-peacock.md"><strong>骑车孔雀</strong></a><br>
+@qingzhoucloud · <a href="./prompts/fable52-cycling-peacock.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb8f3af97d1eb0f17da55d93b6cd2baa130db6412ec805441f5d45a488c7c217.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 18s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b2b77f5c8a4af718693e90789cc893bc87ee38837400b6b164fb9625dbbce7df.webm"><img src="./assets/previews/fable52-hand-painted-canvas.webp" alt="三种手绘风格动画" width="100%"></a><br><a href="./prompts/fable52-hand-painted-canvas.md"><strong>三种手绘风格动画</strong></a><br>
+@higgsfield_ai · <a href="./prompts/fable52-hand-painted-canvas.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b2b77f5c8a4af718693e90789cc893bc87ee38837400b6b164fb9625dbbce7df.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 10s · Canvas2D</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/974d7c77c1225df5d3a39c61c78ae7174c7fd90cc30faa2f352495a62f9d5740.webm"><img src="./assets/previews/fable52-crayon-turkey.webp" alt="蜡笔火鸡活了过来" width="100%"></a><br><a href="./prompts/fable52-crayon-turkey.md"><strong>蜡笔火鸡活了过来</strong></a><br>
+@larklee5 · <a href="./prompts/fable52-crayon-turkey.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/974d7c77c1225df5d3a39c61c78ae7174c7fd90cc30faa2f352495a62f9d5740.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 22s · Seedream 5.5</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c75632941fc9975d959eb1b43f82cb0902d1f58f273f15fac45e0748adcabce5.webm"><img src="./assets/previews/fable52-open-brief-film.webp" alt="开放命题创意短片" width="100%"></a><br><a href="./prompts/fable52-open-brief-film.md"><strong>开放命题创意短片</strong></a><br>
+@suna_gaku · <a href="./prompts/fable52-open-brief-film.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c75632941fc9975d959eb1b43f82cb0902d1f58f273f15fac45e0748adcabce5.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 89s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/18cd4b151acc5f267c76cb82b2396d34d3ebe79ac8284ebeb8bf72d8d92704fd.webm"><img src="./assets/previews/fable52-mineral-zone-trailer.webp" alt="Mineral Zone 预告片剪辑" width="100%"></a><br><a href="./prompts/fable52-mineral-zone-trailer.md"><strong>Mineral Zone 预告片剪辑</strong></a><br>
+@shurido · <a href="./prompts/fable52-mineral-zone-trailer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/18cd4b151acc5f267c76cb82b2396d34d3ebe79ac8284ebeb8bf72d8d92704fd.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 54s · Godot · Claude Code</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2ec0b5e22572afce9c485839997fc925e2773139989159f6da40e0189a66e04d.webm"><img src="./assets/previews/fable52-cat-through-eras.webp" alt="跨时代猫咪动画" width="100%"></a><br><a href="./prompts/fable52-cat-through-eras.md"><strong>跨时代猫咪动画</strong></a><br>
+@Sufficient_Nobody477 · <a href="./prompts/fable52-cat-through-eras.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2ec0b5e22572afce9c485839997fc925e2773139989159f6da40e0189a66e04d.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 36s</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a885fb353366864f77b419ae9f6b91310e68678a78f3e703e6c237724b644fcf.webm"><img src="./assets/previews/fable52-jelly-red-pandas.webp" alt="果冻小熊猫模拟" width="100%"></a><br><a href="./prompts/fable52-jelly-red-pandas.md"><strong>果冻小熊猫模拟</strong></a><br>
+@rustydustyshckleford · <a href="./prompts/fable52-jelly-red-pandas.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a885fb353366864f77b419ae9f6b91310e68678a78f3e703e6c237724b644fcf.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 9s · Three.js · XPBD</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/9447c999d2f0991b503d0c84058f6148a0664118281016e7701549a20d755d39.webm"><img src="./assets/previews/fable52-pelican-unicycle-comparison.webp" alt="独轮车杂耍鹈鹕对比" width="100%"></a><br><a href="./prompts/fable52-pelican-unicycle-comparison.md"><strong>独轮车杂耍鹈鹕对比</strong></a><br>
+@Semantic_meaning · <a href="./prompts/fable52-pelican-unicycle-comparison.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/9447c999d2f0991b503d0c84058f6148a0664118281016e7701549a20d755d39.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 10s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/53ea51fe274550506cccea17698429bd05896605acfd0d5fa3fb6b4976f8a480.webm"><img src="./assets/previews/fable52-pelican-short-film.webp" alt="疲惫的鹈鹕：代码生成短片" width="100%"></a><br><a href="./prompts/fable52-pelican-short-film.md"><strong>疲惫的鹈鹕：代码生成短片</strong></a><br>
+@chetaslua · <a href="./prompts/fable52-pelican-short-film.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/53ea51fe274550506cccea17698429bd05896605acfd0d5fa3fb6b4976f8a480.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 56s</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-anabology-491441.md"><img src="./assets/previews/opus55-anabology-491441.webp" alt="Music led progress montage" width="100%"></a><br><a href="./prompts/opus55-anabology-491441.md"><strong>Music led progress montage</strong></a><br>
+@anabology · <a href="./prompts/opus55-anabology-491441.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · ai-image</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-melvynx-638493.md"><img src="./assets/previews/opus55-melvynx-638493.webp" alt="Website motion showreel" width="100%"></a><br><a href="./prompts/opus55-melvynx-638493.md"><strong>Website motion showreel</strong></a><br>
+@melvynx · <a href="./prompts/opus55-melvynx-638493.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-twoclipping-402193.md"><img src="./assets/previews/opus55-twoclipping-402193.webp" alt="Morphing UI states" width="100%"></a><br><a href="./prompts/opus55-twoclipping-402193.md"><strong>Morphing UI states</strong></a><br>
+@twoclipping · <a href="./prompts/opus55-twoclipping-402193.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-nolkeeg-635633.md"><img src="./assets/previews/opus55-nolkeeg-635633.webp" alt="Motion graphics · @nolkeeg · 635633" width="100%"></a><br><a href="./prompts/opus55-nolkeeg-635633.md"><strong>Motion graphics · @nolkeeg · 635633</strong></a><br>
+@nolkeeg · <a href="./prompts/opus55-nolkeeg-635633.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · particles</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-1littlecoder-378066.md"><img src="./assets/previews/opus55-1littlecoder-378066.webp" alt="Motion graphics · @1littlecoder · 378066" width="100%"></a><br><a href="./prompts/opus55-1littlecoder-378066.md"><strong>Motion graphics · @1littlecoder · 378066</strong></a><br>
+@1littlecoder · <a href="./prompts/opus55-1littlecoder-378066.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-0xscoffie-779830.md"><img src="./assets/previews/opus55-0xscoffie-779830.webp" alt="Motion graphics · @0xScoffie · 779830" width="100%"></a><br><a href="./prompts/opus55-0xscoffie-779830.md"><strong>Motion graphics · @0xScoffie · 779830</strong></a><br>
+@0xScoffie · <a href="./prompts/opus55-0xscoffie-779830.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · svg</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-levabashidze-184909.md"><img src="./assets/previews/opus55-levabashidze-184909.webp" alt="Motion graphics · @levabashidze · 184909" width="100%"></a><br><a href="./prompts/opus55-levabashidze-184909.md"><strong>Motion graphics · @levabashidze · 184909</strong></a><br>
+@levabashidze · <a href="./prompts/opus55-levabashidze-184909.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-songkeys-384673.md"><img src="./assets/previews/opus55-songkeys-384673.webp" alt="Motion graphics · @songkeys · 384673" width="100%"></a><br><a href="./prompts/opus55-songkeys-384673.md"><strong>Motion graphics · @songkeys · 384673</strong></a><br>
+@songkeys · <a href="./prompts/opus55-songkeys-384673.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-jackfriks-338762.md"><img src="./assets/previews/opus55-jackfriks-338762.webp" alt="Motion graphics · @jackfriks · 338762" width="100%"></a><br><a href="./prompts/opus55-jackfriks-338762.md"><strong>Motion graphics · @jackfriks · 338762</strong></a><br>
+@jackfriks · <a href="./prompts/opus55-jackfriks-338762.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · svg</sub>
 </td>
 </tr>
 </table>
@@ -84,31 +168,53 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/4e98c51aa0828adc5ddf9d81ac582a60bbc4dbc1b66db394dc6ebfe2e856ae5d.jpg" alt="LLM 原理讲解动效" width="100%"></a><br><a href="./prompts/fable52-llm-explainer.md"><strong>LLM 原理讲解动效</strong></a><br>
-<a href="https://x.com/MatthewBerman/status/2119868633086378471">@MatthewBerman</a> · <a href="./prompts/fable52-llm-explainer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 50s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm"><img src="./assets/previews/fable52-llm-explainer.webp" alt="LLM 原理讲解动效" width="100%"></a><br><a href="./prompts/fable52-llm-explainer.md"><strong>LLM 原理讲解动效</strong></a><br>
+@MatthewBerman · <a href="./prompts/fable52-llm-explainer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 50s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/024c9c06c38bb716d0d1d9002895c074ac7d198e94fa42d8ce97c8652eb61e22.jpg" alt="Convex 产品讲解动画" width="100%"></a><br><a href="./prompts/fable52-convex-explainer.md"><strong>Convex 产品讲解动画</strong></a><br>
-<a href="https://x.com/Rasmic/status/2119919466163093768">@Rasmic</a> · <a href="./prompts/fable52-convex-explainer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 248s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm"><img src="./assets/previews/fable52-convex-explainer.webp" alt="Convex 产品讲解动画" width="100%"></a><br><a href="./prompts/fable52-convex-explainer.md"><strong>Convex 产品讲解动画</strong></a><br>
+@Rasmic · <a href="./prompts/fable52-convex-explainer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 248s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/adfd0d279135fa79f9ed3347d928600ddffb20b510efc4bc38fbf24cc52ea31d.jpg" alt="HyperFrames 可编辑视频重建" width="100%"></a><br><a href="./prompts/fable52-editable-video-recreation.md"><strong>HyperFrames 可编辑视频重建</strong></a><br>
-<a href="https://x.com/Miguel07Code/status/2119904748900167836">@Miguel07Code</a> · <a href="./prompts/fable52-editable-video-recreation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 16s · HyperFrames Studio · /reverse-any-video</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm"><img src="./assets/previews/fable52-editable-video-recreation.webp" alt="HyperFrames 可编辑视频重建" width="100%"></a><br><a href="./prompts/fable52-editable-video-recreation.md"><strong>HyperFrames 可编辑视频重建</strong></a><br>
+@Miguel07Code · <a href="./prompts/fable52-editable-video-recreation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 16s · HyperFrames Studio · /reverse-any-video</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/78ab2a321d1fa8339e45bea68a1b5cc6f27b10848fbd16287c7d443a217976f1.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/c08911b724a48243baa37b435c0e0d616337fa127d5a5556091f1f49a3653355.jpg" alt="生命起源动画" width="100%"></a><br><a href="./prompts/fable52-origin-of-life.md"><strong>生命起源动画</strong></a><br>
-<a href="https://x.com/echulshin/status/2120030186041417865">@echulshin</a> · <a href="./prompts/fable52-origin-of-life.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/78ab2a321d1fa8339e45bea68a1b5cc6f27b10848fbd16287c7d443a217976f1.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 80s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/78ab2a321d1fa8339e45bea68a1b5cc6f27b10848fbd16287c7d443a217976f1.webm"><img src="./assets/previews/fable52-origin-of-life.webp" alt="生命起源动画" width="100%"></a><br><a href="./prompts/fable52-origin-of-life.md"><strong>生命起源动画</strong></a><br>
+@echulshin · <a href="./prompts/fable52-origin-of-life.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/78ab2a321d1fa8339e45bea68a1b5cc6f27b10848fbd16287c7d443a217976f1.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 80s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/203d6f251b59dd51b34c2cb31d52504aaf89ec19545332512a76f18b0cc0360e.jpg" alt="对称性之旅" width="100%"></a><br><a href="./prompts/fable52-journey-through-symmetry.md"><strong>对称性之旅</strong></a><br>
-<a href="https://x.com/hyuki/status/2120029845572993504">@hyuki</a> · <a href="./prompts/fable52-journey-through-symmetry.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 30s · Claude Code</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm"><img src="./assets/previews/fable52-journey-through-symmetry.webp" alt="对称性之旅" width="100%"></a><br><a href="./prompts/fable52-journey-through-symmetry.md"><strong>对称性之旅</strong></a><br>
+@hyuki · <a href="./prompts/fable52-journey-through-symmetry.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 30s · Claude Code</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/f49ab65f888bd8f419506aac50fa107d4f06ab655165f236a404d913d8e82095.jpg" alt="科学史之旅" width="100%"></a><br><a href="./prompts/fable52-science-history.md"><strong>科学史之旅</strong></a><br>
-<a href="https://x.com/DeryaTR_/status/2119974354260013293">@DeryaTR_</a> · <a href="./prompts/fable52-science-history.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 296s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm"><img src="./assets/previews/fable52-science-history.webp" alt="科学史之旅" width="100%"></a><br><a href="./prompts/fable52-science-history.md"><strong>科学史之旅</strong></a><br>
+@DeryaTR_ · <a href="./prompts/fable52-science-history.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 296s</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2caf8ee2295879559e66f7412e79f2171e49ed99d6ffe5f7f49db65d328a6c38.webm"><img src="./assets/previews/fable52-children-english.webp" alt="儿童英语启蒙动画" width="100%"></a><br><a href="./prompts/fable52-children-english.md"><strong>儿童英语启蒙动画</strong></a><br>
+@linxiaobei888 · <a href="./prompts/fable52-children-english.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2caf8ee2295879559e66f7412e79f2171e49ed99d6ffe5f7f49db65d328a6c38.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 147s · Codex · TTS</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-koldo2k-778767.md"><img src="./assets/previews/opus55-koldo2k-778767.webp" alt="Infinite zoom collage" width="100%"></a><br><a href="./prompts/opus55-koldo2k-778767.md"><strong>Infinite zoom collage</strong></a><br>
+@koldo2k · <a href="./prompts/opus55-koldo2k-778767.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · ai-image</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-verbove-268381.md"><img src="./assets/previews/opus55-verbove-268381.webp" alt="Product UI story" width="100%"></a><br><a href="./prompts/opus55-verbove-268381.md"><strong>Product UI story</strong></a><br>
+@verbove · <a href="./prompts/opus55-verbove-268381.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-linearuncle-971663.md"><img src="./assets/previews/opus55-linearuncle-971663.webp" alt="Derivative lesson animation" width="100%"></a><br><a href="./prompts/opus55-linearuncle-971663.md"><strong>Derivative lesson animation</strong></a><br>
+@LinearUncle · <a href="./prompts/opus55-linearuncle-971663.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · svg · audio</sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -117,30 +223,44 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/09bd4a34c58b5fb6421ab49f63705c79888dcb0c366a2e6c461aab235ebc6a04.jpg" alt="Blender 中的 Claude 工作室" width="100%"></a><br><a href="./prompts/fable52-blender-claude-room.md"><strong>Blender 中的 Claude 工作室</strong></a><br>
-<a href="https://x.com/rileybrown/status/2119902109709537708">@rileybrown</a> · <a href="./prompts/fable52-blender-claude-room.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 59s · Blender · RunPod</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm"><img src="./assets/previews/fable52-blender-claude-room.webp" alt="Blender 中的 Claude 工作室" width="100%"></a><br><a href="./prompts/fable52-blender-claude-room.md"><strong>Blender 中的 Claude 工作室</strong></a><br>
+@rileybrown · <a href="./prompts/fable52-blender-claude-room.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 59s · Blender · RunPod</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/3b021043f39296dc204cd60f2578e123d34ac0b3d479d48852269c1d181fabac.jpg" alt="伊斯坦布尔场景" width="100%"></a><br><a href="./prompts/fable52-istanbul-scene.md"><strong>伊斯坦布尔场景</strong></a><br>
-<a href="https://x.com/petergostev/status/2119877733488394520">@petergostev</a> · <a href="./prompts/fable52-istanbul-scene.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 38s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm"><img src="./assets/previews/fable52-istanbul-scene.webp" alt="伊斯坦布尔场景" width="100%"></a><br><a href="./prompts/fable52-istanbul-scene.md"><strong>伊斯坦布尔场景</strong></a><br>
+@petergostev · <a href="./prompts/fable52-istanbul-scene.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 38s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/4a0fccdcfc2cd332a1b136d078b3e2bcf1e28a0e3e8a3902edf3213ed8f4914d.jpg" alt="冰之大教堂对比" width="100%"></a><br><a href="./prompts/fable52-ice-cathedral.md"><strong>冰之大教堂对比</strong></a><br>
-<a href="https://x.com/EnvolDev/status/2119907318729245180">@EnvolDev</a> · <a href="./prompts/fable52-ice-cathedral.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 25s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm"><img src="./assets/previews/fable52-ice-cathedral.webp" alt="冰之大教堂对比" width="100%"></a><br><a href="./prompts/fable52-ice-cathedral.md"><strong>冰之大教堂对比</strong></a><br>
+@EnvolDev · <a href="./prompts/fable52-ice-cathedral.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 25s</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/aa98e57d0f3d71f75a1981d518eae9df5714a5d0447f21c88abf45c8466edd93.jpg" alt="风车岛对比" width="100%"></a><br><a href="./prompts/fable52-windmill-island.md"><strong>风车岛对比</strong></a><br>
-<a href="https://x.com/MrTacticalX/status/2120021610161996053">@MrTacticalX</a> · <a href="./prompts/fable52-windmill-island.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 69s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm"><img src="./assets/previews/fable52-windmill-island.webp" alt="风车岛对比" width="100%"></a><br><a href="./prompts/fable52-windmill-island.md"><strong>风车岛对比</strong></a><br>
+@MrTacticalX · <a href="./prompts/fable52-windmill-island.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 69s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/9e1afc70c743f8a249701329d1275316d502a1b1bbe8800886d699dd22e4a036.jpg" alt="孟买集市镜头组" width="100%"></a><br><a href="./prompts/fable52-bombay-bazaar.md"><strong>孟买集市镜头组</strong></a><br>
-<a href="https://x.com/higgsfield_ai/status/2119918834841010320">@higgsfield_ai</a> · <a href="./prompts/fable52-bombay-bazaar.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 22s · Three.js</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm"><img src="./assets/previews/fable52-bombay-bazaar.webp" alt="孟买集市镜头组" width="100%"></a><br><a href="./prompts/fable52-bombay-bazaar.md"><strong>孟买集市镜头组</strong></a><br>
+@higgsfield_ai · <a href="./prompts/fable52-bombay-bazaar.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 22s · Three.js</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/535840b5b48eb4efdc5f17fcf6419a0060818a4294391362f9e52a311a328dfd.jpg" alt="分工协作制作的城市" width="100%"></a><br><a href="./prompts/fable52-multi-agent-city.md"><strong>分工协作制作的城市</strong></a><br>
-<a href="https://x.com/higgsfield_ai/status/2119993841692582398">@higgsfield_ai</a> · <a href="./prompts/fable52-multi-agent-city.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 38s · Blender · Higgsfield MCP</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm"><img src="./assets/previews/fable52-multi-agent-city.webp" alt="分工协作制作的城市" width="100%"></a><br><a href="./prompts/fable52-multi-agent-city.md"><strong>分工协作制作的城市</strong></a><br>
+@higgsfield_ai · <a href="./prompts/fable52-multi-agent-city.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 38s · Blender · Higgsfield MCP</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-bthreeagency-827092.md"><img src="./assets/previews/opus55-bthreeagency-827092.webp" alt="Badge unlock motion" width="100%"></a><br><a href="./prompts/opus55-bthreeagency-827092.md"><strong>Badge unlock motion</strong></a><br>
+@BThreeAgency · <a href="./prompts/opus55-bthreeagency-827092.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · svg</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-alexalbert-274839.md"><img src="./assets/previews/opus55-alexalbert-274839.webp" alt="Historic city reconstruction" width="100%"></a><br><a href="./prompts/opus55-alexalbert-274839.md"><strong>Historic city reconstruction</strong></a><br>
+@alexalbert__ · <a href="./prompts/opus55-alexalbert-274839.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · threejs · shader</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-raphaelaubryy-190360.md"><img src="./assets/previews/opus55-raphaelaubryy-190360.webp" alt="3D scene · @RaphaelAubryy · 190360" width="100%"></a><br><a href="./prompts/opus55-raphaelaubryy-190360.md"><strong>3D scene · @RaphaelAubryy · 190360</strong></a><br>
+@RaphaelAubryy · <a href="./prompts/opus55-raphaelaubryy-190360.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · shader · canvas</sub>
 </td>
 </tr>
 </table>
@@ -150,207 +270,72 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/a8269e9fd9b6739b37a99f2918e8b5d3a9416ada066aeb5e7dcffb413095fbdf.jpg" alt="海边工作台物理演示" width="100%"></a><br><a href="./prompts/fable52-beach-workstation.md"><strong>海边工作台物理演示</strong></a><br>
-<a href="https://x.com/ndhabarde11/status/2120032995520446731">@ndhabarde11</a> · <a href="./prompts/fable52-beach-workstation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 48s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm"><img src="./assets/previews/fable52-beach-workstation.webp" alt="海边工作台物理演示" width="100%"></a><br><a href="./prompts/fable52-beach-workstation.md"><strong>海边工作台物理演示</strong></a><br>
+@ndhabarde11 · <a href="./prompts/fable52-beach-workstation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 48s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/d5016cf1c79290f8c4e994ebcce79486a0eee9ae5ac4555f86e9271386564ad9.jpg" alt="卷轴风 AI 编程路线" width="100%"></a><br><a href="./prompts/fable52-coding-scroll.md"><strong>卷轴风 AI 编程路线</strong></a><br>
-<a href="https://x.com/yupi996/status/2120029153185694138">@yupi996</a> · <a href="./prompts/fable52-coding-scroll.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 32s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm"><img src="./assets/previews/fable52-coding-scroll.webp" alt="卷轴风 AI 编程路线" width="100%"></a><br><a href="./prompts/fable52-coding-scroll.md"><strong>卷轴风 AI 编程路线</strong></a><br>
+@yupi996 · <a href="./prompts/fable52-coding-scroll.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 32s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/cd91f4fc791c56f828a592bc046f0741017574c39ffaeaa8ba09c3373f1c3150.jpg" alt="梦境世界乘船之旅" width="100%"></a><br><a href="./prompts/fable52-dream-world-boat.md"><strong>梦境世界乘船之旅</strong></a><br>
-<a href="https://x.com/kevin_t_ngo/status/2119868968307695818">@kevin_t_ngo</a> · <a href="./prompts/fable52-dream-world-boat.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 57s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm"><img src="./assets/previews/fable52-dream-world-boat.webp" alt="梦境世界乘船之旅" width="100%"></a><br><a href="./prompts/fable52-dream-world-boat.md"><strong>梦境世界乘船之旅</strong></a><br>
+@kevin_t_ngo · <a href="./prompts/fable52-dream-world-boat.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 57s</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/132fd78b0199412687ae67fb003dc41e04ab2857f0480282cdc19b75e2e2e91e.jpg" alt="传送门连接的 3D 世界" width="100%"></a><br><a href="./prompts/fable52-portal-worlds.md"><strong>传送门连接的 3D 世界</strong></a><br>
-<a href="https://x.com/emollick/status/2119918307457577163">@emollick</a> · <a href="./prompts/fable52-portal-worlds.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 70s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm"><img src="./assets/previews/fable52-portal-worlds.webp" alt="传送门连接的 3D 世界" width="100%"></a><br><a href="./prompts/fable52-portal-worlds.md"><strong>传送门连接的 3D 世界</strong></a><br>
+@emollick · <a href="./prompts/fable52-portal-worlds.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 70s</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/3b226fb754e9644847633f5f63551c3f5f12bc47ce70bc39c0157c86f166ff0e.jpg" alt="便当网站动效对比" width="100%"></a><br><a href="./prompts/fable52-bento-web-animation.md"><strong>便当网站动效对比</strong></a><br>
-<a href="https://x.com/genel_ai/status/2120017840434823227">@genel_ai</a> · <a href="./prompts/fable52-bento-web-animation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 15s · Three.js</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm"><img src="./assets/previews/fable52-bento-web-animation.webp" alt="便当网站动效对比" width="100%"></a><br><a href="./prompts/fable52-bento-web-animation.md"><strong>便当网站动效对比</strong></a><br>
+@genel_ai · <a href="./prompts/fable52-bento-web-animation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 15s · Three.js</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm"><img src="https://media.beatapi.io/prompt-gallery/fable-5-2/19caba2c6c25c5cab6fe0829ed37cb6284e67cdaf28a83a0c191986808dfa50a.jpg" alt="风格化 MMO 世界" width="100%"></a><br><a href="./prompts/fable52-stylized-mmo-world.md"><strong>风格化 MMO 世界</strong></a><br>
-<a href="https://x.com/Izkimar/status/2119931740940640542">@Izkimar</a> · <a href="./prompts/fable52-stylized-mmo-world.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm">视频</a><br><sub>Claude Fable 5.2 Baseline · 96s</sub>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm"><img src="./assets/previews/fable52-stylized-mmo-world.webp" alt="风格化 MMO 世界" width="100%"></a><br><a href="./prompts/fable52-stylized-mmo-world.md"><strong>风格化 MMO 世界</strong></a><br>
+@Izkimar · <a href="./prompts/fable52-stylized-mmo-world.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 96s</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cf1bfc84935d7fdd67d1615bd2e29f841f57ded709e90a88e5fd41e0841e357c.webm"><img src="./assets/previews/fable52-chai-stall-game.webp" alt="茶摊经营游戏对比" width="100%"></a><br><a href="./prompts/fable52-chai-stall-game.md"><strong>茶摊经营游戏对比</strong></a><br>
+@KernelChai · <a href="./prompts/fable52-chai-stall-game.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cf1bfc84935d7fdd67d1615bd2e29f841f57ded709e90a88e5fd41e0841e357c.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 36s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/74ad1e11736dc544a6e31bf9d5c5bf05625961d19b8a5ba259df9786a683b279.webm"><img src="./assets/previews/fable52-coffee-site-skill.webp" alt="设计 Skill 制作咖啡网站" width="100%"></a><br><a href="./prompts/fable52-coffee-site-skill.md"><strong>设计 Skill 制作咖啡网站</strong></a><br>
+@Aryan_Ali_Pro · <a href="./prompts/fable52-coffee-site-skill.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/74ad1e11736dc544a6e31bf9d5c5bf05625961d19b8a5ba259df9786a683b279.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 50s · Creator design skill</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a182cb05512d1aaaaf79a1fc3c5db05fca9c7982c6253fca3ac15e3f6ba139f1.webm"><img src="./assets/previews/fable52-from-scratch-game.webp" alt="从零构建的游戏演示" width="100%"></a><br><a href="./prompts/fable52-from-scratch-game.md"><strong>从零构建的游戏演示</strong></a><br>
+@felixrieseberg · <a href="./prompts/fable52-from-scratch-game.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a182cb05512d1aaaaf79a1fc3c5db05fca9c7982c6253fca3ac15e3f6ba139f1.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 72s</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c73e78e64d072f7a3d0acdf9f308047e2d6492acd106ccd7a61862d3d033fd0a.webm"><img src="./assets/previews/fable52-friendly-dragon-ride.webp" alt="友好巨龙骑乘演示" width="100%"></a><br><a href="./prompts/fable52-friendly-dragon-ride.md"><strong>友好巨龙骑乘演示</strong></a><br>
+@Efficient_Ad8214 · <a href="./prompts/fable52-friendly-dragon-ride.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c73e78e64d072f7a3d0acdf9f308047e2d6492acd106ccd7a61862d3d033fd0a.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 38s · Three.js · Blender MCP</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/8aad5fe79c65a5078dfe9e334768d1c384dc0123035465e2922d71f726c31807.webm"><img src="./assets/previews/fable52-hand-painted-browser-game.webp" alt="手绘风浏览器游戏" width="100%"></a><br><a href="./prompts/fable52-hand-painted-browser-game.md"><strong>手绘风浏览器游戏</strong></a><br>
+@BlendiByl · <a href="./prompts/fable52-hand-painted-browser-game.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/fable-5-2/8aad5fe79c65a5078dfe9e334768d1c384dc0123035465e2922d71f726c31807.webm">播放视频</a><br><sub>Claude Fable 5.2 Baseline · 16s</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-mandelduck-768972.md"><img src="./assets/previews/opus55-mandelduck-768972.webp" alt="Painting world exploration" width="100%"></a><br><a href="./prompts/opus55-mandelduck-768972.md"><strong>Painting world exploration</strong></a><br>
+@MandelDuck · <a href="./prompts/opus55-mandelduck-768972.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · threejs · shader</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-gandamu-ml-220530.md"><img src="./assets/previews/opus55-gandamu-ml-220530.webp" alt="1990s demoscene" width="100%"></a><br><a href="./prompts/opus55-gandamu-ml-220530.md"><strong>1990s demoscene</strong></a><br>
+@gandamu_ml · <a href="./prompts/opus55-gandamu-ml-220530.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · threejs · shader</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/opus55-zacxbt-944604.md"><img src="./assets/previews/opus55-zacxbt-944604.webp" alt="Pixel wizard in one HTML file" width="100%"></a><br><a href="./prompts/opus55-zacxbt-944604.md"><strong>Pixel wizard in one HTML file</strong></a><br>
+@zacxbt · <a href="./prompts/opus55-zacxbt-944604.md">完整提示词</a><br><sub>Claude Opus 5.5 Baseline · canvas · pixel</sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
-
-## Claude Opus 5.5 经典索引
-
-### 1. [Music led progress montage](./prompts/opus55-anabology-491441.md)
-
-A motion piece built around a supplied song and reference clip, with Canvas and image assets.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/anabology-491441.…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/anabology-491441.md
-
-Summary: A motion piece built around a supplied song and reference clip, with Canvas and image assets.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · ai-image · **来源:** [anabology](https://x.com/anabology/status/2103534482930491441) · [详情页](./prompts/opus55-anabology-491441.md)
-
----
-
-### 2. [SaaS launch sequence](./prompts/opus55-moritzkremb-466494.md)
-
-A product launch video concept assembled with SVG and GSAP transitions.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/moritzkremb-46649…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/moritzkremb-466494.md
-
-Summary: A product launch video concept assembled with SVG and GSAP transitions.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · svg · gsap · **来源:** [moritzkremb](https://x.com/moritzkremb/status/2103066071838466494) · [详情页](./prompts/opus55-moritzkremb-466494.md)
-
----
-
-### 3. [Website motion showreel](./prompts/opus55-melvynx-638493.md)
-
-A short portfolio style motion piece based on a website and animated with Canvas, SVG, and GSAP.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/melvynx-638493.md…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/melvynx-638493.md
-
-Summary: A short portfolio style motion piece based on a website and animated with Canvas, SVG, and GSAP.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · svg · gsap · **来源:** [melvynx](https://x.com/melvynx/status/2103714680577638493) · [详情页](./prompts/opus55-melvynx-638493.md)
-
----
-
-### 4. [Morphing UI states](./prompts/opus55-twoclipping-402193.md)
-
-A shape changes through multiple interface states, showing how SVG motion can connect product moments.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/twoclipping-40219…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/twoclipping-402193.md
-
-Summary: A shape changes through multiple interface states, showing how SVG motion can connect product moments.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · svg · **来源:** [twoclipping](https://x.com/twoclipping/status/2103273003555402193) · [详情页](./prompts/opus55-twoclipping-402193.md)
-
----
-
-### 5. [Motion designer showreel](./prompts/opus55-ajith-io-890146.md)
-
-A fifteen second brief asking for a striking animated design portfolio piece.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/ajith-io-890146.m…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/ajith-io-890146.md
-
-Summary: A fifteen second brief asking for a striking animated design portfolio piece.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · **来源:** [ajith_io](https://x.com/ajith_io/status/2103449416325890146) · [详情页](./prompts/opus55-ajith-io-890146.md)
-
----
-
-### 6. [Infinite zoom collage](./prompts/opus55-koldo2k-778767.md)
-
-A looping zoom through connected landscapes and vintage objects, with layered imagery and sound.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/koldo2k-778767.md…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/koldo2k-778767.md
-
-Summary: A looping zoom through connected landscapes and vintage objects, with layered imagery and sound.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · ai-image · **来源:** [koldo2k](https://x.com/koldo2k/status/2103129343253778767) · [详情页](./prompts/opus55-koldo2k-778767.md)
-
----
-
-### 7. [Animated recipe explainer](./prompts/opus55-ror-fly-880547.md)
-
-A cooking recipe is translated into a JavaScript or HTML motion graphic.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/ror-fly-880547.md…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/ror-fly-880547.md
-
-Summary: A cooking recipe is translated into a JavaScript or HTML motion graphic.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · **来源:** [Ror_Fly](https://x.com/Ror_Fly/status/2102853258582880547) · [详情页](./prompts/opus55-ror-fly-880547.md)
-
----
-
-### 8. [Inference startup explainer](./prompts/opus55-deedydas-252537.md)
-
-A concise animated product story for an inference startup, using SVG and GSAP.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/deedydas-252537.m…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/deedydas-252537.md
-
-Summary: A concise animated product story for an inference startup, using SVG and GSAP.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · svg · gsap · **来源:** [deedydas](https://x.com/deedydas/status/2102787937482252537) · [详情页](./prompts/opus55-deedydas-252537.md)
-
----
-
-### 9. [Product UI story](./prompts/opus55-verbove-268381.md)
-
-An input driven product walkthrough built from real interface states and brand assets.
-
-<details>
-<summary><strong>查看提示词</strong> — Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/verbove-268381.md…</summary>
-
-~~~~text
-Prompt archived upstream: https://github.com/yihui-dev/awesome-opus5-5-videos/blob/1c092195b7bda246455827bc0be820be6d6a7b97/prompts/verbove-268381.md
-
-Summary: An input driven product walkthrough built from real interface states and brand assets.
-~~~~
-
-</details>
-
-**模型基线:** Claude Opus 5.5 Baseline · canvas · **来源:** [verbove](https://x.com/verbove/status/2103483957266268381) · [详情页](./prompts/opus55-verbove-268381.md)
-
----
-
 
 ## 如何使用提示词
 
@@ -360,14 +345,14 @@ Summary: An input driven product walkthrough built from real interface states an
 
 ## BeatAPI 预占位与常青开源矩阵
 
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6
-- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker
-- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton
-- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
+- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
 
 ## 版权与署名说明
 
-所有条目均保留原作者署名与原帖链接，仓库脚本采用 MIT 协议，第三方作品版权归原作者所有，详见 [LICENSE.md](./LICENSE.md)。
+全部 60 张预览图均由 BeatAPI 自托管并保留原作者署名，不含第三方聚合站链接。详见 [LICENSE.md](./LICENSE.md)。

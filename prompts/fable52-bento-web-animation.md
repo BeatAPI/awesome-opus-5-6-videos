@@ -2,7 +2,7 @@
 
 > 便当网站动效对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm"><img src="../assets/previews/fable52-bento-web-animation.webp" alt="Bento website motion comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0cc1c6fa525c66153cff2abed8069ca414da9db22cee87c7f31f0c11e86cf31c.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-bento-web-animation.webp" alt="Bento website motion comparison" width="720" /></a>
 
 ## Metadata
 

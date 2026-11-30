@@ -2,7 +2,7 @@
 
 > 跨时代猫咪动画
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2ec0b5e22572afce9c485839997fc925e2773139989159f6da40e0189a66e04d.webm"><img src="../assets/previews/fable52-cat-through-eras.webp" alt="A cat travels through eras" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2ec0b5e22572afce9c485839997fc925e2773139989159f6da40e0189a66e04d.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-cat-through-eras.webp" alt="A cat travels through eras" width="720" /></a>
 
 ## Metadata
 

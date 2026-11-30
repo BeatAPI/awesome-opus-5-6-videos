@@ -1,6 +1,6 @@
 # Derivative lesson animation
 
-<img src="../assets/previews/opus55-linearuncle-971663.webp" alt="Derivative lesson animation" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-linearuncle-971663.webp" alt="Derivative lesson animation" width="720" />
 
 ## Metadata
 

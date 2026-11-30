@@ -2,7 +2,7 @@
 
 > 风格化 MMO 世界
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm"><img src="../assets/previews/fable52-stylized-mmo-world.webp" alt="Stylized MMO world" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/0e81cadddd63486afcec99adb1a71690b52dfac4496b5aa5da05aba5cfebe635.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-stylized-mmo-world.webp" alt="Stylized MMO world" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > HyperFrames 可编辑视频重建
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm"><img src="../assets/previews/fable52-editable-video-recreation.webp" alt="Editable video recreation with HyperFrames" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fa772ba8d7fabccbe8079c8f13a04566cf130d258c2217cb074929ca29ca120c.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-editable-video-recreation.webp" alt="Editable video recreation with HyperFrames" width="720" /></a>
 
 ## Metadata
 

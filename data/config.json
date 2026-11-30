@@ -133,5 +133,6 @@
       "在 Claude Code / Codex 中配合 Three.js、GSAP、Remotion 或 HyperFrames，即可稳定输出 60fps 代码动画视频。"
     ],
     "credits": "全部 60 张预览图均由 BeatAPI 自托管并保留原作者署名，不含第三方聚合站链接。详见 [LICENSE.md](./LICENSE.md)。"
-  }
+  },
+  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-opus-5-6-videos/readme-hero.webp"
 }

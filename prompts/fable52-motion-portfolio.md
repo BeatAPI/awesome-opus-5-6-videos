@@ -2,7 +2,7 @@
 
 > 动态设计作品集短片
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm"><img src="../assets/previews/fable52-motion-portfolio.webp" alt="Motion-design portfolio film" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/37b19ae20434a00405e9100876b49b0a997307276f6ed9d8cca05b7023d2255f.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-motion-portfolio.webp" alt="Motion-design portfolio film" width="720" /></a>
 
 ## Metadata
 

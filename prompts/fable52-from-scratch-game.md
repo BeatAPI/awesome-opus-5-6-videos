@@ -2,7 +2,7 @@
 
 > 从零构建的游戏演示
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a182cb05512d1aaaaf79a1fc3c5db05fca9c7982c6253fca3ac15e3f6ba139f1.webm"><img src="../assets/previews/fable52-from-scratch-game.webp" alt="A game built from scratch" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a182cb05512d1aaaaf79a1fc3c5db05fca9c7982c6253fca3ac15e3f6ba139f1.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-from-scratch-game.webp" alt="A game built from scratch" width="720" /></a>
 
 ## Metadata
 

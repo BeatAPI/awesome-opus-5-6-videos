@@ -2,7 +2,7 @@
 
 > Claude 吉祥物演化动画对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm"><img src="../assets/previews/fable52-mascot-evolution.webp" alt="Claude mascot evolution comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5ef86d746b0ecd70a89035c5ad00929657ade4c15cd387f86ffc64cc1ada42a8.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-mascot-evolution.webp" alt="Claude mascot evolution comparison" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 独轮车杂耍鹈鹕对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/9447c999d2f0991b503d0c84058f6148a0664118281016e7701549a20d755d39.webm"><img src="../assets/previews/fable52-pelican-unicycle-comparison.webp" alt="Juggling pelican on a unicycle" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/9447c999d2f0991b503d0c84058f6148a0664118281016e7701549a20d755d39.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-pelican-unicycle-comparison.webp" alt="Juggling pelican on a unicycle" width="720" /></a>
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Motion graphics · @nolkeeg · 635633
 
-<img src="../assets/previews/opus55-nolkeeg-635633.webp" alt="Motion graphics · @nolkeeg · 635633" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-nolkeeg-635633.webp" alt="Motion graphics · @nolkeeg · 635633" width="720" />
 
 ## Metadata
 

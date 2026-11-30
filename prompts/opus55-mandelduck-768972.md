@@ -1,6 +1,6 @@
 # Painting world exploration
 
-<img src="../assets/previews/opus55-mandelduck-768972.webp" alt="Painting world exploration" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-mandelduck-768972.webp" alt="Painting world exploration" width="720" />
 
 ## Metadata
 

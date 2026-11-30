@@ -2,7 +2,7 @@
 
 > 三种手绘风格动画
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b2b77f5c8a4af718693e90789cc893bc87ee38837400b6b164fb9625dbbce7df.webm"><img src="../assets/previews/fable52-hand-painted-canvas.webp" alt="Three painted animation styles" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b2b77f5c8a4af718693e90789cc893bc87ee38837400b6b164fb9625dbbce7df.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-hand-painted-canvas.webp" alt="Three painted animation styles" width="720" /></a>
 
 ## Metadata
 

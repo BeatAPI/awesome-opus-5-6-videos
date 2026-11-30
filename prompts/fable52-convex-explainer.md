@@ -2,7 +2,7 @@
 
 > Convex 产品讲解动画
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm"><img src="../assets/previews/fable52-convex-explainer.webp" alt="Convex product explainer" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/30fab3095b5bedbdb67c51863c2f03195015b252ef45d542cd4d9af39191c1b8.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-convex-explainer.webp" alt="Convex product explainer" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 猫咪动作动画对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm"><img src="../assets/previews/fable52-cat-motion-comparison.webp" alt="Cat animation comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2b640e55825e2e7a36197765fb32306e72ffdbee8836c105b2e74c4297eace65.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-cat-motion-comparison.webp" alt="Cat animation comparison" width="720" /></a>
 
 ## Metadata
 

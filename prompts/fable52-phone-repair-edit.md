@@ -2,7 +2,7 @@
 
 > 手机维修素材剪辑
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm"><img src="../assets/previews/fable52-phone-repair-edit.webp" alt="Phone repair footage edit" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f10c521abbd95e9337889efcead5ffa30363c638fedcfe0710f5916c45620436.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-phone-repair-edit.webp" alt="Phone repair footage edit" width="720" /></a>
 
 ## Metadata
 

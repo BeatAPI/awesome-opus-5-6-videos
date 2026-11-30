@@ -2,7 +2,7 @@
 
 > 海边工作台物理演示
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm"><img src="../assets/previews/fable52-beach-workstation.webp" alt="Beach workstation physics" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/f2c4dd5a2518b695ea717c5975de495396bc447af16270f377c0df2fb222c2be.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-beach-workstation.webp" alt="Beach workstation physics" width="720" /></a>
 
 ## Metadata
 

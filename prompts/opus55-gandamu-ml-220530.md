@@ -1,6 +1,6 @@
 # 1990s demoscene
 
-<img src="../assets/previews/opus55-gandamu-ml-220530.webp" alt="1990s demoscene" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-gandamu-ml-220530.webp" alt="1990s demoscene" width="720" />
 
 ## Metadata
 

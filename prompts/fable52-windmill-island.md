@@ -2,7 +2,7 @@
 
 > 风车岛对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm"><img src="../assets/previews/fable52-windmill-island.webp" alt="Windmill island comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/5080c76d59472ea1401cc9e061d90269613f04a3751d974f9459dafc06ea00ff.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-windmill-island.webp" alt="Windmill island comparison" width="720" /></a>
 
 ## Metadata
 

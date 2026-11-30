@@ -2,7 +2,7 @@
 
 > 设计 Skill 制作咖啡网站
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/74ad1e11736dc544a6e31bf9d5c5bf05625961d19b8a5ba259df9786a683b279.webm"><img src="../assets/previews/fable52-coffee-site-skill.webp" alt="Coffee website with a design skill" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/74ad1e11736dc544a6e31bf9d5c5bf05625961d19b8a5ba259df9786a683b279.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-coffee-site-skill.webp" alt="Coffee website with a design skill" width="720" /></a>
 
 ## Metadata
 

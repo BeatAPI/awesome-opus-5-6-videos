@@ -2,7 +2,7 @@
 
 > 骑车孔雀
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb8f3af97d1eb0f17da55d93b6cd2baa130db6412ec805441f5d45a488c7c217.webm"><img src="../assets/previews/fable52-cycling-peacock.webp" alt="Cycling peacock" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb8f3af97d1eb0f17da55d93b6cd2baa130db6412ec805441f5d45a488c7c217.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-cycling-peacock.webp" alt="Cycling peacock" width="720" /></a>
 
 ## Metadata
 

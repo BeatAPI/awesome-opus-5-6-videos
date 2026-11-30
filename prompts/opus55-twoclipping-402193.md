@@ -1,6 +1,6 @@
 # Morphing UI states
 
-<img src="../assets/previews/opus55-twoclipping-402193.webp" alt="Morphing UI states" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-twoclipping-402193.webp" alt="Morphing UI states" width="720" />
 
 ## Metadata
 

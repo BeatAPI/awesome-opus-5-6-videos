@@ -2,7 +2,7 @@
 
 > 梦境世界乘船之旅
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm"><img src="../assets/previews/fable52-dream-world-boat.webp" alt="Boat ride through dream worlds" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/88671a9ba121f24afbb8fa4217c61bfc7f4c5e0fae85d9091bd5078ac723d6c2.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-dream-world-boat.webp" alt="Boat ride through dream worlds" width="720" /></a>
 
 ## Metadata
 

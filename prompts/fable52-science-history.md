@@ -2,7 +2,7 @@
 
 > 科学史之旅
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm"><img src="../assets/previews/fable52-science-history.webp" alt="Journey through science history" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/b79d8495c24de091581425054fd18f2998bc2b54b6ee994b6fc55056289e2de1.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-science-history.webp" alt="Journey through science history" width="720" /></a>
 
 ## Metadata
 

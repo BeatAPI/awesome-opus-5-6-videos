@@ -2,7 +2,7 @@
 
 > 已有歌曲的音乐视频
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm"><img src="../assets/previews/fable52-supplied-song-mv.webp" alt="Music video from a supplied song" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/fb759ca13a548b88d008283a6552744b41d2da0ce4794592eda44315e5c4feda.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-supplied-song-mv.webp" alt="Music video from a supplied song" width="720" /></a>
 
 ## Metadata
 

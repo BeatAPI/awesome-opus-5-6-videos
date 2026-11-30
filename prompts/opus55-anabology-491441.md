@@ -1,6 +1,6 @@
 # Music led progress montage
 
-<img src="../assets/previews/opus55-anabology-491441.webp" alt="Music led progress montage" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-anabology-491441.webp" alt="Music led progress montage" width="720" />
 
 ## Metadata
 

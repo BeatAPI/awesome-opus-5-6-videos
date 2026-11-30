@@ -1,6 +1,6 @@
 # 3D scene · @RaphaelAubryy · 190360
 
-<img src="../assets/previews/opus55-raphaelaubryy-190360.webp" alt="3D scene · @RaphaelAubryy · 190360" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-raphaelaubryy-190360.webp" alt="3D scene · @RaphaelAubryy · 190360" width="720" />
 
 ## Metadata
 

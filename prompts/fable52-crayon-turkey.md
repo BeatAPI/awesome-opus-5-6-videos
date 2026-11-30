@@ -2,7 +2,7 @@
 
 > 蜡笔火鸡活了过来
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/974d7c77c1225df5d3a39c61c78ae7174c7fd90cc30faa2f352495a62f9d5740.webm"><img src="../assets/previews/fable52-crayon-turkey.webp" alt="Crayon turkey comes alive" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/974d7c77c1225df5d3a39c61c78ae7174c7fd90cc30faa2f352495a62f9d5740.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-crayon-turkey.webp" alt="Crayon turkey comes alive" width="720" /></a>
 
 ## Metadata
 

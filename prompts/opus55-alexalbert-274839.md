@@ -1,6 +1,6 @@
 # Historic city reconstruction
 
-<img src="../assets/previews/opus55-alexalbert-274839.webp" alt="Historic city reconstruction" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-alexalbert-274839.webp" alt="Historic city reconstruction" width="720" />
 
 ## Metadata
 

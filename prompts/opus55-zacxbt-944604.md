@@ -1,6 +1,6 @@
 # Pixel wizard in one HTML file
 
-<img src="../assets/previews/opus55-zacxbt-944604.webp" alt="Pixel wizard in one HTML file" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-zacxbt-944604.webp" alt="Pixel wizard in one HTML file" width="720" />
 
 ## Metadata
 

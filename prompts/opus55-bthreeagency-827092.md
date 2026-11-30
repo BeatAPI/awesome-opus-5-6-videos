@@ -1,6 +1,6 @@
 # Badge unlock motion
 
-<img src="../assets/previews/opus55-bthreeagency-827092.webp" alt="Badge unlock motion" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-bthreeagency-827092.webp" alt="Badge unlock motion" width="720" />
 
 ## Metadata
 

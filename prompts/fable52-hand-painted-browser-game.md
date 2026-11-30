@@ -2,7 +2,7 @@
 
 > 手绘风浏览器游戏
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/8aad5fe79c65a5078dfe9e334768d1c384dc0123035465e2922d71f726c31807.webm"><img src="../assets/previews/fable52-hand-painted-browser-game.webp" alt="Hand-painted browser game" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/8aad5fe79c65a5078dfe9e334768d1c384dc0123035465e2922d71f726c31807.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-hand-painted-browser-game.webp" alt="Hand-painted browser game" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 伊斯坦布尔场景
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm"><img src="../assets/previews/fable52-istanbul-scene.webp" alt="Istanbul scene" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/86080cd6a35b199959fb5e0f7d8bbd5cdaabd3856c6ad9b2ea03798d72605aab.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-istanbul-scene.webp" alt="Istanbul scene" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 可复用发布片场景
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm"><img src="../assets/previews/fable52-launch-film-skill.webp" alt="Reusable launch-film scenes" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/525cffda8e7f166ac50300004c1c88c69486858d23a2fd1222ca4f3c20020173.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-launch-film-skill.webp" alt="Reusable launch-film scenes" width="720" /></a>
 
 ## Metadata
 

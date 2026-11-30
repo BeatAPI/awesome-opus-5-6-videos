@@ -2,7 +2,7 @@
 
 > Blender 中的 Claude 工作室
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm"><img src="../assets/previews/fable52-blender-claude-room.webp" alt="A Claude workspace in Blender" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/06c8bef687e0bdd1af3eec3410f30d98899d5015538bd03382bfacc3c3a21352.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-blender-claude-room.webp" alt="A Claude workspace in Blender" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 友好巨龙骑乘演示
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c73e78e64d072f7a3d0acdf9f308047e2d6492acd106ccd7a61862d3d033fd0a.webm"><img src="../assets/previews/fable52-friendly-dragon-ride.webp" alt="Friendly dragon ride" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c73e78e64d072f7a3d0acdf9f308047e2d6492acd106ccd7a61862d3d033fd0a.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-friendly-dragon-ride.webp" alt="Friendly dragon ride" width="720" /></a>
 
 ## Metadata
 

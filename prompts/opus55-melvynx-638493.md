@@ -1,6 +1,6 @@
 # Website motion showreel
 
-<img src="../assets/previews/opus55-melvynx-638493.webp" alt="Website motion showreel" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-melvynx-638493.webp" alt="Website motion showreel" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Infinite zoom collage
 
-<img src="../assets/previews/opus55-koldo2k-778767.webp" alt="Infinite zoom collage" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-koldo2k-778767.webp" alt="Infinite zoom collage" width="720" />
 
 ## Metadata
 

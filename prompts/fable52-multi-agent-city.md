@@ -2,7 +2,7 @@
 
 > 分工协作制作的城市
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm"><img src="../assets/previews/fable52-multi-agent-city.webp" alt="A city built with specialized agents" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7e0b396775dfd2fcf394db480aa150d20ce2108d6d563576d05946e6d5aa23af.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-multi-agent-city.webp" alt="A city built with specialized agents" width="720" /></a>
 
 ## Metadata
 

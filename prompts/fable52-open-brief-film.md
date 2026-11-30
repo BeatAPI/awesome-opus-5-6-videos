@@ -2,7 +2,7 @@
 
 > 开放命题创意短片
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c75632941fc9975d959eb1b43f82cb0902d1f58f273f15fac45e0748adcabce5.webm"><img src="../assets/previews/fable52-open-brief-film.webp" alt="Open-brief creative film" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c75632941fc9975d959eb1b43f82cb0902d1f58f273f15fac45e0748adcabce5.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-open-brief-film.webp" alt="Open-brief creative film" width="720" /></a>
 
 ## Metadata
 

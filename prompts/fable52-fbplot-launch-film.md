@@ -2,7 +2,7 @@
 
 > FBPlot 软件宣传片
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm"><img src="../assets/previews/fable52-fbplot-launch-film.webp" alt="FBPlot software launch film" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/2f32101509c86e308cbbf7ee403caef47d71628fe2b63695ebdd7949a1b2454f.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-fbplot-launch-film.webp" alt="FBPlot software launch film" width="720" /></a>
 
 ## Metadata
 

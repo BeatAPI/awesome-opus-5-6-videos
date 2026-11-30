@@ -2,7 +2,7 @@
 
 > 剑齿虎捕猎动画
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm"><img src="../assets/previews/fable52-sabertooth-hunt.webp" alt="Saber-toothed tiger hunt" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/77e689ab192f795200478bf79770a111290bb040eb4f9d44c600f9f0ceb83212.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-sabertooth-hunt.webp" alt="Saber-toothed tiger hunt" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 卷轴风 AI 编程路线
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm"><img src="../assets/previews/fable52-coding-scroll.webp" alt="AI coding roadmap as a scroll" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cc80b91805c1983c760f89df73e079da856129e007d594da03906fb6ac3d00fb.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-coding-scroll.webp" alt="AI coding roadmap as a scroll" width="720" /></a>
 
 ## Metadata
 

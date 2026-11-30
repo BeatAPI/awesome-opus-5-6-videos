@@ -1,6 +1,6 @@
 # Motion graphics · @jackfriks · 338762
 
-<img src="../assets/previews/opus55-jackfriks-338762.webp" alt="Motion graphics · @jackfriks · 338762" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-jackfriks-338762.webp" alt="Motion graphics · @jackfriks · 338762" width="720" />
 
 ## Metadata
 

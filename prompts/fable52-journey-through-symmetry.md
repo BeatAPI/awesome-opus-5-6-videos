@@ -2,7 +2,7 @@
 
 > 对称性之旅
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm"><img src="../assets/previews/fable52-journey-through-symmetry.webp" alt="A journey through symmetry" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/3f18bad1c4012a2f3b146412468350396f57799055d5ed3b4a39cccf5493f532.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-journey-through-symmetry.webp" alt="A journey through symmetry" width="720" /></a>
 
 ## Metadata
 

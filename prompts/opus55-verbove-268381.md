@@ -1,6 +1,6 @@
 # Product UI story
 
-<img src="../assets/previews/opus55-verbove-268381.webp" alt="Product UI story" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-verbove-268381.webp" alt="Product UI story" width="720" />
 
 ## Metadata
 

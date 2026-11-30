@@ -2,7 +2,7 @@
 
 > LLM 原理讲解动效
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm"><img src="../assets/previews/fable52-llm-explainer.webp" alt="LLM explainer motion graphic" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/4d77c759ab5a9fda9b5256d1b97051d7564a538c1d005cca11a0c3c0053d6fbd.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-llm-explainer.webp" alt="LLM explainer motion graphic" width="720" /></a>
 
 ## Metadata
 

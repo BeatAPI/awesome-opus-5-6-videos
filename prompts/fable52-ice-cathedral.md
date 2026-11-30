@@ -2,7 +2,7 @@
 
 > 冰之大教堂对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm"><img src="../assets/previews/fable52-ice-cathedral.webp" alt="Cathedral of ice comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/c000f5185a209001311a4998cffe3edbb4beddf8b48b897d70a9d1c6ce168a0e.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-ice-cathedral.webp" alt="Cathedral of ice comparison" width="720" /></a>
 
 ## Metadata
 

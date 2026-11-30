@@ -2,7 +2,7 @@
 
 > 果冻小熊猫模拟
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a885fb353366864f77b419ae9f6b91310e68678a78f3e703e6c237724b644fcf.webm"><img src="../assets/previews/fable52-jelly-red-pandas.webp" alt="Jelly red panda simulation" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/a885fb353366864f77b419ae9f6b91310e68678a78f3e703e6c237724b644fcf.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-jelly-red-pandas.webp" alt="Jelly red panda simulation" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > Mineral Zone 预告片剪辑
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/18cd4b151acc5f267c76cb82b2396d34d3ebe79ac8284ebeb8bf72d8d92704fd.webm"><img src="../assets/previews/fable52-mineral-zone-trailer.webp" alt="Mineral Zone trailer edit" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/18cd4b151acc5f267c76cb82b2396d34d3ebe79ac8284ebeb8bf72d8d92704fd.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-mineral-zone-trailer.webp" alt="Mineral Zone trailer edit" width="720" /></a>
 
 ## Metadata
 

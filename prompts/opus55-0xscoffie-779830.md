@@ -1,6 +1,6 @@
 # Motion graphics · @0xScoffie · 779830
 
-<img src="../assets/previews/opus55-0xscoffie-779830.webp" alt="Motion graphics · @0xScoffie · 779830" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-0xscoffie-779830.webp" alt="Motion graphics · @0xScoffie · 779830" width="720" />
 
 ## Metadata
 

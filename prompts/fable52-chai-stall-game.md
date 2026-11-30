@@ -2,7 +2,7 @@
 
 > 茶摊经营游戏对比
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cf1bfc84935d7fdd67d1615bd2e29f841f57ded709e90a88e5fd41e0841e357c.webm"><img src="../assets/previews/fable52-chai-stall-game.webp" alt="Chai stall game comparison" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/cf1bfc84935d7fdd67d1615bd2e29f841f57ded709e90a88e5fd41e0841e357c.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-chai-stall-game.webp" alt="Chai stall game comparison" width="720" /></a>
 
 ## Metadata
 

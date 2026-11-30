@@ -2,7 +2,7 @@
 
 > 孟买集市镜头组
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm"><img src="../assets/previews/fable52-bombay-bazaar.webp" alt="Bombay bazaar camera sequence" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/060ebb282e7907c1b88ca587b1948b81a083ff1259ab8c53880a872e8210dd87.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-bombay-bazaar.webp" alt="Bombay bazaar camera sequence" width="720" /></a>
 
 ## Metadata
 

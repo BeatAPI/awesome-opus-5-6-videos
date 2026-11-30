@@ -1,6 +1,6 @@
 # Motion graphics · @levabashidze · 184909
 
-<img src="../assets/previews/opus55-levabashidze-184909.webp" alt="Motion graphics · @levabashidze · 184909" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/opus55-levabashidze-184909.webp" alt="Motion graphics · @levabashidze · 184909" width="720" />
 
 ## Metadata
 

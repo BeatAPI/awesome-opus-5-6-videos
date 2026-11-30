@@ -2,7 +2,7 @@
 
 > 传送门连接的 3D 世界
 
-<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm"><img src="../assets/previews/fable52-portal-worlds.webp" alt="Portal-linked 3D worlds" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/fable-5-2/7f7b3de9f0248686876530909b5a06ae10c1a88a82b9736ac9d632179b8b3f4d.webm"><img src="https://media.beatapi.io/showcase/awesome-opus-5-6-videos/previews/fable52-portal-worlds.webp" alt="Portal-linked 3D worlds" width="720" /></a>
 
 ## Metadata
 

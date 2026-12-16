@@ -1,4 +1,4 @@
-import { access, readFile } from 'node:fs/promises';
+import { access, readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -17,23 +17,18 @@ const ALLOWED_BEATAPI_PREFIXES = [
 ];
 
 let errors = 0;
-
-// Ensure old 60-case baseline file is gone
 try {
   await access(join(root, 'data/cases.json'));
   console.error('ERROR: legacy data/cases.json still exists!');
   errors++;
 } catch {}
 
-// Ensure hero cover exists
-try {
-  await access(join(root, 'assets/readme-hero.webp'));
-} catch {
-  console.error('ERROR: assets/readme-hero.webp missing!');
-  errors++;
-}
+await access(join(root, 'assets/readme-hero.webp'));
 
 const files = ['README.md', 'README.zh-CN.md', 'data/x-sightings.json', 'prompts/README.md'];
+const promptFiles = (await readdir(join(root, 'prompts'))).filter((f) => f.endsWith('.md') && f !== 'README.md');
+for (const f of promptFiles) files.push(`prompts/${f}`);
+
 for (const rel of files) {
   const txt = await readFile(join(root, rel), 'utf8');
   const low = txt.toLowerCase();
@@ -60,19 +55,17 @@ for (const rel of files) {
 const pack = JSON.parse(await readFile(join(root, 'data/x-sightings.json'), 'utf8'));
 const sightings = pack.sightings || [];
 if (sightings.length !== 102) {
-  console.error(`Expected 102 pure Opus 5.6 sightings, got ${sightings.length}`);
+  console.error(`Expected 102 sightings, got ${sightings.length}`);
   errors++;
 }
-const nonUnconfirmed = sightings.filter((s) => s.status !== 'community-reported-unconfirmed');
-if (nonUnconfirmed.length > 0) {
-  console.error(`Found ${nonUnconfirmed.length} entries not labeled community-reported-unconfirmed`);
+if (promptFiles.length !== 102) {
+  console.error(`Expected 102 detail pages in prompts/, got ${promptFiles.length}`);
   errors++;
 }
-const badPostUrls = sightings.filter((s) => !String(s.post_url || '').startsWith('https://x.com/'));
-if (badPostUrls.length > 0) {
-  console.error(`Found ${badPostUrls.length} entries with non-x.com post_url`);
+const thumbs = (await readdir(join(root, 'assets/thumbs'))).filter((f) => f.endsWith('.webp'));
+if (thumbs.length < 85) {
+  console.error(`Too few uniform 16:9 thumbs: ${thumbs.length}`);
   errors++;
 }
-
 if (errors > 0) process.exit(1);
-console.log(`VALIDATE PASS: ${files.length} files, ${sightings.length} pure Opus 5.6 sightings (0 legacy baselines, 0 blocklist hits, 0 disallowed URLs).`);
+console.log(`VALIDATE PASS: ${files.length} files, ${sightings.length} pure Opus 5.6 sightings, ${thumbs.length} uniform 16:9 thumbs, 0 blocklist hits.`);

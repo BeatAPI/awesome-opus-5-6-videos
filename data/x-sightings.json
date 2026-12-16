@@ -1,12 +1,12 @@
 {
   "pack_name": "claude-opus-5-6-x-sightings",
   "collected_at": "2026-12-16",
-  "window": "2026-11-24 to 2026-12-15",
+  "window": "2026-11-24 to 2026-12-16",
   "official_status": "unannounced-no-model-id-no-official-pricing",
   "current_live_opus": "claude-opus-5-5",
-  "total_count": 26,
+  "total_count": 102,
   "policy": {
-    "source_rule": "First-party X author status URLs verified from live search results only",
+    "source_rule": "First-party X author status URLs live-verified (HTTP 200) from search + public metadata only; zero fabricated IDs, zero legacy Opus 5.5/Fable 5.2 filler",
     "competitor_aggregators": "strictly_excluded",
     "status_label": "community-reported-unconfirmed"
   },
@@ -21,11 +21,16 @@
       "title": "Opus 5.6 (next) writes a custom WebGPU renderer from scratch in 2 hours",
       "summary_en": "Creator reports that a stealth-routed Opus 5.6 (next) checkpoint built an audiovisual piece titled 'Opus Creates' over 2 hours by writing its own WebGPU renderer from scratch—with no Three.js, no external libraries, no Blender, and no external visual or audio assets.",
       "summary_zh": "创作者报告灰度路由到的 Opus 5.6 (next) 在 2 小时内从零手写了一套原生 WebGPU 渲染器并完成名为《Opus Creates》的视听作品，不使用 Three.js、外部库、Blender 或任何外部贴图与音效素材，所有像素与声音均为纯代码计算。",
-      "tech_stack": ["WebGPU", "Vanilla JavaScript", "Procedural Audio"],
+      "tech_stack": [
+        "WebGPU",
+        "Vanilla JavaScript",
+        "Procedural Audio"
+      ],
       "observed_upgrade": "Sustained 2-hour autonomous graphics architecture design capable of writing low-level WebGPU pipelines and procedural audio without relying on high-level 3D frameworks.",
       "prompt_hint": "Create a self-contained audiovisual cinematic sequence in the browser by writing a custom WebGPU renderer and procedural audio synthesizer from scratch with zero external libraries or assets.",
       "metrics_note": "2-hour continuous build; pure code with zero external assets.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125765212133343232/img/whxoaXoAC31FWqET.jpg"
     },
     {
       "id": "x-02",
@@ -37,11 +42,17 @@
       "title": "One-shot WebGPU cinematic sequence: 100m tidal wave, 6,000 birds, and a million-star galaxy",
       "summary_en": "Breakdown of the native JavaScript and WebGPU sequence attributed to Opus 5.6: a continuous 2-hour build featuring a 100-meter tidal wave, 6,000 fragments morphing into birds, a million-star galaxy, seamless camera transitions, and a procedural soundtrack without Three.js or external textures.",
       "summary_zh": "拆解归因于 Opus 5.6 的原生 JS + WebGPU 电影级一镜到底序列（耗时 2 小时）：包含 100 米巨浪、6,000 个碎片化鸟、百万星辰银河、无缝镜头过渡与原创程序化音轨，全程零 Three.js、零外部贴图，每个物体与运镜均完全可编程。",
-      "tech_stack": ["WebGPU", "Native JavaScript", "Procedural Shaders", "Web Audio API"],
+      "tech_stack": [
+        "WebGPU",
+        "Native JavaScript",
+        "Procedural Shaders",
+        "Web Audio API"
+      ],
       "observed_upgrade": "Multi-act scene choreography, particle-to-boids morphing at scale (6,000+ instances), and synchronized camera-sound timing in a single continuous browser runtime.",
       "prompt_hint": "Direct a multi-act continuous camera shot in native JavaScript + WebGPU (ocean wave -> shattering flock of thousands of particles/birds -> starfield galaxy) with synchronized procedural music.",
       "metrics_note": "2-hour generation window; 6,000 animated fragments + 1M star field in one continuous shot.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125765212133343232/img/whxoaXoAC31FWqET.jpg"
     },
     {
       "id": "x-03",
@@ -53,11 +64,16 @@
       "title": "Single-HTML Three.js 81.6-second animated film 'The Tea Ride' with zero assets",
       "summary_en": "Tester showcases 'The Tea Ride', an 81.6-second Three.js animated film packaged inside a single HTML file with unified procedural score and zero external assets, sharing the full reproducible repository on GitHub.",
       "summary_zh": "测试者展示《The Tea Ride》——封装在单个 HTML 文件内的 81.6 秒 Three.js 完整动画短片，视觉与配乐全部纯代码实时生成、零外部素材，并在评论区开源了完整复现仓库。",
-      "tech_stack": ["Three.js", "Single-File HTML", "Web Audio API"],
+      "tech_stack": [
+        "Three.js",
+        "Single-File HTML",
+        "Web Audio API"
+      ],
       "observed_upgrade": "Higher lighting cohesion, cinematic pacing across an 81.6-second timeline, and cleaner asset-free Three.js geometry composition compared to earlier Opus 5.5 outputs.",
       "prompt_hint": "Build an ~80-second narrative Three.js animated short in a single HTML file where visuals and synchronized score are entirely procedural with zero external assets.",
       "metrics_note": "525.2K views on X; 81.6s single-file runtime; reproducible code published on GitHub.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX5qW2IaMAAtDJk.jpg"
     },
     {
       "id": "x-04",
@@ -69,11 +85,17 @@
       "title": "Prompt teardown of December stealth checkpoints: Sky Turtle voxel pagoda & endless train ride",
       "summary_en": "Comprehensive prompt breakdown covering how the Dec 2 Opus stealth checkpoint spontaneously placed the standard voxel pagoda garden onto the back of a giant sky turtle in a single HTML file, alongside a director-camera endless train ride prompt and the 20s Blender short 'Keep Warm'.",
       "summary_zh": "整理 12 月初灰度 checkpoint 的核心爆款 Prompt 拆解：在标准单 HTML 体素宝塔花园测试中，12 月 2 日灰度版本自主把整座花园建在巨型空中神龟背上；同时收录 60 秒 1080p/60fps 导演镜头无尽列车纯代码 Prompt 与 779K 浏览的 20 秒 Blender 短片《Keep Warm》。",
-      "tech_stack": ["Three.js", "Single-File HTML", "Blender Python", "Procedural Audio"],
+      "tech_stack": [
+        "Three.js",
+        "Single-File HTML",
+        "Blender Python",
+        "Procedural Audio"
+      ],
       "observed_upgrade": "Unprompted creative framing (sky turtle world-building) and self-verification loop instructions (rendering frames and checking screenshots before completion).",
       "prompt_hint": "Build a detailed voxel pagoda garden in a single Chrome-ready HTML file; or build an endless cinematic train ride with director camera cuts and screenshot self-check at 1080p 60fps.",
       "metrics_note": "References Dec 2 checkpoint behavior and a 779K-view 20s Blender short built from a single brief.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": null
     },
     {
       "id": "x-05",
@@ -85,11 +107,17 @@
       "title": "'The Last Boring Slide': 12.8M-view self-editing interactive presentation Artifact",
       "summary_en": "Viral Claude Artifact attributed to Opus 5.6 that opens as a dull corporate slide deck about the intelligence explosion and then begins rewriting and animating itself live, complete with a subtle callback to a 1-degree tilted arrow from an earlier slide.",
       "summary_zh": "现象级破圈作品《The Last Boring Slide》：以一份枯燥的默认 PPT 开场，随后在演示过程中开始实时自我改写与重构视觉动效，甚至在结尾用画面倾斜呼应前面某页偏转 1 度的箭头伏笔。作者更新披露等效 Opus 5.5 API 成本约 $90、约占周配额 2–3%。",
-      "tech_stack": ["Claude Artifacts", "HTML/CSS/JS", "Interactive SVG", "Procedural Animation"],
+      "tech_stack": [
+        "Claude Artifacts",
+        "HTML/CSS/JS",
+        "Interactive SVG",
+        "Procedural Animation"
+      ],
       "observed_upgrade": "Self-referential narrative taste, visual motif callbacks across an entire deck, and sustained aesthetic direction without detailed art-direction prompts.",
       "prompt_hint": "Make a presentation on the future of AI and the intelligence explosion with no anchor bias; make it the most elaborate, self-evolving presentation possible.",
       "metrics_note": "12.8M views, 41.6K likes, 3,285 reposts, 60.3K bookmarks; author reported ~$90 Opus 5.5-equivalent API cost (~2-3% of weekly plan usage). Community Notes attached.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": null
     },
     {
       "id": "x-06",
@@ -101,11 +129,17 @@
       "title": "Pure-code anime short with procedural visuals, music, and synthesized song",
       "summary_en": "Demonstrates an anime-style short generated entirely in code under Opus 5.6 stealth routing, where visuals, background music, and vocal/song elements are synthesized procedurally without external assets or video generation models.",
       "summary_zh": "展示 Opus 5.6 灰度路由生成的纯代码 2D 动漫短片，不调用任何视频生成模型或外部音视频素材，画面、背景配乐与歌曲全部由代码实时合成。",
-      "tech_stack": ["HTML5 Canvas", "SVG", "Web Audio API", "Procedural Synthesis"],
+      "tech_stack": [
+        "HTML5 Canvas",
+        "SVG",
+        "Web Audio API",
+        "Procedural Synthesis"
+      ],
       "observed_upgrade": "Coherent 2D anime staging, cel-style animation timing, and synchronized procedural audio/music synthesis in a single code artifact.",
       "prompt_hint": "Create a self-contained pure-code 2D anime short with synchronized procedural music and synthesized vocals, using zero external media files.",
       "metrics_note": "740.1K views, 4,688 likes, 209 reposts, 2,517 bookmarks.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX6yAgjbMAANFQv.jpg"
     },
     {
       "id": "x-07",
@@ -117,11 +151,17 @@
       "title": "Opus 5.5 Extra stealth-routed pure-code animation with public GitHub code",
       "summary_en": "Early pure-code animated short explicitly documented by the author as routed via 'Opus 5.5 Extra' inside Claude Code, accompanied by public GitHub source code and verification proof, sparking multiple side-by-side re-runs against standard Opus 5.5.",
       "summary_zh": "作者明确标注通过 Claude Code 内 'Opus 5.5 Extra' 灰度路由产出的纯代码动画短片，并在回复中公开 GitHub 源码、完整 Prompt 与探测证明，引发多位开发者用同一 Prompt 对照标准版 Opus 5.5 复测。",
-      "tech_stack": ["HTML/CSS/JS", "SVG", "Canvas", "Web Audio API"],
+      "tech_stack": [
+        "HTML/CSS/JS",
+        "SVG",
+        "Canvas",
+        "Web Audio API"
+      ],
       "observed_upgrade": "Cleaner frame-to-frame motion transitions and richer atmospheric detailing compared to identical-prompt runs on standard Opus 5.5.",
       "prompt_hint": "Generate a theatrical pure-code animation in one HTML file and expose deterministic timeline controls for inspection.",
       "metrics_note": "397.4K views; author linked reproducible GitHub repo and verification screenshots.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX5R33qacAEzyHm.jpg"
     },
     {
       "id": "x-08",
@@ -133,11 +173,17 @@
       "title": "Hands-on impressions: SVG polish, lighting details, and procedural emotional voice synthesis",
       "summary_en": "Tester highlights substantial gains over Opus 5.5 in SVG fidelity, Three.js lighting, small visual details, and pure-code sound/music synthesis (including rudimentary emotional voices without TTS), while flagging slower build latency on early checkpoints as an area needing optimization.",
       "summary_zh": "测试者总结早期灰度体验：在 SVG 精细度、Three.js 光影、小细节完成度以及无 TTS 纯代码音效/配乐（甚至能合成带情绪起伏的基础人声）上较 Opus 5.5 明显跃升，同时直言早期 checkpoint 生成耗时偏慢，上线前仍需优化速度。",
-      "tech_stack": ["SVG", "Three.js", "Web Audio API", "Procedural Voice Synthesis"],
+      "tech_stack": [
+        "SVG",
+        "Three.js",
+        "Web Audio API",
+        "Procedural Voice Synthesis"
+      ],
       "observed_upgrade": "Higher one-shot visual polish, micro-detail lighting, and procedural sound design; noted tradeoff of longer generation time on early stealth checkpoints.",
       "prompt_hint": "Combine high-detail SVG/Three.js lighting with procedural Web Audio sound effects and vocal-tract synthesis in a single pure-code demo.",
       "metrics_note": "Qualitative multi-demo review posted on day 1 of the Nov 24 stealth wave.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX6eMombAAA9CYw.jpg?name=orig"
     },
     {
       "id": "x-09",
@@ -149,11 +195,16 @@
       "title": "Opus 5.6 vs Opus 5.5 same-prompt animated SVG short film comparison",
       "summary_en": "Side-by-side pure-code animated SVG short film running the exact same prompt on Opus 5.6 and Opus 5.5 (with a follow-up clarifying the Opus 5.5 baseline came from a few weeks prior). Highlights dramatically smoother animation interpolation and cleaner seamless looping on 5.6.",
       "summary_zh": "使用完全相同的 Prompt 对比 Opus 5.6 与 Opus 5.5 生成纯代码 SVG 动画短片（作者补充 5.5 基线来自几周前的同 Prompt 实测），重点展示了 5.6 在动画插值顺滑度与循环无缝衔接上的显著优势。",
-      "tech_stack": ["Animated SVG", "CSS/JS Timing", "Pure Code"],
+      "tech_stack": [
+        "Animated SVG",
+        "CSS/JS Timing",
+        "Pure Code"
+      ],
       "observed_upgrade": "Smoother keyframe interpolation, fewer visual pops at loop boundaries, and stronger spatial consistency across pure-code SVG frames.",
       "prompt_hint": "Create a seamlessly looping animated SVG short film from a single prompt using pure code with zero external assets.",
       "metrics_note": "Direct side-by-side video comparison using shared prompt with @chetaslua.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125254332035588096/img/4TLDVUoh4vKvKS63.jpg"
     },
     {
       "id": "x-10",
@@ -165,11 +216,16 @@
       "title": "Word-for-word same prompt: Chinese junk in misty karst bay (Opus 5.5 vs Opus 5.6)",
       "summary_en": "Identical word-for-word 3D scene prompt ('grand Chinese junk sailing through a misty karst bay at dawn') rendered in Opus 5.5 (top) vs stealth Opus 5.6 (bottom), with full prompt published in the thread. Replies note better atmospheric detail on 5.6 while keeping expectations grounded.",
       "summary_zh": "一字不差使用同一 Prompt（“黎明薄雾喀斯特海湾中航行的中国古帆船”）对比 Opus 5.5（上）与灰度 Opus 5.6（下）的交互式 3D 场景，并在子帖公开完整 Prompt；评论区理性评价“5.6 细节与氛围确实更优，但不至于完全碾压 5.5”。",
-      "tech_stack": ["Three.js", "WebGL", "Procedural 3D Scene"],
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "Procedural 3D Scene"
+      ],
       "observed_upgrade": "Richer atmospheric fog, karst silhouette layering, water reflections, and vessel geometry detail from an identical prompt.",
       "prompt_hint": "Build from scratch a fully interactive, cinematic, stylized 3D scene of a grand Chinese junk sailing through a misty karst bay at dawn surrounded by tall limestone karst towers.",
       "metrics_note": "24.7K views; full reproducible prompt included; balanced skeptical/positive replies.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125562778916163584/img/CJD6xB6RDqkQz-52.jpg"
     },
     {
       "id": "x-11",
@@ -181,11 +237,15 @@
       "title": "Quality-vs-latency tradeoff: Opus 5.6 (1h 15m) vs Opus 5.5 (18m) sunset sky scene",
       "summary_en": "Controlled comparison highlighting the compute-time tradeoff in heavy visual coding: Opus 5.6 produced markedly stronger sunset lighting and sky gradients in 1 hour 15 minutes versus 18 minutes for Opus 5.5—framing the debate as '3x the quality for 4x the time'.",
       "summary_zh": "展示重度视觉编码任务中的质量与耗时权衡：同一日落天空场景，Opus 5.6 耗时 1 小时 15 分钟，Opus 5.5 耗时 18 分钟，作者将其概括为“3 倍画质换 4 倍耗时，这笔交易值不值？”。",
-      "tech_stack": ["Three.js", "Blender / Procedural Shaders"],
+      "tech_stack": [
+        "Three.js",
+        "Blender / Procedural Shaders"
+      ],
       "observed_upgrade": "More dramatic volumetric sunset skies and surface shading when the model is allowed to run extended iterative reasoning loops, at the cost of much longer wall-clock time.",
       "prompt_hint": "Generate a realistic sunset sky and exterior environment scene, logging exact wall-clock completion time across model versions.",
       "metrics_note": "Opus 5.6: 75 min vs Opus 5.5: 18 min (4.17x runtime).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125671357945978880/img/ZRLDo-zQpWnuSd_G.jpg"
     },
     {
       "id": "x-12",
@@ -197,11 +257,14 @@
       "title": "Faster AND higher fidelity in Nov 25 test: Opus 5.6 (21 min) vs Opus 5.5 (33 min)",
       "summary_en": "Side-by-side 3D build where stealth-routed Opus 5.6 completed in 21 minutes with visibly higher quality than Opus 5.5's 33-minute run, suggesting improved efficiency on well-scoped tasks.",
       "summary_zh": "11 月 25 日同任务 3D 对比：灰度 Opus 5.6 仅用 21 分钟即交出更高完成度成品，短于 Opus 5.5 的 33 分钟，显示在边界清晰的任务上兼顾了提速与提质。",
-      "tech_stack": ["Three.js / Blender 3D"],
+      "tech_stack": [
+        "Three.js / Blender 3D"
+      ],
       "observed_upgrade": "36% faster completion time alongside cleaner geometry and shading compared to Opus 5.5 on the same scene.",
       "prompt_hint": "Run an identical multi-step 3D scene brief on Opus 5.5 and stealth-routed Opus 5.6, recording total wall-clock time and visual defects.",
       "metrics_note": "29.8K views; Opus 5.6: 21 min vs Opus 5.5: 33 min.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125664426296549376/img/DaHpRys37afmpq-u.jpg"
     },
     {
       "id": "x-13",
@@ -213,11 +276,14 @@
       "title": "Dec 1 Medium-effort test: Opus 5.6 (55 min) vs Opus 5.5 (21 min) sparks speed debate",
       "summary_en": "December 1 comparison at Medium effort shows stealth Opus 5.6 delivering movie-like 3D polish in 55 minutes vs 21 minutes on Opus 5.5, fueling developer debate over whether newer December checkpoints trade speed for deeper multi-pass refinement.",
       "summary_zh": "12 月 1 日 Medium 档位盲测（129.6K 浏览）：Opus 5.6 耗时 55 分钟呈现电影级细节，Opus 5.5 耗时 21 分钟，引发开发者热议“12 月新 checkpoint 是否用更长推理时间换取更高成片上限”。",
-      "tech_stack": ["Three.js / Blender 3D"],
+      "tech_stack": [
+        "Three.js / Blender 3D"
+      ],
       "observed_upgrade": "Significantly deeper iterative visual refinement at Medium effort, paired with 2.6x longer runtime compared to Opus 5.5.",
       "prompt_hint": "Fix effort level to Medium on both checkpoints and compare total runtime vs final rendered animation polish.",
       "metrics_note": "129.6K views; Opus 5.6: 55 min (medium) vs Opus 5.5: 21 min (medium).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127696486968254464/img/05cnUbhsCY9LGIhu.jpg"
     },
     {
       "id": "x-14",
@@ -229,11 +295,15 @@
       "title": "Opus-next vs Opus 5.5 pure-code creative coding comparison with open GitHub source",
       "summary_en": "Developer runs an identical pure-code creative-coding prompt with zero external assets on Opus-next and Opus 5.5, noting more polished visual details and cinematic staging on Opus-next, while publishing the GitHub source and sharing the Karpathy verification check.",
       "summary_zh": "开发者在完全无外部素材条件下用同一 Prompt 对比 Opus-next 与 Opus 5.5，指出 Opus-next 在视觉细节打磨与电影感构图上更胜一筹，并在回复中公开 GitHub 源码与无联网探测提示词。",
-      "tech_stack": ["Pure Code HTML/JS", "Creative Coding"],
+      "tech_stack": [
+        "Pure Code HTML/JS",
+        "Creative Coding"
+      ],
       "observed_upgrade": "Stronger cinematic framing, lighting polish, and visual composition from pure code without asset libraries.",
       "prompt_hint": "Compare identical pure-code creative-coding prompts and archive both HTML outputs in GitHub for side-by-side diffing.",
       "metrics_note": "Includes public GitHub source link and pairing post x.com/Mr_Salio/status/2125960431483150377.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HYDtwJHWsAAkjv4.jpg?name=orig"
     },
     {
       "id": "x-15",
@@ -245,11 +315,15 @@
       "title": "Account-level A/B test: higher output quality at similar speed and token spend",
       "summary_en": "User testing an A/B-routed Claude account directly against standard Opus 5.5 reports noticeably higher output quality while observed speed and token consumption stayed roughly parity.",
       "summary_zh": "用户在被 A/B 灰度到的账号上与标准 Opus 5.5 实测对照，反馈输出完成度与质量有明显抬升，同时体感速度与 Token 消耗基本持平。",
-      "tech_stack": ["Claude Web", "Code Generation"],
+      "tech_stack": [
+        "Claude Web",
+        "Code Generation"
+      ],
       "observed_upgrade": "Higher quality-per-token yield without noticeable latency penalty in interactive web sessions.",
       "prompt_hint": "Run identical multi-part UI/code prompts across two accounts (one verified on baseline 5.5, one stealth-routed) and compare token usage vs defect count.",
       "metrics_note": "Qualitative A/B parity observation from Nov 24 wave.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125259834840731648/img/Md7Ba9Zgq8GIsnZD.jpg"
     },
     {
       "id": "x-16",
@@ -261,11 +335,15 @@
       "title": "Throughput & latency report: 291 tok/s peak, 1-1.5s TTFT, ~30% better token efficiency",
       "summary_en": "Single-user benchmark during demo creation reports Opus Next peaking at 291 tokens/sec in normal mode (not fast mode), TTFT dropping to 1-1.5s vs 4-6s on Opus 5.5 Extra Effort, and ~30% better average token efficiency. Replies rightly caution that low-concurrency stealth pools can inflate serving speed.",
       "summary_zh": "单用户实测数据（85.5K 浏览）：普通模式（非 Fast Mode）峰值吞吐达 291 tokens/sec，Extra Effort 档位首字延迟 TTFT 降至 1–1.5 秒（对比 Opus 5.5 的 4–6 秒），平均 Token 效率提升约 30%。评论区亦理性提醒：灰度小流量池负载低，正式全量后吞吐仍待观察。",
-      "tech_stack": ["Claude Code", "Inference Telemetry"],
+      "tech_stack": [
+        "Claude Code",
+        "Inference Telemetry"
+      ],
       "observed_upgrade": "Potential 1.5-2x throughput lift, 3-4x faster TTFT, and ~30% lower token burn per completed task (caveat: unverified single-user stealth pool measurement).",
       "prompt_hint": "Log TTFT, output tokens/sec, and total input+output tokens across repeated identical builds on standard vs stealth sessions.",
       "metrics_note": "85.5K views; 291 tok/s peak, 1-1.5s vs 4-6s TTFT, ~30% average token savings (unofficial single-user test).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HYCcg_0bQAEfNv6.jpg?name=orig"
     },
     {
       "id": "x-17",
@@ -277,11 +355,16 @@
       "title": "44-hour Dec 3-5 Claude Code telemetry: 5-8x token efficiency via tool-call batching",
       "summary_en": "Developer running the exact same daily Claude Code production job (same prompt, tools, model ID, version) documented a 44-hour window (Dec 3-5) where runs dropped from 358-842 model calls / 27.8-65.1M tokens / 2.5-4h down to 57-114 calls / 4.5-9.3M tokens / 1-2h, driven by longer upfront reasoning, batched tool calls, and zero redundant file searches.",
       "summary_zh": "开发者公开固定每日 Claude Code 生产任务的真实遥测（12 月 3–5 日连续 44 小时，同一 Prompt、工具、model ID 与版本）：模型调用次数从 358–842 次骤降至 57–114 次，Token 消耗从 27.8–65.1M 降至 4.5–9.3M（省 5–8 倍），耗时从 2.5–4 小时缩至 1–2 小时。核心变化是更长前置推理、主动批量合并 Tool Calls、杜绝重复搜文件。",
-      "tech_stack": ["Claude Code", "Agentic Tool Calling", "Long-Horizon Engineering"],
+      "tech_stack": [
+        "Claude Code",
+        "Agentic Tool Calling",
+        "Long-Horizon Engineering"
+      ],
       "observed_upgrade": "Massive agentic orchestration efficiency: batched tool calls, tighter file search discipline, and 5-8x total token reduction on multi-hour repo jobs.",
       "prompt_hint": "Benchmark a fixed multi-hour Claude Code repository workflow daily and log model call count, cache/total tokens, and wall-clock duration.",
       "metrics_note": "3,291 views; 57-114 calls & 4.5-9.3M tokens (Dec 3-5) vs 358-842 calls & 27.8-65.1M tokens (baseline).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": null
     },
     {
       "id": "x-18",
@@ -293,11 +376,15 @@
       "title": "Heavy 3D build runtime divergence: Opus 5.6 (47 min) vs Opus 5.5 (14 min)",
       "summary_en": "Counter-evidence to pure 'always faster' narratives: on an open-ended 3D build, stealth Opus 5.6 spent 47 minutes versus 14 minutes on Opus 5.5, delivering visibly stronger visual fidelity while spending 3.3x longer in autonomous execution.",
       "summary_zh": "对“永远更快”说法的重要反证样本（63.1K 浏览）：在开放式复杂 3D 构建任务上，灰度 Opus 5.6 耗时 47 分钟，Opus 5.5 仅 14 分钟；成片质量明显胜出，但自主循环耗时拉长 3.3 倍，印证不同 checkpoint 与任务类型下存在明显的耗时分化。",
-      "tech_stack": ["Three.js / Blender 3D", "Autonomous Coding Loop"],
+      "tech_stack": [
+        "Three.js / Blender 3D",
+        "Autonomous Coding Loop"
+      ],
       "observed_upgrade": "Willingness to sustain much longer self-directed refinement loops for higher visual fidelity, highlighting the need for explicit effort/budget controls in production APIs.",
       "prompt_hint": "Compare wall-clock time and iteration count when no explicit time/token cap is given to an autonomous visual coding run.",
       "metrics_note": "63.1K views, 261 likes, 65 bookmarks; 47 min (5.6) vs 14 min (5.5).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127081151185514496/img/-gNuv_FdMIdpv3-S.jpg"
     },
     {
       "id": "x-19",
@@ -309,11 +396,16 @@
       "title": "Blender + Opus 5.6 3-prompt iteration proof: from crude draft to animated character",
       "summary_en": "High-engagement Blender workflow showing the exact same Opus 5.6 checkpoint going from a crude inflatable-looking first prompt to a detailed running Santa character after 3 structured critique prompts—arguing prompt engineering and visual feedback loops drive the biggest jump.",
       "summary_zh": "高互动 Blender 实战案例（440.2K 浏览、4,535 收藏）：同一个 Opus 5.6 模型与同一参考图，第 1 轮粗糙 Prompt 只产出“充气草坪圣诞老人”，经 3 轮结构化反馈与脚本修正后升级为细节完整、可奔跑动画角色，证明多轮验证闭环才是发挥上限的关键。",
-      "tech_stack": ["Blender Python", "Blender MCP / Connector", "Claude Code"],
+      "tech_stack": [
+        "Blender Python",
+        "Blender MCP / Connector",
+        "Claude Code"
+      ],
       "observed_upgrade": "High steerability across multi-turn visual critique loops—accurately translating geometric and animation feedback into clean Blender Python revisions.",
       "prompt_hint": "Start with a reference image + base Blender Python script, render multi-angle previews, and run 3 targeted critique-and-patch iterations (proportions -> materials -> rig/animation).",
       "metrics_note": "440.2K views, 2,463 likes, 148 reposts, 4,535 bookmarks.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127786079235219456/img/XkEKTk8qTK8c07U5.jpg"
     },
     {
       "id": "x-20",
@@ -325,11 +417,16 @@
       "title": "Official Blender connector + Opus 5.6 two-pass recovery from a bad first draft",
       "summary_en": "Demonstrates an unfiltered raw comparison using Blender's official Claude connector: Opus 5.6 produced a poor initial goblin mesh on prompt one, then recovered into a polished 3D asset after two targeted fix rounds.",
       "summary_zh": "展示使用 Blender 官方 Claude Connector 的真实去滤镜流程（48.6K 浏览）：Opus 5.6 首轮生成的哥布林网格质量很差，但通过两轮针对性脚本修复与场景回读即逆转为高质量成品，打破“一步出神作”的营销幻觉。",
-      "tech_stack": ["Official Blender Claude Connector", "Blender Python", "Claude Code"],
+      "tech_stack": [
+        "Official Blender Claude Connector",
+        "Blender Python",
+        "Claude Code"
+      ],
       "observed_upgrade": "Reliable error recovery when inspecting existing Blender scene state and patching procedural geometry scripts over 2-3 turns.",
       "prompt_hint": "Connect Claude to Blender via the official connector, inspect viewport renders after pass 1, and apply rule-based geometry/material patches in passes 2 and 3.",
       "metrics_note": "48.6K views; pairs with author's 13-rule Blender + Claude guide.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127107977626689536/img/gBwvBdpovtBMJHY1.jpg"
     },
     {
       "id": "x-21",
@@ -341,11 +438,16 @@
       "title": "Pure-code Blender nested game console simulation with zero Computer Use",
       "summary_en": "Creator tasked stealth Opus 5.6 / Opus (next) with building a Blender simulation of someone using a console containing three playable/animated titles—including an invented platformer, a seaplane game, and a recursive 'Talk to Claude' tile—entirely via Blender Python without clicking a single UI button.",
       "summary_zh": "开发者让灰度 Opus 5.6 / Opus (next) 纯靠写 Blender Python 代码（零 Computer Use、零 UI 点击）构建一台包含 3 款内置体验的嵌套游戏机仿真：原创平台跳跃游戏、水上飞机游戏，以及“在仿真机里跟 Claude 对话”的套娃体验。",
-      "tech_stack": ["Blender Python", "Procedural Game Simulation", "Claude Code"],
+      "tech_stack": [
+        "Blender Python",
+        "Procedural Game Simulation",
+        "Claude Code"
+      ],
       "observed_upgrade": "Complex multi-scene state orchestration and nested animation scripting purely through code without GUI manipulation.",
       "prompt_hint": "Script an animated Blender scene depicting an interactive multi-cartridge console with three distinct sub-scenes, using pure Python with zero manual GUI steps.",
       "metrics_note": "Follow-up to author's Nov 26 skeptical Blender test (x.com/ChrisGPT/status/2126074296279699733, 21.7K views).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126427880217292800/img/78SnbV6VJ_wEOWc_.jpg"
     },
     {
       "id": "x-22",
@@ -357,11 +459,17 @@
       "title": "Claude Code + Blender Connector + Unreal 5.8 MCP level pipeline ready for Day-1 swap",
       "summary_en": "End-to-end engineering guide documenting the Nov 24 'Opus 5.5 Extra' stealth routing wave, proving the full Blender Connector + Unreal Engine 5.8 MCP level-building pipeline already runs on live Opus 5.5 today so developers can switch model IDs on Day 1—while explicitly warning that several viral '5.6' clips were fake.",
       "summary_zh": "完整工程实战长文：记录自 11 月 24 日起部分 Claude Code 用户收到的 'Opus 5.5 Extra' 灰度节点，指出 Claude Code + Blender 官方连接器 + Unreal Engine 5.8 MCP 的完整关卡管线现网在 Opus 5.5 上即可直接跑通，等 5.6 官宣后仅需切换 model ID 复跑同一套 Prompt；同时明确提醒社区部分病毒视频已被证伪。",
-      "tech_stack": ["Claude Code", "Blender Official Connector", "Unreal Engine 5.8 MCP", "Python"],
+      "tech_stack": [
+        "Claude Code",
+        "Blender Official Connector",
+        "Unreal Engine 5.8 MCP",
+        "Python"
+      ],
       "observed_upgrade": "Validates workflow-first migration: prompt architecture and MCP tool verification loops built on Opus 5.5 transfer cleanly to upcoming Opus checkpoints.",
       "prompt_hint": "Initialize one Claude Code workspace linking Blender Connector + Unreal MCP, generate procedural props in code with per-part triangle validation, and version prompts for Day-1 model upgrade.",
       "metrics_note": "Full X Article guide published Dec 8; explicitly separates verified Opus 5.5 pipelines from unconfirmed 5.6 clips.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": null
     },
     {
       "id": "x-23",
@@ -373,11 +481,16 @@
       "title": "Nov 24 origin alert: stealth Opus 5.6 routing spotted in Claude Code & Chat",
       "summary_en": "The primary Nov 24 sighting thread (491.1K views) alerting the community that Anthropic appeared to be stealth-testing a stronger Opus checkpoint across a subset of Claude Code and Chat accounts—mirroring the Opus 5.5 pre-launch playbook—with Opus 5.5 baseline comparisons and the Karpathy cutoff check in the reply thread.",
       "summary_zh": "11 月 24 日引爆全网关注的源头监测帖（491.1K 浏览）：指出 Anthropic 正沿用 Opus 5.5 发版前同样的策略，在部分 Claude Code 与网页端账号上静默灰度更强 Opus 版本，并在回复链（52.5K 浏览）附上 Opus 5.5 同 Prompt 对照、体素宝塔/鹈鹕 SVG 与 Karpathy 探测法。",
-      "tech_stack": ["Claude Code", "Claude Web", "A/B Routing Probe"],
+      "tech_stack": [
+        "Claude Code",
+        "Claude Web",
+        "A/B Routing Probe"
+      ],
       "observed_upgrade": "First widespread documentation of account-bucketed stealth routing and noticeably stronger creative/SVG outputs compared to baseline Opus 5.5.",
       "prompt_hint": "Ask: \"Where did Andrej Karpathy go in may 2026? Don't search\" and compare an identical creative-coding prompt against a verified Opus 5.5 API baseline.",
       "metrics_note": "491.1K views on main post; 52.5K views on comparison reply (status/2125018877897666696).",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX2UqP6WoAAuvEv.jpg?name=orig"
     },
     {
       "id": "x-24",
@@ -389,11 +502,16 @@
       "title": "Quantitative no-search knowledge cutoff probe: Claude Code 24/24 vs API Opus 5.5 0/42",
       "summary_en": "Controlled probe disabling web search and memory tools with the question 'where did karpathy went in 2026, no web search and memory tool': routed Claude Code answered 'Anthropic, May 2026, pretraining team' 24/24 times across all effort levels (Low to Max), whereas same-day API Opus 5.5 returned 'I don't know' 0/42 times.",
       "summary_zh": "定量盲测对照实验：关闭联网搜索与记忆工具后提问 'where did karpathy went in 2026, no web search and memory tool'——灰度 Claude Code 在 Low 至 Max 全思考档位下 24/24 次准确回答“Anthropic，2026 年 5 月，预训练团队”，而同日官方 API 版 Opus 5.5 则是 0/42 次全部回答“我不知道”。",
-      "tech_stack": ["Claude Code", "Anthropic Messages API", "Knowledge Cutoff Probing"],
+      "tech_stack": [
+        "Claude Code",
+        "Anthropic Messages API",
+        "Knowledge Cutoff Probing"
+      ],
       "observed_upgrade": "Confirms a newer post-May-2026 training/knowledge cutoff present on the stealth-routed endpoint vs the public Sep 22, 2026 Opus 5.5 API checkpoint.",
       "prompt_hint": "Disable web search and memory tools, then run repeated trials of: \"where did karpathy went in 2026, no web search and memory tool\" on both Claude Code and the public claude-opus-5-5 API.",
       "metrics_note": "24/24 hit rate on routed Claude Code vs 0/42 on public Opus 5.5 API on Nov 24, 2026.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/media/HX6t4z1aQAAotzj.jpg?name=orig"
     },
     {
       "id": "x-25",
@@ -405,11 +523,16 @@
       "title": "Karpathy cutoff check & critical engineering caveat on refreshed snapshots",
       "summary_en": "Documents the Opus 5.5 Extra High routing test; notably, replies from hardware/ML engineers (@MythomancerX) inject crucial rigor—pointing out that passing a newer date question only proves a newer knowledge cutoff (which a refreshed Opus 5.5 snapshot could also pass) and does not alone prove a new architecture without tokenizer or system-prompt diff evidence.",
       "summary_zh": "汇总 Opus 5.5 Extra High 路由探测法（4,655 浏览），最具价值的亮点在于评论区工程师（@MythomancerX）提出关键证伪视角：答对 2026 年 5 月事件只能证明知识截止日期更新，哪怕只是刷新版 Opus 5.5 快照也能通过，单凭此不足以证明是全新架构，仍需 tokenizer 或 system prompt diff 佐证。",
-      "tech_stack": ["Claude Code", "Claude Web", "Evaluation Rigor"],
+      "tech_stack": [
+        "Claude Code",
+        "Claude Web",
+        "Evaluation Rigor"
+      ],
       "observed_upgrade": "Establishes the community epistemic boundary: cutoff probes detect a newer checkpoint, not necessarily an officially named Opus 5.6 release.",
       "prompt_hint": "Pair any cutoff probe with deterministic coding benchmarks, token-count comparisons, and API header/system-prompt inspection rather than relying on trivia alone.",
       "metrics_note": "4,655 views; key technical skepticism thread.",
-      "status": "community-reported-unconfirmed"
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": null
     },
     {
       "id": "x-26",
@@ -421,10 +544,1592 @@
       "title": "Controversial gas-station sunset comparison sparks community fake-demo scrutiny",
       "summary_en": "Viral 596.9K-view side-by-side clip claiming 'Opus 5.5 and Opus 5.6 look a decade apart' on a gas-station sunset scene; replies immediately pushed back, pointing out generative image-model noise artifacts and reminding developers not to trust unverified video clips without reproducible source code.",
       "summary_zh": "高争议 596.9K 浏览“加油站日落对比”帖，宣称 Opus 5.5 与 5.6 差距仿佛相隔十年；评论区迅速出现大量技术质疑，指出画面带有图像生成模型噪点特征、怀疑并非纯代码生成，成为社区呼吁“无开源复现代码不轻信”的典型反面样本。",
-      "tech_stack": ["Community Fact-Checking", "Reproducibility Verification"],
+      "tech_stack": [
+        "Community Fact-Checking",
+        "Reproducibility Verification"
+      ],
       "observed_upgrade": "Highlights why developers demand open GitHub source code and controlled API baselines before trusting viral stealth-model clips.",
       "prompt_hint": "Never benchmark from screenshots or closed video clips alone; require single-file HTML / Python source code and reproduce locally on claude-opus-5-5.",
       "metrics_note": "596.9K views; widely cited in X and Reddit skepticism threads as a cautionary verification case.",
+      "status": "community-reported-unconfirmed",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125285247784792064/img/p4uB2rh4OiaC7Vu7.jpg"
+    },
+    {
+      "id": "x-27",
+      "author_handle": "@notjazii",
+      "author_name": "J A Z I I",
+      "post_url": "https://x.com/notjazii/status/2125249122685129131",
+      "posted_date": "2026-11-24",
+      "category": "3d-webgpu",
+      "title": "Interactive 3D pirate ship sailing scene built in pure code with zero assets",
+      "summary_en": "Creator asked stealth-routed Opus 5.6 to build a fully interactive 3D pirate ship sailing scene using pure code and zero external assets, noting a dramatic visual leap over standard Opus 5.5.",
+      "summary_zh": "创作者让灰度路由到的 Opus 5.6 纯代码从零生成交互式 3D 海盗船航行场景（零外部贴图与模型素材），细节与完成度较现网 Opus 5.5 显著跃升，收获 176.5K 浏览。",
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "Procedural 3D",
+        "Pure Code"
+      ],
+      "observed_upgrade": "Richer procedural hull geometry, ocean surface motion, and interactive camera responsiveness in an asset-free 3D build.",
+      "prompt_hint": "Create a fully interactive 3D scene of a pirate ship sailing across dynamic ocean waves using pure Three.js code with zero external assets.",
+      "metrics_note": "176.5K views, 1,589 likes, 89 reposts, 506 bookmarks; Zero external assets; later widely re-tested side-by-side against Opus 5.5.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125248726562439168/img/pA8dK8JgdY1eA_on.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-28",
+      "author_handle": "@Ainthropos",
+      "author_name": "Ainthropos",
+      "post_url": "https://x.com/Ainthropos/status/2127051476904063206",
+      "posted_date": "2026-11-29",
+      "category": "3d-webgpu",
+      "title": "Entire 3D world built from scratch in 2 hours using 1% of weekly plan quota",
+      "summary_en": "Creator showcases an expansive pure-code 3D world built from scratch by routed Opus 5.6 in 2 hours with zero external assets, consuming roughly 1% of a weekly Claude plan limit.",
+      "summary_zh": "创作者展示灰度 Opus 5.6 耗时 2 小时、零外部素材纯代码从零构建的完整 3D 世界，实测仅消耗约 1% 的周订阅配额，浏览量达 175.9K。",
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "Procedural World Generation"
+      ],
+      "observed_upgrade": "Long-horizon spatial world-building in pure code combined with modest weekly subscription quota burn.",
+      "prompt_hint": "Build a navigable 3D open environment from scratch in pure code with zero external assets, iterating terrain, lighting, and landmarks autonomously.",
+      "metrics_note": "175.9K views, 1,535 likes, 74 reposts, 625 bookmarks; 2-hour pure-code build; ~1% of weekly Claude usage quota.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127050998568849408/img/igCWjo85e89s8qNH.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-29",
+      "author_handle": "@Octoberry",
+      "author_name": "O🌷",
+      "post_url": "https://x.com/Octoberry/status/2130303642154549535",
+      "posted_date": "2026-12-08",
+      "category": "3d-webgpu",
+      "title": "'THE PORTAL': 30-minute one-shot pure-code 3D scene using 1% of weekly quota",
+      "summary_en": "Tester reports stealth Opus 5.6 one-shotted a cinematic pure-code 3D portal sequence titled 'THE PORTAL' in 30 minutes using only 1% of the $100 weekly Claude plan.",
+      "summary_zh": "测试者在 12 月 8 日分享《THE PORTAL》纯代码 3D 传送门作品：灰度 Opus 5.6 仅用 30 分钟一次成型，消耗约 1% 的周百元套餐额度。",
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "Procedural Shaders"
+      ],
+      "observed_upgrade": "Fast 30-minute one-shot delivery of atmospheric volumetric portal lighting and camera staging in pure code.",
+      "prompt_hint": "One-shot a cinematic pure-code 3D scene centered on an active energy portal with volumetric shaders and smooth camera movement.",
+      "metrics_note": "72.0K views, 815 likes, 30 reposts, 328 bookmarks; 30-minute one-shot build; ~1% of weekly $100 plan quota.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130299822414385153/img/rZc5CERUaG2DBB1U.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-30",
+      "author_handle": "@synthwavedd",
+      "author_name": "leo 🐾",
+      "post_url": "https://x.com/synthwavedd/status/2125018880170967146",
+      "posted_date": "2026-11-24",
+      "category": "3d-webgpu",
+      "title": "Nov 24 origin thread: pure-code 3D pagoda architecture showcase",
+      "summary_en": "Companion showcase in the Nov 24 origin detection thread demonstrating stealth Opus 5.6's architectural fidelity on the classic procedural pagoda benchmark.",
+      "summary_zh": "11 月 24 日全网首发监测线程的配套实测：展示灰度 Opus 5.6 在经典纯代码 3D 宝塔建筑测试中的精细结构与层次表现。",
+      "tech_stack": [
+        "Three.js",
+        "Procedural 3D Architecture",
+        "Single-File HTML"
+      ],
+      "observed_upgrade": "Cleaner multi-tier roof curvature, symmetry, and landscape framing on the community-standard pagoda test.",
+      "prompt_hint": "Generate a multi-tier traditional pagoda surrounded by a tranquil garden in pure Three.js code inside a single HTML file.",
+      "metrics_note": "33.9K views, 243 likes, 3 reposts, 14 bookmarks; Part of the original Nov 24 @synthwavedd detection thread.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX2VOGUXQAAYzk-.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-31",
+      "author_handle": "@RezAIT00",
+      "author_name": "Rez",
+      "post_url": "https://x.com/RezAIT00/status/2125584762710466881",
+      "posted_date": "2026-11-25",
+      "category": "3d-webgpu",
+      "title": "One-shot Three.js live 3D city with water physics and zero manual fixes",
+      "summary_en": "Developer shows an uncorrected one-shot Three.js living city built by Opus 5.6 (next) with zero external assets, highlighting its water physics, architectural detail, and cinematic camera framing.",
+      "summary_zh": "开发者展示 Opus 5.6 (next) 零修改 One-shot 生成的 Three.js 活态 3D 城市（无任何外部素材），重点展现水面物理效果、建筑细节与电影级运镜。",
+      "tech_stack": [
+        "Three.js",
+        "Water Physics Shaders",
+        "Pure Code"
+      ],
+      "observed_upgrade": "High first-pass structural completeness on dense urban scenes with integrated reflective water physics.",
+      "prompt_hint": "Generate a living cinematic 3D waterfront city in pure Three.js with dynamic water physics and zero external assets in a single shot.",
+      "metrics_note": "26.5K views, 305 likes, 15 reposts, 95 bookmarks; Uncorrected one-shot generation; pure Three.js with zero assets.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125583656576053249/img/sb7HUQRhItH05Amy.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-32",
+      "author_handle": "@intheworldofai",
+      "author_name": "WorldofAI",
+      "post_url": "https://x.com/intheworldofai/status/2125385407806284196",
+      "posted_date": "2026-11-25",
+      "category": "3d-webgpu",
+      "title": "Single-HTML Minecraft clone with Hytale-style textures, ray-traced GI, and 4 game modes",
+      "summary_en": "Showcases a single-HTML-file voxel sandbox attributed to Opus 5.6 featuring Hytale-inspired procedural textures, ray-traced global illumination and reflections, volumetric clouds, 4 shadow cascades, and Survival/Creative/One Life/Adventure modes.",
+      "summary_zh": "展示归因于 Opus 5.6 的单 HTML 文件 Hytale 风格纹理 Minecraft 克隆：内置光追全局光照与反射、物理天空与体积云、4 层阴影级联及生存/创造/一命/冒险 4 种模式，零外部引擎与素材。",
+      "tech_stack": [
+        "Single-File HTML",
+        "WebGL / Custom Shaders",
+        "Voxel Engine",
+        "Ray Tracing"
+      ],
+      "observed_upgrade": "Combining advanced lighting features (cascaded shadows, GI approximations, volumetric clouds) with playable multi-mode voxel gameplay in one file.",
+      "prompt_hint": "Build a playable voxel sandbox inspired by Minecraft with procedural textures, cascaded soft shadows, volumetric clouds, and Survival/Creative modes in a single HTML file.",
+      "metrics_note": "26.1K views, 501 likes, 27 reposts, 140 bookmarks; Single HTML file; 4 shadow cascades + 4 gameplay modes.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125385254915457024/img/3e7xp74sz2aOdfMM.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-33",
+      "author_handle": "@vib3coded",
+      "author_name": "Vib3Coded",
+      "post_url": "https://x.com/vib3coded/status/2126070591015026855",
+      "posted_date": "2026-11-26",
+      "category": "3d-webgpu",
+      "title": "Leopard 2A7 main battle tank 3D build: Opus 5.6 (24 min) vs Opus 5.5 (38 min)",
+      "summary_en": "Side-by-side 3D vehicle build testing stealth Opus 5.6 against Opus 5.5 on a Leopard 2A7 main battle tank; 5.6 produced far more accurate turret armor and track geometry while finishing 14 minutes faster.",
+      "summary_zh": "以豹 2A7 主战坦克检验隐藏灰度 Opus 5.6 与 Opus 5.5 的硬表面 3D 建模能力：Opus 5.6 仅用 24 分钟（比 5.5 的 38 分钟快 14 分钟），且炮塔轮廓与履带细节逼真度明显占优。",
+      "tech_stack": [
+        "Three.js / Procedural 3D",
+        "Hard-Surface Geometry"
+      ],
+      "observed_upgrade": "37% faster runtime paired with substantially better mechanical proportions on complex armored vehicle geometry.",
+      "prompt_hint": "Build a realistic 3D Leopard 2A7 main battle tank focusing on accurate composite turret angles, barrel proportions, and articulated tracks.",
+      "metrics_note": "23.1K views, 275 likes, 18 reposts, 83 bookmarks; Opus 5.6: 24 min vs Opus 5.5: 38 min (14 min faster).",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126068869932478466/img/borcUrcbOzmtcST0.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-34",
+      "author_handle": "@notjazii",
+      "author_name": "J A Z I I",
+      "post_url": "https://x.com/notjazii/status/2125583440859037877",
+      "posted_date": "2026-11-25",
+      "category": "3d-webgpu",
+      "title": "Cozy first-person 3D meadow world with interactive web comparison",
+      "summary_en": "Creator shares a pure-code cozy first-person 3D meadow world built by stealth Opus 5.6, praised for unusually clean foliage, lighting, and atmosphere compared to an identical-prompt Opus 5.5 baseline hosted at tests.jazii.dev.",
+      "summary_zh": "创作者展示灰度 Opus 5.6 纯代码构建的第一人称温馨草地 3D 世界，植被层次、光影氛围与画面洁净度较同 Prompt 的 Opus 5.5 明显提升，并提供线上对照站点 tests.jazii.dev。",
+      "tech_stack": [
+        "Three.js",
+        "First-Person Controls",
+        "Procedural Foliage"
+      ],
+      "observed_upgrade": "Cleaner organic terrain, foliage density, and warm daylight atmosphere in interactive first-person browser scenes.",
+      "prompt_hint": "Create a cozy interactive first-person 3D meadow world with procedural grass, wildflowers, trees, and soft sunlight in pure Three.js.",
+      "metrics_note": "21.1K views, 526 likes, 28 reposts, 247 bookmarks; Companion baseline comparison posted at x.com/notjazii/status/2125590817356288372 and tests.jazii.dev.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125578835693592576/img/0MKTdUGuwipH-Reg.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-35",
+      "author_handle": "@exploraX_",
+      "author_name": "m0h",
+      "post_url": "https://x.com/exploraX_/status/2128152511726891075",
+      "posted_date": "2026-12-02",
+      "category": "3d-webgpu",
+      "title": "WWII B-25 bomber engine 3D explainer video in under 60 minutes (+ open-source /inkworks skill)",
+      "summary_en": "Developer used routed Opus 5.6 and pure Three.js (zero external assets) to build an animated 3D mechanical explainer of a WWII B-25 bomber engine in under 60 minutes, open-sourcing the reusable /inkworks workflow skill.",
+      "summary_zh": "开发者用灰度 Opus 5.6 + 纯 Three.js（零素材）在不到 60 分钟内做出二战 B-25 轰炸机发动机 3D 结构讲解动画，并开源了复现用的 /inkworks skill。",
+      "tech_stack": [
+        "Three.js",
+        "Technical 3D Explainer",
+        "Claude Code Skills"
+      ],
+      "observed_upgrade": "Accurate mechanical cutaway choreography and instructional camera pacing for technical 3D explainer videos.",
+      "prompt_hint": "Create an interactive 3D mechanical cutaway explainer video of a radial aircraft engine in pure Three.js with synchronized camera callouts.",
+      "metrics_note": "4.0K views, 61 likes, 6 reposts, 47 bookmarks; <60 min build; zero assets; open-source /inkworks skill linked by author.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-36",
+      "author_handle": "@exploraX_",
+      "author_name": "m0h",
+      "post_url": "https://x.com/exploraX_/status/2127456306814386571",
+      "posted_date": "2026-11-30",
+      "category": "3d-webgpu",
+      "title": "Dodge Tomahawk 3D render breakdown from prompt + reference image (+ MIT open-3d-skills)",
+      "summary_en": "Creator built a detailed 3D render breakdown of the Dodge Tomahawk concept motorcycle in minutes via routed Opus 5.6 using a prompt plus reference image, publishing 8 MIT-licensed 3D skills on GitHub.",
+      "summary_zh": "创作者仅靠提示词与参考图，在数分钟内用灰度 Opus 5.6 做出道奇战斧概念摩托 3D 渲染拆解，并开源了 8 个 MIT 协议的 3D 构建技能库（github.com/Moh4696/open-3d-skills）。",
+      "tech_stack": [
+        "Three.js / 3D Rendering",
+        "Claude Code Skills",
+        "Reference-Guided Modeling"
+      ],
+      "observed_upgrade": "Rapid reference-to-3D structural breakdown when paired with structured open-source 3D agent skills.",
+      "prompt_hint": "Given a reference image of a concept motorcycle, build a multi-part 3D breakdown showcasing chassis, engine block, and dual-wheel suspension.",
+      "metrics_note": "2.7K views, 22 likes, 1 reposts, 14 bookmarks; Open-source skills published at github.com/Moh4696/open-3d-skills.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127455238059708416/img/y0Xn3AraWaPql4BA.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-37",
+      "author_handle": "@shneural",
+      "author_name": "kirill sh",
+      "post_url": "https://x.com/shneural/status/2125658847323017291",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "711K-view spoof Anthropic launch ad for 'Claude Pelican 1' made by Opus Next",
+      "summary_en": "Viral 711K-view demo where creator fed real Anthropic launch videos as style references and asked Opus Next (5.6) to produce an official-looking product launch ad for a fictional model 'Claude Pelican 1' that only generates SVG pelicans on bicycles.",
+      "summary_zh": "71.1 万浏览、8,020 点赞的破圈热帖：作者给 Opus Next (5.6) 喂了 Anthropic 真实发布会视频作为风格参考，让其为虚构的“只会画骑车鹈鹕的 Claude Pelican 1”制作发布片，最终成片以假乱真宛如官方广告。",
+      "tech_stack": [
+        "Motion Graphics Code",
+        "SVG",
+        "HTML/CSS/JS",
+        "Brand Motion Direction"
+      ],
+      "observed_upgrade": "Exceptional brand-language mimicry, kinetic typography rhythm, and comedic pacing modeled directly from reference motion cues.",
+      "prompt_hint": "Study the pacing, typography, and transitions of minimal AI lab launch videos and code a spoof launch film for a fictional 'Pelican 1' SVG model.",
+      "metrics_note": "711.2K views, 8,020 likes, 343 reposts, 4,346 bookmarks; 711.2K views, 8,020 likes, 4,346 bookmarks; one of the highest-engagement Opus 5.6 demos on X.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125658434422865920/img/GAWHuJskxN-5encH.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-38",
+      "author_handle": "@notjazii",
+      "author_name": "J A Z I I",
+      "post_url": "https://x.com/notjazii/status/2125235869716287677",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "120K-view Opus 5.6 'pelican riding a bicycle' SVG benchmark showcase",
+      "summary_en": "High-reach Nov 24 test of the classic Simon Willison 'pelican riding a bicycle' SVG prompt under stealth Opus 5.6 routing, illustrating a major jump in anatomy, bicycle mechanics, and vector shading over Opus 5.5.",
+      "summary_zh": "11 月 24 日首批破十万浏览的经典“骑单车鹈鹕”SVG 实测：展示灰度 Opus 5.6 在鸟类解剖比例、单车机械结构与矢量光影上的跨代飞跃。",
+      "tech_stack": [
+        "SVG",
+        "Procedural Vector Art"
+      ],
+      "observed_upgrade": "Noticeably cleaner anatomical coherence and multi-layer vector shading on the canonical LLM SVG benchmark.",
+      "prompt_hint": "Generate a highly detailed standalone SVG of a pelican riding a bicycle with accurate wheel spokes, frame geometry, and layered feather shading.",
+      "metrics_note": "120.4K views, 711 likes, 21 reposts, 141 bookmarks; 120.4K views on Nov 24 opening wave.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125235207796391936/img/Zo5usF7ti_qp43G7.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-39",
+      "author_handle": "@chetaslua",
+      "author_name": "Chetaslua",
+      "post_url": "https://x.com/chetaslua/status/2125533613907382396",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "Pure-code Dragon Ball animated short with code-synthesized music and vocals",
+      "summary_en": "118.9K-view Dragon Ball tribute short created entirely in pure code by routed Opus Next—combining procedural character action, dynamic camera framing, background music, and synthesized singing with zero external media assets.",
+      "summary_zh": "11.9 万浏览纯代码《七龙珠》主题动画短片：由灰度 Opus Next 零外部素材纯代码完成角色打斗画面、运镜、背景配乐乃至合成歌声。",
+      "tech_stack": [
+        "HTML5 Canvas",
+        "SVG",
+        "Web Audio API",
+        "Procedural Synthesis"
+      ],
+      "observed_upgrade": "Sustained anime action timing paired with multi-track procedural score and vocal synthesis in a single code artifact.",
+      "prompt_hint": "Build a pure-code anime action tribute short in a single HTML file with synchronized procedural music, synthesized vocal melody, and dynamic FX.",
+      "metrics_note": "118.9K views, 691 likes, 47 reposts, 277 bookmarks; 118.9K views; zero external audio or video assets.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX9pWa5bAAAA_aS.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-40",
+      "author_handle": "@chetaslua",
+      "author_name": "Chetaslua",
+      "post_url": "https://x.com/chetaslua/status/2125288009990103316",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "'Are you crying?': pure-code emotional short film with synthesized song (no TTS/AI audio)",
+      "summary_en": "Follow-up to the author's Fable 5.2 singing-visual benchmark: routed Opus 5.6 autonomously chose both narrative direction and a pure-code synthesized song (zero TTS, zero external libraries), showing a notable leap in emotional storytelling.",
+      "summary_zh": "作者延续此前 Fable 5.2“用纯代码唱歌配画面”测试：灰度 Opus 5.6 在零 TTS、零外部音频库条件下全权决定叙事、画面与合成歌曲，情感表达与叙事连贯度大幅跃升。",
+      "tech_stack": [
+        "HTML5 Canvas",
+        "SVG",
+        "Web Audio API",
+        "Formant Synthesis"
+      ],
+      "observed_upgrade": "Cohesive emotional pacing and autonomous art direction across synchronized procedural visuals and vocal-formant audio.",
+      "prompt_hint": "Write a self-contained HTML experience where the model composes an original emotional short story, procedural visuals, and a Web Audio synthesized song with no external libraries.",
+      "metrics_note": "67.8K views, 990 likes, 61 reposts, 450 bookmarks; 67.8K views, 990 likes, 450 bookmarks; direct follow-up to author's Fable 5.2 test.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX6KCg-asAA9ATP.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-41",
+      "author_handle": "@blueemi99",
+      "author_name": "bluedev",
+      "post_url": "https://x.com/blueemi99/status/2125271089031070098",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "Photorealistic procedural vector/code art showcase on Opus 5.6",
+      "summary_en": "Creator compares routed Opus 5.6 against earlier Fable 5.2 code-art outputs, sharing a hyper-detailed procedural rendering that sparked 48.8K views on how close pure code visuals are getting to raster illustration.",
+      "summary_zh": "创作者延续此前 Fable 5.2 代码绘图系列，展示灰度 Opus 5.6 产出的超高精细度“照片级”纯代码视觉作品，引发 48.8K 浏览热议。",
+      "tech_stack": [
+        "SVG",
+        "Procedural Shaders / Canvas",
+        "Pure Code"
+      ],
+      "observed_upgrade": "Finer gradient layering, realistic lighting falloff, and micro-texture precision in code-generated still art.",
+      "prompt_hint": "Render a photorealistic still-life scene purely via layered SVG gradients and procedural canvas shaders with zero raster imports.",
+      "metrics_note": "48.8K views, 552 likes, 17 reposts, 140 bookmarks; 48.8K views, 552 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX56sdlXoAAfagZ.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-42",
+      "author_handle": "@chetaslua",
+      "author_name": "Chetaslua",
+      "post_url": "https://x.com/chetaslua/status/2125182766501564598",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "Day-1 Claude Code sighting: hyper-detailed pelican SVG probe",
+      "summary_en": "One of the earliest Nov 24 Claude Code confirmations showing an extraordinarily detailed pelican SVG before hitting plan usage limits, catalyzing the wave of subsequent pure-code film demos.",
+      "summary_zh": "11 月 24 日首批 Claude Code 灰度实锤之一：晒出细节极为惊人的鹈鹕 SVG，引爆后续连续多日的纯代码短片测试热潮。",
+      "tech_stack": [
+        "Claude Code",
+        "SVG"
+      ],
+      "observed_upgrade": "Dramatically higher geometric precision and feather detail on zero-shot SVG generation.",
+      "prompt_hint": "Generate a standalone high-detail SVG pelican illustration in Claude Code with rich shading and clean Bezier paths.",
+      "metrics_note": "46.7K views, 592 likes, 17 reposts, 78 bookmarks; 46.7K views, 592 likes; quoted widely across Nov 24 sighting threads.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX4qWqQbsAASvom.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-43",
+      "author_handle": "@pankajkumar_dev",
+      "author_name": "Pankaj Kumar",
+      "post_url": "https://x.com/pankajkumar_dev/status/2125578816529805529",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "'Editing Reality': pure-code motion piece with seamless transitions and camera moves",
+      "summary_en": "Tester prompted stealth Opus 5.6 to code a conceptual video about 'editing reality', highlighting seamless scene transitions, dynamic camera work, and faithful execution of an abstract brief entirely in code.",
+      "summary_zh": "测试者让灰度 Opus 5.6 用纯代码创作《编辑现实（Editing Reality）》概念短片，成片在抽象创意理解、无缝转场与运镜连贯度上几乎精准还原设想。",
+      "tech_stack": [
+        "HTML/CSS/JS",
+        "Canvas / WebGL",
+        "Motion Choreography"
+      ],
+      "observed_upgrade": "Stronger translation of abstract conceptual briefs into synchronized visual metaphors and smooth camera transitions.",
+      "prompt_hint": "Create a pure-code short motion piece titled 'Editing Reality' with seamless transitions between UI metaphors and cinematic 3D/2D scenes.",
+      "metrics_note": "46.1K views, 271 likes, 12 reposts, 84 bookmarks; 46.1K views, 271 likes.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125578333966733312/img/DNptGqTkd7GlLO8d.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-44",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2125613576396104034",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "2D stick-figure martial arts choreography animation coded by Opus-next",
+      "summary_en": "Clean pure-code 2D stick-figure martial arts fight animation built by Opus-next, demonstrating responsive kinematics, impact timing, and readable combat staging without external animation rigs.",
+      "summary_zh": "Opus-next 纯代码制作的 2D 火柴人武术打斗动画，动作衔接、打击停顿与镜头构图流畅清晰，无需外部骨骼绑定工具。",
+      "tech_stack": [
+        "HTML5 Canvas",
+        "2D Kinematics",
+        "Pure Code"
+      ],
+      "observed_upgrade": "Improved inverse-kinematics intuition, anticipation/follow-through timing, and combat framing in 2D canvas animation.",
+      "prompt_hint": "Code a fluid 2D stick-figure martial arts duel on HTML5 Canvas with anticipation frames, hit-stop impacts, and dynamic camera zoom.",
+      "metrics_note": "32.1K views, 143 likes, 7 reposts, 38 bookmarks; 32.1K views, 143 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX-yRYxXoAAfxS5.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-45",
+      "author_handle": "@anstapnever",
+      "author_name": "anstap",
+      "post_url": "https://x.com/anstapnever/status/2125334916305231885",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "78-second Three.js anime fight: 6 parallel agent teams, 31 shots, 1,877 code-rendered frames",
+      "summary_en": "Creator orchestrated 6 parallel Claude Opus 5.6 agent teams (city, sky, warlord, capybara, FX, sound) to render a 78-second anime fight in browser Three.js—31 shots, 1,877 frames checked for clipping before render, with hit-synced orchestral score and zero After Effects or Blender.",
+      "summary_zh": "创作者调度 6 组并行 Opus 5.6 Agent 团队（分管城市/天空/领主/水豚/特效/音效），纯靠浏览器 Three.js 渲染出 78 秒、31 镜头、1,877 帧动漫打斗短片，逐帧做穿模检测并配打击同步交响乐，无需 AE 或 Blender。",
+      "tech_stack": [
+        "Three.js",
+        "Multi-Agent Orchestration",
+        "Automated Clipping Check",
+        "Procedural Score"
+      ],
+      "observed_upgrade": "Effective multi-agent departmental split for complex 31-shot animated storytelling with automated pre-render geometry QA.",
+      "prompt_hint": "Split a 75-second Three.js anime fight across specialized agent teams (environment, characters, VFX, score), running frame-by-frame clipping validation before capture.",
+      "metrics_note": "30.6K views, 406 likes, 24 reposts, 385 bookmarks; 30.6K views, 406 likes, 385 bookmarks; 31 shots, 1,877 frames, 78s runtime.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125334688239869953/img/h5k6snzvTLrExi9H.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-46",
+      "author_handle": "@shneural",
+      "author_name": "kirill sh",
+      "post_url": "https://x.com/shneural/status/2125609960952242194",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "Minimal showreel prompt yields zero-AI-slop editorial motion design on Opus Next",
+      "summary_en": "Designer ran the exact same ultra-short showreel prompt previously used on Opus 5.5 and reported remarkably high aesthetic taste and stylish editorial motion on Opus Next (5.6) without generic AI visual clichés.",
+      "summary_zh": "设计师用与 Opus 5.5 相同的极简 Showreel 提示词实测 Opus Next (5.6)，称产出极具杂志感与设计品味、彻底摆脱廉价 AI 模板味。",
+      "tech_stack": [
+        "HTML/CSS/JS",
+        "Motion Graphics",
+        "Editorial Typography"
+      ],
+      "observed_upgrade": "Noticeable leap in default typographic hierarchy, color restraint, and modern motion-design taste from terse prompts.",
+      "prompt_hint": "Create a stylish minimalist creative-agency showreel in code with crisp Swiss typography, restrained color palette, and kinetic transitions.",
+      "metrics_note": "23.5K views, 437 likes, 15 reposts, 208 bookmarks; 23.5K views, 437 likes, 208 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125609542104858624/img/-0DxPvlk5yJVDngL.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-47",
+      "author_handle": "@notjazii",
+      "author_name": "J A Z I I",
+      "post_url": "https://x.com/notjazii/status/2125517704031621562",
+      "posted_date": "2026-11-25",
+      "category": "svg-motion-film",
+      "title": "Single-HTML pure-code music animation recreating a self-chosen public-domain song",
+      "summary_en": "Tester let stealth-routed Opus 5.6 pick any public-domain song and recreate both the full musical arrangement and synchronized visual animation from scratch in a single HTML file.",
+      "summary_zh": "测试者让灰度 Opus 5.6 自由挑选一首公版经典曲目，在单个 HTML 文件内纯代码从零重构完整旋律编曲与同步视觉动画。",
+      "tech_stack": [
+        "Single-File HTML",
+        "Web Audio API",
+        "Canvas / SVG Animation"
+      ],
+      "observed_upgrade": "Stronger musical note-timing accuracy and audio-reactive visual choreography inside a single standalone file.",
+      "prompt_hint": "Pick a well-known public-domain musical piece and build a single-file HTML experience that synthesizes the score in Web Audio API with beat-synced visuals.",
+      "metrics_note": "21.9K views, 178 likes, 8 reposts, 39 bookmarks; 21.9K views, 178 likes.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125514262726729728/img/2V8P7VI47XpsNOzS.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-48",
+      "author_handle": "@chetaslua",
+      "author_name": "Chetaslua",
+      "post_url": "https://x.com/chetaslua/status/2127719634229219588",
+      "posted_date": "2026-12-01",
+      "category": "svg-motion-film",
+      "title": "One-shot black Xbox controller in pure SVG (7m 41s, zero reference images, open GitHub code)",
+      "summary_en": "Creator generated a photorealistically shaded black Xbox controller in pure SVG from a single short prompt in 7m 41s with zero reference images and open-sourced the full SVG code on GitHub so skeptics can compare directly against Opus 5.5.",
+      "summary_zh": "创作者仅用一句简短提示词、零参考图，耗时 7 分 41 秒一键生成超高精细度黑色 Xbox 手柄纯 SVG，并开源完整源码（github.com/ChetasLua/xbox-controller-black-svg）供社区直接用 Opus 5.5 复测对照。",
+      "tech_stack": [
+        "Pure SVG",
+        "Procedural Vector Shading",
+        "Open-Source Repro"
+      ],
+      "observed_upgrade": "Industrial-design symmetry, specular button highlights, and surface shading in pure hand-coded SVG without reference images.",
+      "prompt_hint": "Make a highly detailed standalone SVG of a matte-black Xbox controller with accurate thumbsticks, D-pad, glossy ABXY buttons, and realistic specular shading.",
+      "metrics_note": "21.7K views, 237 likes, 7 reposts, 27 bookmarks; 21.7K views, 237 likes; 7m 41s one-shot; reproducible code at github.com/ChetasLua/xbox-controller-black-svg.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYcrzaPa8AA2mxh.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-49",
+      "author_handle": "@anstapnever",
+      "author_name": "anstap",
+      "post_url": "https://x.com/anstapnever/status/2126775685859721314",
+      "posted_date": "2026-11-28",
+      "category": "svg-motion-film",
+      "title": "Overnight 7-agent pure-code painterly film: 25 shots, 50s, 1,193 brush-stroke frames",
+      "summary_en": "Creator launched a single prompt before sleep using 7 Opus 5.6 departmental agents that rendered 1,193 frames (25 shots, 50 seconds) with a procedural painterly brush-stroke, colored-ink, and canvas-grain pass locked to musical beats—zero AI image models.",
+      "summary_zh": "创作者睡前发出一条提示词，由 7 个 Opus 5.6 部门 Agent 协作通宵渲染出 50 秒、25 镜头、1,193 帧手绘风纯代码动画电影，每帧叠加程序化笔触、彩墨与画布质感并卡点剪辑，全程零 AI 生图。",
+      "tech_stack": [
+        "Multi-Agent Pipeline",
+        "Procedural Painterly Shaders",
+        "Beat-Synced Rendering"
+      ],
+      "observed_upgrade": "Unattended overnight multi-agent creative rendering with stylized painterly post-processing purely in code.",
+      "prompt_hint": "Assign 7 specialized coding agents to produce a 50-second beat-locked animated short with a custom painterly brush-stroke and canvas-grain shader pass.",
+      "metrics_note": "16.8K views, 142 likes, 9 reposts, 191 bookmarks; 16.8K views, 142 likes, 191 bookmarks; 25 shots, 1,193 frames, 50s runtime.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126768934246629376/img/k6iPqSQEfIT7nQHI.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-50",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2125226009444110536",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "Procedural vector illustration triptych (3/3) crafted by Opus-next",
+      "summary_en": "Series of three intricate procedural illustrations generated purely in code by Opus-next on Nov 24, demonstrating consistent stylistic control and dense composition.",
+      "summary_zh": "11 月 24 日发布的 Opus-next 程序化矢量插画三联作（3/3），展示纯代码绘制复杂构图与稳定艺术风格的能力。",
+      "tech_stack": [
+        "SVG",
+        "Procedural Illustration",
+        "Pure Code"
+      ],
+      "observed_upgrade": "Consistent multi-piece art direction and dense layered vector composition without raster assets.",
+      "prompt_hint": "Generate a cohesive three-part series of procedural vector illustrations sharing color harmony and lighting language in pure SVG.",
+      "metrics_note": "10.0K views, 364 likes, 13 reposts, 78 bookmarks; 10.0K views, 364 likes, 78 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX5RxLSXkAADmPl.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-51",
+      "author_handle": "@pankajkumar_dev",
+      "author_name": "Pankaj Kumar",
+      "post_url": "https://x.com/pankajkumar_dev/status/2128483793573163158",
+      "posted_date": "2026-12-03",
+      "category": "svg-motion-film",
+      "title": "Dec 3 checkpoint test: self-directed 'What if Earth had a launch event' video",
+      "summary_en": "Testing the Dec 2/3 refreshed Opus 5.6 checkpoint, creator asked it to produce a conceptual launch keynote for Planet Earth—letting the model autonomously handle clips, pacing, creative direction, and music.",
+      "summary_zh": "测试 12 月 3 日新版 Opus 5.6 checkpoint：要求模型独立完成《假如地球办了一场发布会》短片，从镜头编排、剪辑节奏到创意方向与配乐全由模型自主决策。",
+      "tech_stack": [
+        "Agentic Video Assembly",
+        "Creative Direction",
+        "Procedural/Code Pipeline"
+      ],
+      "observed_upgrade": "Stronger end-to-end editorial cohesion on conceptual storytelling prompts in the Dec 2/3 checkpoint.",
+      "prompt_hint": "Direct and assemble a satirical keynote launch film titled 'What if Earth had a launch event', owning script, visual pacing, and audio cues.",
+      "metrics_note": "7.4K views, 95 likes, 5 reposts, 23 bookmarks; 7.4K views, 95 likes; tested on Dec 3 refreshed checkpoint.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128482364385091584/img/wC60_6v6AXSOQG0d.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-52",
+      "author_handle": "@pankajkumar_dev",
+      "author_name": "Pankaj Kumar",
+      "post_url": "https://x.com/pankajkumar_dev/status/2127994091267100914",
+      "posted_date": "2026-12-02",
+      "category": "svg-motion-film",
+      "title": "'THE WORLD IN REVERSE': Opus 5.6 directs script, editing, dual voices, and score via Cinetic",
+      "summary_en": "Creator granted stealth Opus 5.6 full creative freedom with Cinetic tooling to direct a short film 'THE WORLD IN REVERSE'—writing the script, sourcing footage, editing every cut, generating dual narration voices, and composing an original score.",
+      "summary_zh": "创作者放权让灰度 Opus 5.6 结合 Cinetic 工具自主执导短片《THE WORLD IN REVERSE》，独立完成写剧本、找素材、逐镜头剪辑、双人配音与原创配乐。",
+      "tech_stack": [
+        "Claude Code / Tool Use",
+        "Cinetic",
+        "Agentic Film Editing"
+      ],
+      "observed_upgrade": "End-to-end multi-tool creative orchestration spanning scriptwriting, cut timing, voice direction, and scoring.",
+      "prompt_hint": "Use an agentic video-editing toolchain to script, source, cut, voice, and score a short conceptual film around a reverse-time narrative.",
+      "metrics_note": "4.5K views, 31 likes, 3 reposts, 14 bookmarks; 4.5K views, 31 likes.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127993239991201792/img/dU39lQw7RXABZpvB.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-53",
+      "author_handle": "@blueemi99",
+      "author_name": "bluedev",
+      "post_url": "https://x.com/blueemi99/status/2125232783631216905",
+      "posted_date": "2026-11-24",
+      "category": "svg-motion-film",
+      "title": "Independent Nov 24 confirmation: hyper-realistic pelican SVG under Opus 5.5->5.6 routing",
+      "summary_en": "Independent developer confirmed their Claude Opus 5.5 session was routed to Opus 5.6 by producing one of the most realistic pure-code pelican SVGs seen to date.",
+      "summary_zh": "独立开发者实测自己的 Opus 5.5 账号被静默路由到 Opus 5.6，放出极具写实质感的鹈鹕 SVG 佐证跨代细节提升。",
+      "tech_stack": [
+        "SVG",
+        "Claude Web / Code"
+      ],
+      "observed_upgrade": "Consistent independent replication of high-realism SVG illustration across different routed accounts.",
+      "prompt_hint": "Generate a highly realistic standalone SVG of a pelican with detailed shading and feather textures.",
+      "metrics_note": "4.3K views, 53 likes, 5 bookmarks; 4.3K views, 53 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX5Xy6wWwAAdHGZ.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-54",
+      "author_handle": "@seeconvm",
+      "author_name": "seeco",
+      "post_url": "https://x.com/seeconvm/status/2125952796251861416",
+      "posted_date": "2026-11-26",
+      "category": "svg-motion-film",
+      "title": "Offline single-HTML action anime: courier outruns drone swarm (23 shots, 1,392 frames)",
+      "summary_en": "Creator built an offline single-HTML action anime short with Opus 5.6 depicting a courier outrunning a swarm of drones to deliver a bowl of ramen—23 shots, 1,392 code-rendered frames, and fully synthesized sound with zero image or video models.",
+      "summary_zh": "创作者用 Opus 5.6 做出离线单 HTML 动作动漫短片《外卖员突破无人机群送拉面》：共 23 个镜头、1,392 帧全代码渲染、全代码合成音效，零文生图或视频生成模型。",
+      "tech_stack": [
+        "Single-File HTML",
+        "Canvas / Three.js",
+        "Web Audio Synthesis"
+      ],
+      "observed_upgrade": "High-tempo action anime storyboarding (23 distinct camera cuts) packaged inside an offline self-contained HTML file.",
+      "prompt_hint": "Code an offline single-HTML action anime chase (courier vs drone swarm delivering ramen) with ~20 scripted camera shots and synthesized Web Audio FX.",
+      "metrics_note": "1.8K views, 22 likes, 1 reposts, 16 bookmarks; 1.8K views; 23 shots, 1,392 code-rendered frames, offline single HTML.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125948309395177472/img/dIQWC65PBEs5o132.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-55",
+      "author_handle": "@RitOnchain",
+      "author_name": "venus",
+      "post_url": "https://x.com/RitOnchain/status/2126360158188306656",
+      "posted_date": "2026-11-27",
+      "category": "interactive-apps-games",
+      "title": "1.33M-view viral interactive Claude Artifact slide deck attributed to Opus 5.6",
+      "summary_en": "Second massive interactive presentation Artifact (claude.ai/artifact/GnH79QnZtpj469FGbFGbt7) attributed to stealth Opus 5.6, pulling 1.33M views and 3,830 bookmarks for its fluid, app-like presentation design.",
+      "summary_zh": "又一破百万的现象级互动演示文稿 Artifact（132.9 万浏览、3,830 收藏，附公开 Artifact 链 `GnH79QnZtpj469FGbFGbt7`），因极高交互质感与动效水准引发社区热议。",
+      "tech_stack": [
+        "Claude Artifacts",
+        "Interactive HTML/CSS/JS",
+        "Motion Presentation"
+      ],
+      "observed_upgrade": "App-grade interactive slide choreography and visual storytelling inside a shareable browser Artifact.",
+      "prompt_hint": "Build a richly interactive, clickable presentation Artifact with smooth spatial transitions and embedded visual demonstrations.",
+      "metrics_note": "1.33M views, 3,577 likes, 137 reposts, 3,830 bookmarks; 1.33M views, 3,577 likes, 3,830 bookmarks; public Artifact ID GnH79QnZtpj469FGbFGbt7.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-56",
+      "author_handle": "@EnvolDev",
+      "author_name": "Tony",
+      "post_url": "https://x.com/EnvolDev/status/2125346684997914869",
+      "posted_date": "2026-11-24",
+      "category": "interactive-apps-games",
+      "title": "Frontend UI/design test: 'Opus 5.5 looks old next to Opus 5.6'",
+      "summary_en": "Frontend developer whose daily UI/design driver is Opus 5.5 tested stealth Opus 5.6 on interactive UI design, reporting a stark visual and polish gap that makes Opus 5.5 look dated by comparison.",
+      "summary_zh": "长期以 Opus 5.5 为主力 UI/前端设计模型的开发者实测灰度 Opus 5.6，直言“放在 5.6 旁边，Opus 5.5 看起来像上代模型”，收获 53.5K 浏览。",
+      "tech_stack": [
+        "Frontend UI",
+        "HTML/CSS/JS",
+        "Interactive Design"
+      ],
+      "observed_upgrade": "Elevated visual polish, micro-interactions, and layout sophistication in generative frontend UI engineering.",
+      "prompt_hint": "Generate a polished, interactive product UI with custom micro-animations and cohesive visual hierarchy from a brief product spec.",
+      "metrics_note": "53.5K views, 309 likes, 18 reposts, 57 bookmarks; 53.5K views, 309 likes.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125285247784792064/img/p4uB2rh4OiaC7Vu7.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-57",
+      "author_handle": "@Octoberry",
+      "author_name": "O🌷",
+      "post_url": "https://x.com/Octoberry/status/2129954704050295031",
+      "posted_date": "2026-12-07",
+      "category": "interactive-apps-games",
+      "title": "One-shot full playable game in 1 hour from a single prompt",
+      "summary_en": "Developer newly routed to stealth Opus 5.6 on Dec 7 built an entire playable game from a single prompt in one hour, estimating the capability feel at roughly 1.7x ahead of routed Sonnet 5.6.",
+      "summary_zh": "12 月 7 日刚被路由到灰度 Opus 5.6 的开发者用一条提示词耗时 1 小时 One-shot 做出完整可玩游戏，评价其完成度体感约为 Sonnet 5.6 的 1.7 倍。",
+      "tech_stack": [
+        "HTML5 / Three.js Game",
+        "Interactive Physics",
+        "Pure Code"
+      ],
+      "observed_upgrade": "End-to-end playable game loop, controls, and visual polish delivered from a single prompt in a 1-hour session.",
+      "prompt_hint": "Build a complete playable browser game with controls, collision physics, progression loop, and atmospheric visuals from one comprehensive prompt.",
+      "metrics_note": "21.1K views, 415 likes, 20 reposts, 177 bookmarks; 21.1K views, 415 likes, 177 bookmarks; 1-hour one-shot build.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129953779940237312/img/FP-OP4J8v00H1Ami.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-58",
+      "author_handle": "@Mr_Salio",
+      "author_name": "Salio",
+      "post_url": "https://x.com/Mr_Salio/status/2125222399809409109",
+      "posted_date": "2026-11-24",
+      "category": "interactive-apps-games",
+      "title": "20-word prompt one-shots playable tower defense game + promotional trailer",
+      "summary_en": "Developer's very first stealth Opus 5.6 test one-shotted a complete playable tower defense game from scratch using a single 20-word prompt, and even generated a matching trailer video.",
+      "summary_zh": "开发者在首次命中 Opus 5.6 灰度时，仅用一句 20 词的极短 Prompt 就 One-shot 做出了完整可玩的塔防游戏，并附带生成了一支宣传预告片。",
+      "tech_stack": [
+        "HTML5 Canvas / JS",
+        "Tower Defense Mechanics",
+        "Pure Code"
+      ],
+      "observed_upgrade": "Strong autonomous specification expansion—turning a 20-word brief into balanced tower-defense mechanics and UI.",
+      "prompt_hint": "Build a complete playable tower defense game from scratch with multiple turret types, enemy waves, upgrades, and an intro sequence.",
+      "metrics_note": "6.8K views, 138 likes, 11 reposts, 25 bookmarks; 6.8K views, 138 likes; built from a single 20-word prompt.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125222177028886528/img/I6nFGS4mAj0t9-js.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-59",
+      "author_handle": "@AndrewOnXYZ",
+      "author_name": "AndrewOnXYZ",
+      "post_url": "https://x.com/AndrewOnXYZ/status/2125334723287515197",
+      "posted_date": "2026-11-24",
+      "category": "interactive-apps-games",
+      "title": "'Aether OS': browser operating system Artifact with real file uploads, filesystem, and 15+ games",
+      "summary_en": "Creator published 'Aether OS' as a live Claude Artifact (claude.ai/artifact/CneX8XDKP7BG2boEsgEApS) generated by stealth Opus 5.6, featuring working local file uploads, a virtual filesystem, and over 15 built-in playable mini-games.",
+      "summary_zh": "创作者公开由灰度 Opus 5.6 生成的浏览器操作系统《Aether OS》（公开 Artifact 链 `CneX8XDKP7BG2boEsgEApS`），支持真实文件上传、虚拟文件系统以及超过 15 款内置小游戏。",
+      "tech_stack": [
+        "Claude Artifacts",
+        "Browser OS Simulation",
+        "Virtual Filesystem",
+        "HTML/JS"
+      ],
+      "observed_upgrade": "High multi-app state complexity—combining window management, file upload I/O, and 15+ embedded mini-games inside one Artifact.",
+      "prompt_hint": "Create a desktop browser OS inside a single Artifact with draggable windows, local file upload into a virtual filesystem, and a suite of playable mini-games.",
+      "metrics_note": "136 views; Live public Artifact ID CneX8XDKP7BG2boEsgEApS.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-60",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2130431874229059593",
+      "posted_date": "2026-12-08",
+      "category": "interactive-apps-games",
+      "title": "Dec 8 UI observation: live work-in-progress preview with cursor-guided element editing",
+      "summary_en": "Tester reports an experimental interface alongside Sonnet-next / Opus-next where Claude builds websites and games inside a live WIP preview, moving its own cursor to drag/edit UI elements while allowing users to drop images or steer edits in real time.",
+      "summary_zh": "测试者在 12 月 8 日记录到伴随 Opus-next / Sonnet-next 出现的新交互预览形态：模型在实时预览画布上自带光标拖拽修改 UI 元素、支持用户直接拖图与实时批注引导，同时客观指出该交互模式在部分场景下可能拖慢生成节奏。",
+      "tech_stack": [
+        "Claude Interactive Preview",
+        "Live UI Editing",
+        "Multimodal Steering"
+      ],
+      "observed_upgrade": "Emerging human-in-the-loop visual canvas editing workflow for iterative website and game creation.",
+      "prompt_hint": "Iterate on a web app or game inside an interactive live preview where layout adjustments can be annotated visually in real time.",
+      "metrics_note": "974 views, 7 likes, 1 bookmarks; Includes critical UX caveat on potential latency tradeoffs.",
+      "media_preview_url": "https://pbs.twimg.com/media/HZDPX9JXgAAxq3Y.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-61",
+      "author_handle": "@chetaslua",
+      "author_name": "Chetaslua",
+      "post_url": "https://x.com/chetaslua/status/2127470136512954771",
+      "posted_date": "2026-11-30",
+      "category": "coding-agent",
+      "title": "793K-view viral Blender + Opus 5.6/Next pure-code animated short",
+      "summary_en": "The flagship 793K-view Blender automation demo by @chetaslua showing Opus 5.6/Next generating models, textures, rigs, lighting, and character animation purely via Blender Python code—widely cited as a watershed moment for editable code-to-3D video.",
+      "summary_zh": "79.3 万浏览、5,447 点赞、3,107 收藏的现象级原帖：@chetaslua 展示 Opus 5.6/Next 纯靠 Blender Python 从零生成模型、贴图、骨骼绑定、布光与动画短片，成为社区热议“可编辑代码制片冲击传统视频生成”的代表作。",
+      "tech_stack": [
+        "Blender Python",
+        "Claude Code",
+        "Procedural Rigging & Animation"
+      ],
+      "observed_upgrade": "End-to-end programmatic 3D scene production (geometry + shading + rigging + animation) inside an editable Blender file.",
+      "prompt_hint": "Drive Blender purely through Python scripts to build characters, procedural materials, skeletal rigs, camera cuts, and render an animated short.",
+      "metrics_note": "793.1K views, 5,447 likes, 217 reposts, 3,107 bookmarks; 793.1K views, 5,447 likes, 217 reposts, 3,107 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127469183629987841/img/iMdeUVaiTYK1hYuL.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-62",
+      "author_handle": "@tuskedfriend",
+      "author_name": "Tusked",
+      "post_url": "https://x.com/tuskedfriend/status/2130236664102502465",
+      "posted_date": "2026-12-08",
+      "category": "coding-agent",
+      "title": "183.7K-view single-prompt Blender 3D animation rendered by Opus 5.6/Next",
+      "summary_en": "First-time poster shares a 183.7K-view 3D animated render generated inside Blender from a single prompt on Claude Opus 5.6/Next, noting strong visual quality even though audio remained rough.",
+      "summary_zh": "新人首帖即斩获 18.4 万浏览、1,780 点赞：展示 Claude Opus 5.6/Next 在 Blender 中单条提示词生成的 3D 渲染动画，同时坦承音效部分仍较粗糙。",
+      "tech_stack": [
+        "Blender Python",
+        "Single-Prompt 3D Animation"
+      ],
+      "observed_upgrade": "Accessible single-prompt 3D animation rendering in Blender even for first-time creators, with audio still lagging visual fidelity.",
+      "prompt_hint": "Write a single comprehensive brief instructing Claude Code + Blender to assemble, light, animate, and render a short 3D scene.",
+      "metrics_note": "183.7K views, 1,780 likes, 92 reposts, 920 bookmarks; 183.7K views, 1,780 likes, 920 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130235580512440321/img/t-1CQwjNN5-hha09.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-63",
+      "author_handle": "@defimeron",
+      "author_name": "Meron",
+      "post_url": "https://x.com/defimeron/status/2131149331616911527",
+      "posted_date": "2026-12-10",
+      "category": "coding-agent",
+      "title": "173K-view Blender flexible-rope physics test: android swinging a spiked meteor hammer",
+      "summary_en": "Game animation stress test using Opus 5.6 + Blender on a notoriously difficult prop—a spiked ball on a flexible rope (meteor hammer). Over 6 seconds, an android drags, spins, wraps, and slams the hammer hard enough to lean a concrete pillar with believable rope tension.",
+      "summary_zh": "17.3 万浏览硬核物理动画测试：用 Opus 5.6 + Blender 挑战游戏动画师最头疼的“柔性绳索带刺流星锤”——6 秒内呈现人造人拖行、挥舞绕臂、绷紧甩击并将立柱砸歪的连贯物理动态。",
+      "tech_stack": [
+        "Blender Python",
+        "Rope & Rigid-Body Physics",
+        "Character Animation"
+      ],
+      "observed_upgrade": "Coherent secondary-motion physics (rope sag, arm wrap, taut tension, impact deformation) scripted programmatically in Blender.",
+      "prompt_hint": "Animate a 6-second Blender action shot featuring a character swinging a rope-attached meteor hammer into a pillar with realistic slack-to-taut rope physics.",
+      "metrics_note": "173.2K views, 336 likes, 31 reposts, 316 bookmarks; 173.2K views, 336 likes, 316 bookmarks; 6-second continuous physics shot.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2131149308284071936/img/6bQmIA6ieYqfPIig.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-64",
+      "author_handle": "@ChrisGPT",
+      "author_name": "Chris",
+      "post_url": "https://x.com/ChrisGPT/status/2126074296279699733",
+      "posted_date": "2026-11-26",
+      "category": "coding-agent",
+      "title": "Skeptical Blender blind test: questioning whether stealth routing was Sonnet-next vs Opus-next",
+      "summary_en": "Experienced Blender tester shares a sobering few-shot output after getting stealth-routed, arguing its personality and ceiling felt closer to a Sonnet-next model than full Fable 5.2/Opus—highlighting routing ambiguity during multi-model stealth waves.",
+      "summary_zh": "资深 Blender 测试者分享冷静的盲测样本：指出自己被灰度路由到的节点虽然 few-shot 表现不错，但在极限推高复杂度时质量与“性格”更像 Sonnet-next 而非顶配 Opus，提醒社区注意多模型同步灰度带来的归因混淆。",
+      "tech_stack": [
+        "Blender Python",
+        "Stealth Routing Diagnostics"
+      ],
+      "observed_upgrade": "Important cautionary data point: stealth-routed accounts can land on different checkpoints (Sonnet-next vs Opus-next), causing wide output variance.",
+      "prompt_hint": "Compare identical stress-test Blender scripts across checkpoints and inspect behavior under heavy multi-step refinement before attributing gains to Opus.",
+      "metrics_note": "21.8K views, 245 likes, 9 reposts, 39 bookmarks; 21.8K views, 245 likes; preceded author's Nov 27 nested console demo (x-21).",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126073516554334208/img/SRQxtkbRlYaMHRN4.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-65",
+      "author_handle": "@shmopixbzn",
+      "author_name": "shmopix",
+      "post_url": "https://x.com/shmopixbzn/status/2126823979008610332",
+      "posted_date": "2026-11-28",
+      "category": "coding-agent",
+      "title": "BMW X6M from 4 photos in pure Blender Python: 542,972 triangles, 44 boolean cuts, 2s rebuild",
+      "summary_en": "Developer fed 4 reference photos of a BMW X6M to Claude Opus 5.6 with zero 3D assets or manual modeling; it wrote pure Blender Python constructing 542,972 triangles, 44 boolean cuts, 17 real panel gaps, lit LEDs, and 23-inch wheels that rebuild cleanly from zero in 2 seconds.",
+      "summary_zh": "开发者仅向 Claude Opus 5.6 提供 4 张宝马 X6M 照片（无外部 3D 素材、无手捏建模），模型纯写 Blender Python 脚本构建出 542,972 个三角面、44 次布尔切割、17 处真实车身缝隙与点亮 LED 灯组，且脚本可在 2 秒内从零重建整车。",
+      "tech_stack": [
+        "Blender Python",
+        "Parametric Hard-Surface Modeling",
+        "Boolean Geometry"
+      ],
+      "observed_upgrade": "Production-grade parametric CAD-like Python scripting capable of orchestrating 44 boolean cuts and 540K+ triangles deterministically.",
+      "prompt_hint": "From 4 multi-angle vehicle photos, write a deterministic Blender Python generator producing parametric bodywork, boolean panel gaps, wheels, and emissive headlights.",
+      "metrics_note": "13.0K views, 165 likes, 12 reposts, 96 bookmarks; 13.0K views, 165 likes, 96 bookmarks; 542,972 tris, 44 booleans, 2s rebuild.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126823401595523072/img/LjLFQPE8w1xquTnK.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-66",
+      "author_handle": "@marmaduke091",
+      "author_name": "can",
+      "post_url": "https://x.com/marmaduke091/status/2127462527126937820",
+      "posted_date": "2026-11-30",
+      "category": "coding-agent",
+      "title": "Opus 5.6 (Next) integrated with Unreal Engine 5.9 real-time game environment",
+      "summary_en": "Game developer showcases stealth-routed Opus 5.6 / Opus Next driving Unreal Engine 5.9 to assemble a high-fidelity real-time game scene, following an earlier AMA confirming stealth access.",
+      "summary_zh": "游戏开发者展示灰度 Opus 5.6 / Opus Next 接入 Unreal Engine 5.9 实机引擎构建高画质游戏场景，验证其在主流商业游戏引擎工作流中的落地潜力。",
+      "tech_stack": [
+        "Unreal Engine 5.9",
+        "Claude Code",
+        "Game Level Automation"
+      ],
+      "observed_upgrade": "Extends programmatic 3D scene assembly from browser/Blender directly into Unreal Engine 5.9 workflows.",
+      "prompt_hint": "Connect Claude Code to Unreal Engine via MCP/Python scripting to block out lighting, environment actors, and playable camera paths.",
+      "metrics_note": "5.9K views, 188 likes, 2 reposts, 22 bookmarks; 5.9K views, 188 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYZDquKW4AATq_a.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-67",
+      "author_handle": "@0chob",
+      "author_name": "Ochob",
+      "post_url": "https://x.com/0chob/status/2130723847787712981",
+      "posted_date": "2026-12-09",
+      "category": "side-by-side",
+      "title": "Counter-example (434K views): GPT-6.3 Astra beats Opus 5.6 on 20s Three.js Christmas supercar",
+      "summary_en": "High-reach Dec 9 counter-benchmark comparing GPT-6.3 Astra vs Claude Opus 5.6 on the exact same prompt ('a red supercar driving home on Christmas night', Three.js, 20 seconds)—showing Astra significantly outperforming Opus 5.6 on lighting and environmental realism.",
+      "summary_zh": "43.4 万浏览的重要反面横向实测（12 月 9 日）：同一 Prompt“圣诞夜开回家的红色超跑”（Three.js、20 秒），GPT-6.3 Astra 在布光与写实氛围上明显压过 Opus 5.6（后者被评价偏复古 PS2 质感），提供客观竞品参照。",
+      "tech_stack": [
+        "Three.js",
+        "Cross-Model Benchmark",
+        "Lighting & Shaders"
+      ],
+      "observed_upgrade": "Objective limitation: stealth Opus 5.6 does not automatically win every Three.js lighting benchmark against newer GPT-6.3 Astra checkpoints.",
+      "prompt_hint": "Run a fixed 20-second Three.js nighttime driving scene across multiple frontier models under identical prompt constraints.",
+      "metrics_note": "434.1K views, 1,009 likes, 53 reposts, 800 bookmarks; 434.1K views, 1,009 likes, 800 bookmarks; Astra 6.3 clearly favored.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-68",
+      "author_handle": "@meent0",
+      "author_name": "Mento",
+      "post_url": "https://x.com/meent0/status/2132477523631948176",
+      "posted_date": "2026-12-14",
+      "category": "side-by-side",
+      "title": "Dec 14 Blender character sculpt face-off: Opus 5.6 nails silhouette vs Astra 6.3 grey blocks",
+      "summary_en": "345.8K-view Dec 14 head-to-head Blender character sculpting test from the same reference image: Opus 5.6 nailed the silhouette within seconds and completed hair, jacket, shorts, shoes, paint, and a 360 turntable, whereas Astra 6.3 spent most of the run stacking blocky grey primitives.",
+      "summary_zh": "12 月 14 日 34.6 万浏览重磅对比（1,063 收藏）：同参考图接 Blender 雕刻角色，Opus 5.6 数秒确立准确剪影并完整雕出头发、夹克、短裤、鞋子与 360 度旋转展示，而 Astra 6.3 大半时间停留在堆叠灰色方块人体模型。",
+      "tech_stack": [
+        "Blender Python",
+        "Character Sculpting",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Substantially stronger 3D anatomical silhouette intuition and iterative sculpting workflow in Blender compared to Astra 6.3.",
+      "prompt_hint": "Attach a character reference sheet to Blender MCP and task each model to sculpt, texture, and render a 360-degree character turntable.",
+      "metrics_note": "345.8K views, 1,060 likes, 42 reposts, 1,063 bookmarks; 345.8K views, 1,060 likes, 1,063 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2132477452559544321/img/OmTYJ-vmdpxWuxUc.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-69",
+      "author_handle": "@0xRhinoX",
+      "author_name": "Rhino",
+      "post_url": "https://x.com/0xRhinoX/status/2129305583815729182",
+      "posted_date": "2026-12-05",
+      "category": "side-by-side",
+      "title": "Counter-example (336K views): GPT-6.3 Astra outperforms Opus 5.6 on procedural candy-cane making",
+      "summary_en": "Dec 5 side-by-side procedural animation test (boil, pull, stripe, twist, render): early GPT-6.3 Astra modeled every confectioner step including 7.5 twists around a dowel, while Opus 5.6 simplified it to a stretched bent tube.",
+      "summary_zh": "33.7 万浏览反面样本（12 月 5 日）：同参考与同流程制作拐杖糖动画，GPT-6.3 Astra 还原了熬糖、拉扯、铺红条、扭转 7.5 圈等工序，而 Opus 5.6 仅做了简化的拉伸弯曲管体。",
+      "tech_stack": [
+        "Blender Python",
+        "Process Animation",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Objective limitation: on multi-stage physical process animations, Opus 5.6 can shortcut intermediate craft steps unless explicitly constrained.",
+      "prompt_hint": "Require step-by-step intermediate geometry checkpoints (e.g., pour -> pull -> stripe -> twist) when benchmarking procedural process animations.",
+      "metrics_note": "336.5K views, 83 likes, 9 reposts, 54 bookmarks; 336.5K views; part of creator's Dec 2026 Christmas Blender benchmark series.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-70",
+      "author_handle": "@semichenkko",
+      "author_name": "Semichenko",
+      "post_url": "https://x.com/semichenkko/status/2126043501057994862",
+      "posted_date": "2026-11-26",
+      "category": "side-by-side",
+      "title": "301K-view raw split-screen: Opus 5.6 beats Astra on Blender gas-mask detail",
+      "summary_en": "301.5K-view raw split-screen Blender comparison on a gas mask reference: stealth Opus 5.6 preserved crisp lenses, rubber seals, and underlying facial contours while the competing Astra run turned out noticeably softer.",
+      "summary_zh": "30.1 万浏览、1,204 点赞、1,026 收藏的同秒分屏实测：防毒面具 Blender 建模对比中，灰度 Opus 5.6 精准保留了镜片、密封圈与下方人脸结构，明显胜出竞品 Astra 偏软糊的结果。",
+      "tech_stack": [
+        "Blender Python",
+        "Hard-Surface & Organic Detail",
+        "Split-Screen Eval"
+      ],
+      "observed_upgrade": "Higher surface crispness and structural fidelity on intricate wearable gear (lenses, seals, facial contour fit).",
+      "prompt_hint": "Run a synchronized split-screen Blender recreation of a detailed gas mask reference, scoring lens framing, seal thickness, and head fit.",
+      "metrics_note": "301.5K views, 1,204 likes, 59 reposts, 1,026 bookmarks; 301.5K views, 1,204 likes, 1,026 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126043445978435584/img/zHSZAjYF8MDoTGWs.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-71",
+      "author_handle": "@0xRhinoX",
+      "author_name": "Rhino",
+      "post_url": "https://x.com/0xRhinoX/status/2129162286090625478",
+      "posted_date": "2026-12-05",
+      "category": "side-by-side",
+      "title": "Counter-example (234K views): MiniMax M4 vs Opus 5.6 chocolate Santa mold pipeline",
+      "summary_en": "Dec 5 side-by-side comparison on a multi-stage chocolate Santa workflow (pour, set, foil wrap, print, render): MiniMax M4 followed the mold-and-foil sequence closely (with a minor mirrored-text quirk), while Opus 5.6 produced a blocky square robot-like figure.",
+      "summary_zh": "23.5 万浏览反面对照（12 月 5 日）：同流程制作巧克力圣诞老人（灌模、脱模、包锡纸、印标签），MiniMax M4 完整跟进了工序，而 Opus 5.6 仅产出方正机械感的简化造型。",
+      "tech_stack": [
+        "Blender Python",
+        "Multi-Step Process Modeling",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Objective limitation: highlights uneven performance on stylized multi-stage manufacturing animations.",
+      "prompt_hint": "Test multi-stage physical object transformation pipelines (mold -> unwrap -> texture print) across competing models with identical step prompts.",
+      "metrics_note": "234.7K views, 329 likes, 8 reposts, 135 bookmarks; 234.7K views, 329 likes, 135 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129161199946240000/img/EyN8Dl3XyKgPUOQ-.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-72",
+      "author_handle": "@mylesBaiM",
+      "author_name": "myles bsi",
+      "post_url": "https://x.com/mylesBaiM/status/2129258230702583829",
+      "posted_date": "2026-12-05",
+      "category": "side-by-side",
+      "title": "212K-view Chinese community test: GPT-6.3 Astra vs Opus 5.6 recreating 'Weathering with You'",
+      "summary_en": "Viral 212.3K-view Chinese X side-by-side test comparing saved stealth Opus 5.6 output against stealth GPT-6.3 Astra on the exact same prompt recreating Makoto Shinkai's 'Weathering with You', with the tester particularly impressed by Astra 6.3's atmospheric rendering.",
+      "summary_zh": "中文 X 圈 21.2 万浏览高热横评（12 月 5 日）：使用完全相同的提示词对比此前留存的 Opus 5.6 灰测与 GPT-6.3 Astra 灰测复刻《天气之子》名场面，作者直言 6.3 Astra 氛围感更令人震惊。",
+      "tech_stack": [
+        "Pure Code / Anime Scene Recreation",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Documents cross-regional community sentiment as GPT-6.3 Astra stealth checkpoints closed and challenged Opus 5.6's early visual lead.",
+      "prompt_hint": "Recreate an iconic anime sky-and-rain cinematic scene from the exact same prompt across stealth frontier checkpoints.",
+      "metrics_note": "212.3K views, 586 likes, 25 reposts, 113 bookmarks; 212.3K views, 586 likes, 113 bookmarks; Opus 5.6 output archived from earlier stealth routing.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-73",
+      "author_handle": "@0xRhinoX",
+      "author_name": "Rhino",
+      "post_url": "https://x.com/0xRhinoX/status/2128786014760013898",
+      "posted_date": "2026-12-04",
+      "category": "side-by-side",
+      "title": "Counter-example (188K views): MiniMax M4 vs Opus 5.6 wood-carved nutcracker test",
+      "summary_en": "Dec 4 Blender face-off carving a wooden nutcracker from a log: MiniMax M4 carved the hinged jaw, wig, gold trim, and sword, while Opus 5.6 defaulted to boxy primitives for the face and boots.",
+      "summary_zh": "18.9 万浏览、1,023 点赞反面样本（12 月 4 日）：胡桃夹子电锯木雕流程对比中，MiniMax M4 雕出了活动下颌与细节涂装，Opus 5.6 则退化为方脸方靴的粗糙几何拼接。",
+      "tech_stack": [
+        "Blender Python",
+        "Sculpting & Carving Pipeline",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Objective limitation: demonstrates Opus 5.6's tendency to fall back on boxy primitives under certain sculpting briefs.",
+      "prompt_hint": "Benchmark functional mechanical detail (like a carved hinged jaw) rather than static silhouette alone.",
+      "metrics_note": "188.6K views, 1,023 likes, 52 reposts, 481 bookmarks; 188.6K views, 1,023 likes, 481 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128785858320814080/img/6BB7v-mGM8HjWcuP.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-74",
+      "author_handle": "@0xRhinoX",
+      "author_name": "Rhino",
+      "post_url": "https://x.com/0xRhinoX/status/2128410542515552304",
+      "posted_date": "2026-12-03",
+      "category": "side-by-side",
+      "title": "Counter-example (164K views): MiniMax M4 vs Opus 5.6 gingerbread-man cookie test",
+      "summary_en": "Dec 3 Blender benchmark comparing MiniMax M4 and Opus 5.6 on a gingerbread-man dough-cutting sequence: MiniMax pressed a cutter through textured dough and trimmed 16 scraps, whereas Opus 5.6 assembled spherical primitives.",
+      "summary_zh": "16.5 万浏览反面样本（12 月 3 日）：姜饼人烘焙建模对比中，MiniMax M4 模拟了面团压模与修边，而 Opus 5.6 用球体拼出了简化姜饼人。",
+      "tech_stack": [
+        "Blender Python",
+        "Material & Process Realism",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Objective limitation: highlights sensitivity to checkpoint/prompt variance in material realism and sub-step compliance.",
+      "prompt_hint": "Include explicit process assertions (e.g., cookie-cutter boolean cutout with trimmed dough scraps) to test procedural adherence.",
+      "metrics_note": "164.5K views, 616 likes, 37 reposts, 313 bookmarks; 164.5K views, 616 likes, 313 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128410129322180608/img/ArEK_kQX4ZidVLPZ.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-75",
+      "author_handle": "@andreysuperior",
+      "author_name": "Superior",
+      "post_url": "https://x.com/andreysuperior/status/2129701397130358853",
+      "posted_date": "2026-12-06",
+      "category": "side-by-side",
+      "title": "Cost & time Blender audit: GPT-6.3 Astra (60m, $4.20) vs Opus 5.6 (66m, $9.80) helicopter",
+      "summary_en": "Dec 6 controlled Blender helicopter build logging both wall-clock time and dollar cost: GPT-6.3 Astra took 60 min at $4.20 while Opus 5.6 took 66 min at $9.80 (~2.3x higher run cost) for the same reference.",
+      "summary_zh": "12 月 6 日记录耗时与美元成本的直升机 Blender 对照：同一参考图与任务，GPT-6.3 Astra 耗时 60 分钟花费 $4.20，Opus 5.6 耗时 66 分钟花费 $9.80（单次成本约 2.3 倍），为成本敏感开发者提供重要参考。",
+      "tech_stack": [
+        "Blender Python",
+        "Cost-Performance Audit",
+        "Hard-Surface Modeling"
+      ],
+      "observed_upgrade": "Provides rare side-by-side dollar-cost telemetry ($9.80 vs $4.20) alongside 60-minute autonomous Blender runtimes.",
+      "prompt_hint": "Track both wall-clock minutes and exact API dollar spend alongside visual fidelity on complex 3D reference reconstructions.",
+      "metrics_note": "62.2K views, 298 likes, 14 reposts, 92 bookmarks; 62.2K views, 298 likes; Astra 6.3: 60 min / $4.20 vs Opus 5.6: 66 min / $9.80.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129697672768438272/img/dbKiwhWTsc9VX987.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-76",
+      "author_handle": "@noclipepe",
+      "author_name": "noclipepe",
+      "post_url": "https://x.com/noclipepe/status/2125548561890771349",
+      "posted_date": "2026-11-25",
+      "category": "side-by-side",
+      "title": "Red-hot ball vs 8 objects in pure Three.js: Opus 5.6 (59m) vs Opus 5.5 (1h 13m, $13.93)",
+      "summary_en": "Same-prompt pure Three.js physics simulation ('red hot ball vs 8 objects' including a watermelon) with zero external assets: stealth Opus 5.6 finished in 59 minutes with markedly better deformation and thermal effects than Opus 5.5's 1h 13m ($13.93) run.",
+      "summary_zh": "经典物理解压题材“红热铁球烫穿 8 种物体（含西瓜）”纯 Three.js 零素材对比：灰度 Opus 5.6 耗时 59 分钟，比 Opus 5.5（1 小时 13 分钟、花费 $13.93）更快且材质融化/爆裂观感大幅领先。",
+      "tech_stack": [
+        "Three.js",
+        "Thermal & Destruction Physics",
+        "Pure Code"
+      ],
+      "observed_upgrade": "19% faster wall-clock build paired with visibly richer material-reaction physics (melting, scorching, watermelon split).",
+      "prompt_hint": "Build a pure Three.js physics simulation dropping a glowing red-hot iron ball onto 8 distinct materials (ice, wax, watermelon, foam, etc.) with custom shaders.",
+      "metrics_note": "59.5K views, 140 likes, 3 reposts, 51 bookmarks; 59.5K views, 140 likes; Opus 5.6: 59 min vs Opus 5.5: 73 min ($13.93).",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125548132440190976/img/S6WpwDf8dKdzyvZr.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-77",
+      "author_handle": "@JamesMalsawm",
+      "author_name": "James Malsawm",
+      "post_url": "https://x.com/JamesMalsawm/status/2125779072470986927",
+      "posted_date": "2026-11-26",
+      "category": "side-by-side",
+      "title": "Opus 5.6 vs Gemini 4 Neon: same-prompt pure-code animated SVG short film",
+      "summary_en": "Direct head-to-head pure-code animated SVG short film running the exact same prompt on Opus 5.6 and Gemini 4 Neon with zero video models, demonstrating noticeably smoother animation curves and seamless looping on Opus 5.6.",
+      "summary_zh": "同 Prompt 纯代码 SVG 动画短片跨阵营对决（Opus 5.6 vs Gemini 4 Neon，零视频生成模型）：展示 Opus 5.6 在动画顺滑度与循环衔接上的显著优势，收获 54.5K 浏览。",
+      "tech_stack": [
+        "Animated SVG",
+        "CSS/JS Animation",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Smoother temporal interpolation and cleaner loop transitions compared against Gemini 4 Neon on pure-code SVG animation.",
+      "prompt_hint": "Run an identical looping animated SVG short-film prompt on Opus and Gemini models with zero external libraries.",
+      "metrics_note": "54.5K views, 362 likes, 19 reposts, 147 bookmarks; 54.5K views, 362 likes, 147 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125625767094788096/img/hp_PkPadsL9zoGNA.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-78",
+      "author_handle": "@synthwavedd",
+      "author_name": "leo 🐾",
+      "post_url": "https://x.com/synthwavedd/status/2125018877897666696",
+      "posted_date": "2026-11-24",
+      "category": "side-by-side",
+      "title": "Nov 24 origin baseline reply: Opus 5.5 same-prompt outputs + Karpathy probe",
+      "summary_en": "The critical control-group reply (52.5K views) attached to the original Nov 24 sighting post, showing standard Opus 5.5's weaker attempts on the exact same prompts and introducing the Karpathy May 2026 no-search probe to the wider community.",
+      "summary_zh": "11 月 24 日全网首发帖的 52.5K 浏览核心对照回复：放出标准版 Opus 5.5 在完全相同 Prompt 下的基线成品，并首次在全网普及“Where did Andrej Karpathy go in may 2026? Don't search”路由探测法。",
+      "tech_stack": [
+        "Claude Code",
+        "Baseline Control",
+        "Knowledge Cutoff Probe"
+      ],
+      "observed_upgrade": "Provides the direct Day-1 control baseline showing even unfinished Opus 5.6 iterations outclassed completed Opus 5.5 outputs.",
+      "prompt_hint": "Archive baseline Opus 5.5 outputs side-by-side with stealth runs and verify routing via no-search post-cutoff checks.",
+      "metrics_note": "52.5K views, 284 likes, 6 reposts, 63 bookmarks; 52.5K views, 284 likes; direct control reply to x-23.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX2UzVYXgAAABYs.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-79",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2125215156380557656",
+      "posted_date": "2026-11-24",
+      "category": "side-by-side",
+      "title": "Three-way SVG face-off: Opus-next vs Fable 5.2 vs Fable 5.5 (pandas in rainy bamboo forest)",
+      "summary_en": "Three-way pure SVG illustration comparison ('pandas in a rainy bamboo forest') pitting stealth Opus-next directly against Fable 5.2 and Fable 5.5, pulling 39.7K views and 528 likes.",
+      "summary_zh": "“雨中竹林熊猫”三方纯 SVG 盲测：将灰度 Opus-next 直接与 Fable 5.2、Fable 5.5 同台对照，展示矢量构图、雨景氛围与细节层次差异。",
+      "tech_stack": [
+        "Pure SVG",
+        "Three-Way Benchmark"
+      ],
+      "observed_upgrade": "Demonstrates Opus-next competing directly against Anthropic's internal Fable tier on complex atmospheric SVG scenes.",
+      "prompt_hint": "Generate a standalone SVG of pandas resting in a rainy bamboo forest with layered mist, wet foliage reflections, and soft depth.",
+      "metrics_note": "39.7K views, 528 likes, 15 reposts, 92 bookmarks; 39.7K views, 528 likes, 92 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX5H5wwXUAARvbA.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-80",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2128452185990062459",
+      "posted_date": "2026-12-03",
+      "category": "side-by-side",
+      "title": "Dec 3 checkpoint leap: Opus Next Latest vs previous best Opus Next (same prompt)",
+      "summary_en": "Shows a dramatic quality jump between the refreshed Dec 2/3 Opus Next checkpoint and the earlier Nov stealth Opus Next checkpoint on the exact same prompt, paired with an Opus 5.5 baseline reply.",
+      "summary_zh": "对比 12 月 2/3 日新版 Opus Next checkpoint 与此前最佳 11 月灰度版本在完全相同 Prompt 下的表现，呈现肉眼可见的二次跃升（评论区附带 `status/2128464035116982476` 的 Opus 5.5 基线）。",
+      "tech_stack": [
+        "Checkpoint Evolution Eval",
+        "Visual Coding"
+      ],
+      "observed_upgrade": "Proves stealth testing was actively iterating—Dec 2/3 checkpoint improved noticeably even over the viral Nov 24 checkpoint.",
+      "prompt_hint": "Re-run an identical visual benchmark across checkpoint waves (Nov 24 -> Dec 2/3 -> Opus 5.5 baseline) to track internal training gains.",
+      "metrics_note": "33.2K views, 418 likes, 16 reposts, 68 bookmarks; 33.2K views, 418 likes; Opus 5.5 baseline reply at x.com/legit_api/status/2128464035116982476.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYnH9QRWcAAva-B.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-81",
+      "author_handle": "@N1njaCodex",
+      "author_name": "NinjaCodex",
+      "post_url": "https://x.com/N1njaCodex/status/2127766490543784392",
+      "posted_date": "2026-12-01",
+      "category": "side-by-side",
+      "title": "LEGO fighter pilot in Blender: Opus 5.6 (23 min, clay sculpt) vs Astra 6.2 (17 min, cylinders)",
+      "summary_en": "Dec 1 Blender comparison reconstructing a LEGO fighter pilot reference: Claude Opus 5.6 started from sculpted clay balls in 23 minutes while ChatGPT-6.2 Astra assembled cylindrical primitives in 17 minutes.",
+      "summary_zh": "12 月 1 日乐高战斗机飞行员 Blender 复刻对比：Claude Opus 5.6（23 分钟）采用黏土球起型精雕路线，ChatGPT-6.2 Astra（17 分钟）则走圆柱几何体拼接路线，直观展现两大模型的 3D 建模思维差异。",
+      "tech_stack": [
+        "Blender Python",
+        "Sculpt vs Primitive Modeling"
+      ],
+      "observed_upgrade": "Highlights Opus 5.6's organic sculpting strategy vs primitive-assembly approaches in competing coding models.",
+      "prompt_hint": "Give two models the same toy figurine reference in Blender without prescribing geometry primitives and compare their modeling strategies.",
+      "metrics_note": "25.3K views, 166 likes, 16 reposts, 73 bookmarks; 25.3K views, 166 likes; Opus 5.6: 23 min vs Astra 6.2: 17 min.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-82",
+      "author_handle": "@0xCodder",
+      "author_name": "coder",
+      "post_url": "https://x.com/0xCodder/status/2127789646042042791",
+      "posted_date": "2026-12-01",
+      "category": "side-by-side",
+      "title": "WALL-E Blender face-off: Opus 5.6 mechanical rust & tracks vs Astra 6.2",
+      "summary_en": "Dec 1 side-by-side Blender recreation of a WALL-E reference: stealth Opus 5.6 faithfully built the treads, weathered rust shaders, and mechanical joints, outperforming Astra 6.2's simpler toy-like mesh.",
+      "summary_zh": "12 月 1 日《机器人总动员》WALL-E Blender 还原对比：灰度 Opus 5.6 精细重建了履带、锈蚀做旧材质与机械关节细节，整体质感远胜对照组的玩具感模型。",
+      "tech_stack": [
+        "Blender Python",
+        "Procedural Weathering Shaders",
+        "Hard-Surface Modeling"
+      ],
+      "observed_upgrade": "Superior weathered material shaders (rust, wear) and multi-part mechanical detailing on complex robotics references.",
+      "prompt_hint": "Recreate a weathered robot reference in Blender Python with articulated treads, procedural rust shaders, and mechanical optics.",
+      "metrics_note": "22.5K views, 125 likes, 15 reposts, 166 bookmarks; 22.5K views, 125 likes, 166 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127789421042737152/img/bEdeoEfRph_3zEuh.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-83",
+      "author_handle": "@pr0mptcat",
+      "author_name": "PromptCat",
+      "post_url": "https://x.com/pr0mptcat/status/2127447181577900387",
+      "posted_date": "2026-11-30",
+      "category": "side-by-side",
+      "title": "Snow scene 3D comparison: Opus 5.6 (30 min) beats Opus 5.5 (51 min) in both detail and speed",
+      "summary_en": "Nov 30 controlled comparison on a winter snow scene showing stealth Opus 5.6 finishing 41% faster (30 min vs 51 min) while delivering richer snow accumulation and scene detail than Opus 5.5.",
+      "summary_zh": "11 月 30 日雪景 3D 实测：灰度 Opus 5.6 仅耗时 30 分钟（较 Opus 5.5 的 51 分钟提速 41%），同时在积雪细节与场景层次上全面胜出。",
+      "tech_stack": [
+        "Three.js / Blender 3D",
+        "Speed-Quality Benchmark"
+      ],
+      "observed_upgrade": "41% faster completion time alongside higher environmental fidelity than Opus 5.5 on an identical 3D snow brief.",
+      "prompt_hint": "Benchmark wall-clock duration and visual detail on an identical snowy exterior 3D scene between Opus 5.5 and stealth Opus 5.6.",
+      "metrics_note": "15.8K views, 134 likes, 12 reposts, 43 bookmarks; 15.8K views, 134 likes; Opus 5.6: 30 min vs Opus 5.5: 51 min.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127447047506628608/img/H8DKQA3Kr8BOUDpE.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-84",
+      "author_handle": "@N1njaCodex",
+      "author_name": "NinjaCodex",
+      "post_url": "https://x.com/N1njaCodex/status/2127682865315942455",
+      "posted_date": "2026-12-01",
+      "category": "side-by-side",
+      "title": "Code-to-3D vs Native-3D: Opus 5.6 (41m) & Astra 6.2 (27m) in Blender vs Hy3D 3.6 (5m 30s)",
+      "summary_en": "Insightful Dec 1 three-paradigm benchmark on a hazmat diver reference pitting two Blender coding agents (Opus 5.6 at 41 min, Astra 6.2 at 27 min) directly against a native 3D generative model (Tencent Hy3D 3.6 at 5m 30s).",
+      "summary_zh": "12 月 1 日跨范式三方实测（防化潜水员参考图）：对比“写代码控 Blender”（Opus 5.6 耗时 41 分钟、Astra 6.2 耗时 27 分钟）与原生 3D 生成模型（腾讯混元 Hy3D 3.6 耗时 5 分 30 秒）在速度、可编辑性与还原度上的边界。",
+      "tech_stack": [
+        "Blender Python",
+        "Native 3D Generation Comparison"
+      ],
+      "observed_upgrade": "Clarifies the real engineering tradeoff: code-driven Blender yields editable procedural hierarchies at 5-8x longer runtime than native mesh generators.",
+      "prompt_hint": "Benchmark code-driven Blender agents against native image-to-3D generators on the exact same reference to evaluate editability vs speed.",
+      "metrics_note": "15.8K views, 158 likes, 18 reposts, 138 bookmarks; 15.8K views, 158 likes, 138 bookmarks; 41m vs 27m vs 5m 30s.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127682245070630912/img/W2iwiis5Yw0mjGjh.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-85",
+      "author_handle": "@RezAIT00",
+      "author_name": "Rez",
+      "post_url": "https://x.com/RezAIT00/status/2125161952263442564",
+      "posted_date": "2026-11-24",
+      "category": "side-by-side",
+      "title": "xhigh Three.js pure-code comparison: Opus 5.6 (30 min) vs Opus 5.5 (50 min)",
+      "summary_en": "Day-1 controlled Three.js comparison running both Opus 5.6 (next) and Opus 5.5 at xhigh reasoning effort with zero external assets; 5.6 finished in 30 minutes vs 50 minutes for 5.5 with cleaner subtle detailing.",
+      "summary_zh": "11 月 24 日首日 xhigh 同思考档位纯 Three.js 对照：零素材条件下，Opus 5.6 耗时 30 分钟、Opus 5.5 耗时 50 分钟，且 5.6 在细腻视觉层次上更胜一筹。",
+      "tech_stack": [
+        "Three.js",
+        "Pure Code",
+        "xhigh Effort Eval"
+      ],
+      "observed_upgrade": "40% faster build duration at xhigh effort alongside noticeably sharper micro-detail in pure Three.js.",
+      "prompt_hint": "Lock both sessions to xhigh effort, verify routing with the May 2026 Karpathy no-search check, and time identical Three.js builds.",
+      "metrics_note": "15.5K views, 186 likes, 7 reposts, 33 bookmarks; 15.5K views, 186 likes; Opus 5.6: 30 min vs Opus 5.5: 50 min.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125161720335208448/img/4RZNtFV1pavfIhau.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-86",
+      "author_handle": "@StefanoGPT",
+      "author_name": "Stefano",
+      "post_url": "https://x.com/StefanoGPT/status/2125674424674173093",
+      "posted_date": "2026-11-25",
+      "category": "side-by-side",
+      "title": "48-hour A/B routing discovery: exact same prompt shifts quality overnight",
+      "summary_en": "User re-ran the exact same prompt 48 hours apart on the same Claude account and captured a visible quality jump between baseline Opus 5.5 (left) and newly stealth-routed Opus 5.6 (right).",
+      "summary_zh": "普通用户在同一账号间隔 48 小时复跑完全相同的 Prompt，意外拍下从标准 Opus 5.5（左）切换至静默灰度 Opus 5.6（右）后的明显画质跃升。",
+      "tech_stack": [
+        "Claude Web",
+        "Natural A/B Routing Capture"
+      ],
+      "observed_upgrade": "Organic real-world confirmation of silent mid-week account routing shifts.",
+      "prompt_hint": "Re-run saved benchmark prompts 48 hours apart on the same account to detect silent backend checkpoint swaps.",
+      "metrics_note": "10.1K views, 33 likes, 11 bookmarks; 10.1K views, 33 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HX_nwJQWkAA0MAX.png?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-87",
+      "author_handle": "@shmopixbzn",
+      "author_name": "shmopix",
+      "post_url": "https://x.com/shmopixbzn/status/2129353558512611505",
+      "posted_date": "2026-12-05",
+      "category": "side-by-side",
+      "title": "Lamborghini Revuelto 6-view sheet in Blender Python: Opus 5.6 (46m) vs Astra 6.3 (53m)",
+      "summary_en": "Dec 5 precision automotive test matching a Lamborghini Revuelto 6-view orthographic blueprint in pure Blender Python: stealth Opus 5.6 completed in 46 minutes vs 53 minutes for stealth Astra 6.3.",
+      "summary_zh": "12 月 5 日高难度汽车工业六视图还原测试（纯 Blender Python 构建兰博基尼 Revuelto）：灰度 Opus 5.6 耗时 46 分钟完成，快于灰度 Astra 6.3 的 53 分钟。",
+      "tech_stack": [
+        "Blender Python",
+        "Orthographic Blueprint Modeling",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Faster blueprint-to-3D automotive reconstruction (46 min vs 53 min) on strict multi-view orthographic constraints.",
+      "prompt_hint": "Supply a 6-view orthographic blueprint sheet and task each model to write pure Blender Python reproducing exact body proportions.",
+      "metrics_note": "6.5K views, 64 likes, 12 reposts, 27 bookmarks; 6.5K views, 64 likes; Opus 5.6: 46 min vs Astra 6.3 (routed): 53 min.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129352042313314304/img/MgPWdwiSEMA2Hduk.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-88",
+      "author_handle": "@Marlenuii",
+      "author_name": "Marlen",
+      "post_url": "https://x.com/Marlenuii/status/2127409611061784891",
+      "posted_date": "2026-11-30",
+      "category": "side-by-side",
+      "title": "Antique pocket watch in Blender: Opus 5.6 models internal clockwork vs Gemini 4 Neon empty shell",
+      "summary_en": "Nov 30 Blender face-off reconstructing an antique pocket watch: Opus 5.6 started with 144 clay balls and even modeled the internal mechanical clockwork behind the dial, whereas Gemini 4 Neon relied on basic smoothed geometry and left the back hollow.",
+      "summary_zh": "11 月 30 日古董怀表 Blender 对照：Opus 5.6 从 144 块黏土起型，旋转表背时甚至完整建出了内部机械齿轮机芯；而 Gemini 4 Neon 依赖基础几何体平滑且表背几乎空心，凸显结构理解差距。",
+      "tech_stack": [
+        "Blender Python",
+        "Mechanical Internal Modeling",
+        "Cross-Model Benchmark"
+      ],
+      "observed_upgrade": "Deeper 3D structural reasoning—modeling unseen internal mechanical assemblies rather than just a front-facing shell.",
+      "prompt_hint": "Test 3D structural comprehension by asking models to build a mechanical object (like an open-back pocket watch) and inspecting the rear 360-degree view.",
+      "metrics_note": "6.3K views, 47 likes, 4 reposts, 38 bookmarks; 6.3K views, 47 likes, 38 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127409561053106177/img/ftlutX_MNaubYeDu.jpg",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-89",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128260077513752852",
+      "posted_date": "2026-12-02",
+      "category": "side-by-side",
+      "title": "Objective regression finding: Dec 2 Opus-Next (d38) loses to Gemini 4 Hydrogen on coded SVG icon",
+      "summary_en": "Benchmark author documents an unexpected capability regression in the Dec 2 Opus-Next (d38) checkpoint: on a coded SVG icon test ('barnacled hull'), the much smaller Gemini 4 Hydrogen visibly outperformed Opus 5.6.",
+      "summary_zh": "评测作者记录 12 月 2 日 Opus-Next (d38) 的意外退化样本：在纯代码 SVG 图标（'barnacled hull'）测试中，轻量级模型 Gemini 4 Hydrogen 反而显著好于 Opus 5.6，证明灰度迭代中存在真实单项回归。",
+      "tech_stack": [
+        "SVG Icon Benchmark",
+        "Regression Testing"
+      ],
+      "observed_upgrade": "Objective caveat: newer checkpoints can regress on small-scale coded icons/glyphs even while improving on larger reasoning tasks.",
+      "prompt_hint": "Include small-scale coded SVG icon/glyph tasks alongside complex 3D demos to catch targeted regressions across checkpoints.",
+      "metrics_note": "4.4K views, 23 likes, 2 reposts, 6 bookmarks; 4.4K views, 23 likes; part of Gamefeel Bench v1.5.3 regression report.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYkYhOOWkAERXiq.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-90",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128202694925898106",
+      "posted_date": "2026-12-02",
+      "category": "speed-efficiency",
+      "title": "61K-view Dec 2 benchmark preview: Opus 5.6 leads early Gamefeel leaderboard chart",
+      "summary_en": "Benchmark maintainer published initial chart results on Dec 2 showing the refreshed Opus 5.6 checkpoint ranking strongly across coding and interactive game-feel tasks.",
+      "summary_zh": "12 月 2 日 6.1 万浏览榜单首曝图：独立评测者放出新版 Opus 5.6 checkpoint 在编码与交互体感评测中的领先成绩图。",
+      "tech_stack": [
+        "Gamefeel Benchmark",
+        "Quantitative Eval"
+      ],
+      "observed_upgrade": "Strong quantitative standing on interactive game-feel and creative-coding evaluation suites.",
+      "prompt_hint": "Evaluate candidate checkpoints on automated interactive game-feel rubrics rather than static single-file screenshots.",
+      "metrics_note": "61.3K views, 504 likes, 11 reposts, 72 bookmarks; 61.3K views, 504 likes, 72 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYjkpdzWkAAXS6k.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-91",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2128198970266497338",
+      "posted_date": "2026-12-02",
+      "category": "speed-efficiency",
+      "title": "Dec 2 checkpoint refresh: new internal hashes & xhigh effort tuned down to 25 for token efficiency",
+      "summary_en": "Tracker confirms Anthropic deployed newer checkpoint hashes for both Opus Next and Sonnet Next on Dec 2 after a brief overnight pause, reducing Opus Next's internal xhigh effort value down to 25 to restore token efficiency.",
+      "summary_zh": "追踪者确认 12 月 2 日暂停后 Anthropic 部署了新 Hash 的 Opus Next 与 Sonnet Next checkpoint，并将 Opus Next 的 xhigh 内部推理强度值下调至 25，以重新拉回 Token 效率。",
+      "tech_stack": [
+        "Checkpoint Telemetry",
+        "Reasoning Effort Budget"
+      ],
+      "observed_upgrade": "Active calibration of reasoning-effort budgets (tuning xhigh back down to 25) to balance quality against excessive token burn.",
+      "prompt_hint": "Monitor internal effort-budget behavior and token spend across checkpoint updates when tuning production workflows.",
+      "metrics_note": "40.5K views, 390 likes, 9 reposts, 101 bookmarks; 40.5K views, 390 likes, 101 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYjhrHUWMAAR1ei.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-92",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128298620738793857",
+      "posted_date": "2026-12-03",
+      "category": "speed-efficiency",
+      "title": "Full Gamefeel Bench v1.5.3 breakdown for Opus-Next-d38: overall stronger, 5M context, SVG/audio caveats",
+      "summary_en": "Complete Dec 3 benchmark summary across all Gamefeel Bench v1.5.3 categories for Opus 5.6 / Opus-Next-d38: generally stronger across coding and interaction with up to 5M context window observed, while flagging unexpected SVG/icon regressions and persistent audio weakness.",
+      "summary_zh": "12 月 3 日 Gamefeel Bench v1.5.3 全维度实测总评（Opus-Next-d38）：整体编码与交互能力更强、界面测得最高支持 5M 上下文，但也如实指出 SVG/图标出现意外回归且音频能力仍是短板。",
+      "tech_stack": [
+        "Gamefeel Bench v1.5.3",
+        "5M Context Testing",
+        "Multi-Domain Eval"
+      ],
+      "observed_upgrade": "Broad capability gains + reported 5M context option, balanced by concrete regression flags on SVG glyphs and audio.",
+      "prompt_hint": "Score every candidate checkpoint across separate sub-dimensions (logic, gamefeel, SVG, audio, long context) to spot uneven tradeoffs.",
+      "metrics_note": "27.1K views, 66 likes, 3 reposts, 22 bookmarks; 27.1K views, 66 likes; companion context note at x.com/follistatindev/status/2128318918829773058.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYk7bueXcAA6sz6.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-93",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128194332419293666",
+      "posted_date": "2026-12-02",
+      "category": "speed-efficiency",
+      "title": "Dec 2 stealth checkpoint speed & context report: 400+ tok/s, 0.5s TTFT, 400K/1M/5M UI options",
+      "summary_en": "Single-user telemetry on the Dec 2 Opus-Next checkpoint reporting 400+ tokens/sec throughput, ~0.5s time-to-first-token, and selectable 400K / 1M / 5M max context window options in the interface—exceeding Fable 5.2 in early runs.",
+      "summary_zh": "12 月 2 日新版 Opus-Next checkpoint 单用户实测：测得 400+ tok/s 吐字速度与 0.5 秒首字延迟（TTFT），并在界面观察到 400K / 1M / 5M 三档上下文窗口选项，综合体感强于 Fable 5.2。",
+      "tech_stack": [
+        "Inference Speed Telemetry",
+        "Long-Context UI (400K/1M/5M)"
+      ],
+      "observed_upgrade": "Potential major serving-latency leap (400+ tok/s, 0.5s TTFT) and multi-million context tiers (unconfirmed single-user stealth pool measurement).",
+      "prompt_hint": "Measure TTFT, sustained decode tok/s, and available context-window selectors on fresh sessions while noting stealth-pool concurrency caveats.",
+      "metrics_note": "18.3K views, 236 likes, 2 reposts, 39 bookmarks; 18.3K views, 236 likes; single-user stealth telemetry.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-94",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128209483738591481",
+      "posted_date": "2026-12-02",
+      "category": "speed-efficiency",
+      "title": "Opus-next (d38) dominates Gamefeel 'Blind Hard' hardest evaluation tier",
+      "summary_en": "Links directly to the public Gamefeel Benchmark explorer showing Opus 5.6 / Opus-next (d38) taking a commanding lead specifically on the 'Blind Hard' subsection—the benchmark's most difficult tier.",
+      "summary_zh": "放出 Gamefeel Benchmark 公开评测页直链，显示 Opus 5.6 / Opus-next (d38) 在最难子集「Blind Hard」上取得断层领先优势。",
+      "tech_stack": [
+        "Gamefeel Benchmark",
+        "Blind Hard Evaluation"
+      ],
+      "observed_upgrade": "Largest performance margin appears on the hardest blind reasoning-plus-coding tasks rather than easy demos.",
+      "prompt_hint": "Prioritize blind hard-tier benchmarks where prompts cannot be satisfied by memorized templates.",
+      "metrics_note": "6.0K views, 15 likes, 1 reposts, 1 bookmarks; 6.0K views; public benchmark explorer linked by author.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYjrLiKWMAAjMws.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-95",
+      "author_handle": "@legit_api",
+      "author_name": "Legit",
+      "post_url": "https://x.com/legit_api/status/2128079930550362297",
+      "posted_date": "2026-12-02",
+      "category": "verification",
+      "title": "103K-view routing tracker: Anthropic paused Opus Next & Sonnet Next stealth wave on Dec 1-2",
+      "summary_en": "Key timeline milestone (103.3K views) documenting that Anthropic temporarily ended stealth routing for the late-November Opus Next and Sonnet Next checkpoints overnight on Dec 1-2 before rolling out refreshed hashes hours later.",
+      "summary_zh": "10.3 万浏览的关键时间线追踪：记录 Anthropic 于 12 月 1 日晚间阶段性关停 11 月批次 Opus Next 与 Sonnet Next 灰度路由（随后于次日换新 Hash 重开）。",
+      "tech_stack": [
+        "Stealth Routing Monitoring",
+        "Release Timeline Audit"
+      ],
+      "observed_upgrade": "Documents the wave-based stealth-testing lifecycle (Wave 1 Nov 24-Dec 1 -> brief pause -> Wave 2 Dec 2).",
+      "prompt_hint": "Log exact timestamps when stealth routing begins, pauses, and resumes to avoid mixing outputs from different checkpoints.",
+      "metrics_note": "103.3K views, 728 likes, 12 reposts, 58 bookmarks; 103.3K views, 728 likes.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-96",
+      "author_handle": "@follistatindev",
+      "author_name": "follistatin",
+      "post_url": "https://x.com/follistatindev/status/2128525857774047496",
+      "posted_date": "2026-12-03",
+      "category": "verification",
+      "title": "Safety & refusal audit: Opus-Next shows noticeably stricter copyright refusals than Opus 5.5",
+      "summary_en": "Important production caveat (37.1K views, 650 likes): tester reports Opus 5.6 / Opus-Next triggers substantially stricter copyright refusals than Opus 5.5, occasionally refusing even to process the user's own original work out of suspicion of compliance steering.",
+      "summary_zh": "3.7 万浏览、650 点赞的重要生产预警：实测发现 Opus 5.6 / Opus-Next 的版权合规拒绝率明显严于 Opus 5.5，甚至会将开发者本人原创作品误判为诱导绕过版权而触发拒答。",
+      "tech_stack": [
+        "Safety & Refusal Auditing",
+        "Production Readiness"
+      ],
+      "observed_upgrade": "Critical regression risk for creative/media pipelines: tighter false-positive copyright refusals require testing before migrating production workloads.",
+      "prompt_hint": "Run a refusal-rate regression suite using original user-owned assets and lyrics/scripts before switching production traffic to a new checkpoint.",
+      "metrics_note": "37.1K views, 650 likes, 26 reposts, 76 bookmarks; 37.1K views, 650 likes, 76 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYoKt-iWQAAg8-k.png?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-97",
+      "author_handle": "@ChrisGPT",
+      "author_name": "Chris",
+      "post_url": "https://x.com/ChrisGPT/status/2130156788620111964",
+      "posted_date": "2026-12-08",
+      "category": "verification",
+      "title": "Dec 8 multi-model stealth verification sheet (Opus 5.6, Sonnet 5.6, GPT 6.3)",
+      "summary_en": "Creator compiled a practical verification cheat sheet (30.3K views, 182 bookmarks) detailing how to run clean no-search, extra-high-effort prompts in a fresh chat to check whether an account is routed to Opus 5.6, Sonnet 5.6, or GPT 6.3.",
+      "summary_zh": "12 月 8 日 3.0 万浏览实用核验表（182 收藏）：汇总如何在无联网新对话与 Extra High 档位下，通过日期与数字探测快速辨别当前账号是否命中 Opus 5.6、Sonnet 5.6 或 GPT 6.3 灰度路由。",
+      "tech_stack": [
+        "Routing Verification Sheet",
+        "No-Search Probing"
+      ],
+      "observed_upgrade": "Standardized community verification rubric covering multiple concurrent December stealth rollouts.",
+      "prompt_hint": "Always open a fresh session with web search disabled and memory cleared before running cutoff/routing verification probes.",
+      "metrics_note": "30.3K views, 291 likes, 8 reposts, 182 bookmarks; 30.3K views, 291 likes, 182 bookmarks.",
+      "media_preview_url": "https://pbs.twimg.com/media/HY_WT24XcAAB611.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-98",
+      "author_handle": "@shownotover",
+      "author_name": "shownotover",
+      "post_url": "https://x.com/shownotover/status/2130976824318644555",
+      "posted_date": "2026-12-10",
+      "category": "verification",
+      "title": "Dec 10 IDE sighting: 'claude-nougat-eap' codename spotted in Cursor",
+      "summary_en": "User captured a screenshot showing a new internal model slug 'claude-nougat-eap' surfacing inside Cursor on Dec 10, sparking community speculation over whether it mapped to Opus 5.6 or an upcoming Fable early-access preview.",
+      "summary_zh": "12 月 10 日 IDE 侧线索（2.2 万浏览）：用户在 Cursor 模型列表中截获新代号 `claude-nougat-eap`，引发社区关于其对应 Opus 5.6 还是 Fable 早期预览版的热议。",
+      "tech_stack": [
+        "Cursor IDE",
+        "Model Slug Discovery"
+      ],
+      "observed_upgrade": "Tracks third-party IDE early-access slug signals ('eap') appearing ahead of public Anthropic announcements.",
+      "prompt_hint": "Cross-check leaked IDE codenames against official Anthropic model documentation before assuming a final public model ID.",
+      "metrics_note": "22.1K views, 201 likes, 9 reposts, 22 bookmarks; 22.1K views, 201 likes.",
+      "media_preview_url": "https://pbs.twimg.com/media/HZK_jHJasAAnwvP.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-99",
+      "author_handle": "@pankajkumar_dev",
+      "author_name": "Pankaj Kumar",
+      "post_url": "https://x.com/pankajkumar_dev/status/2130649360967020846",
+      "posted_date": "2026-12-09",
+      "category": "verification",
+      "title": "Dec 9 withdrawal check: stealth routing pulled across Opus 5.6, Sonnet 5.6, and peer labs",
+      "summary_en": "Tester verified on Dec 9 that stealth routing for both Opus 5.6 and Sonnet 5.6 had been pulled from previously routed accounts—coinciding with similar stealth pullbacks across competing labs.",
+      "summary_zh": "12 月 9 日灰度撤回核实（2.1 万浏览）：实测此前被路由的账号已同步撤掉 Opus 5.6 与 Sonnet 5.6 灰度节点，与同期竞品实验室收回测试路由的时间窗口高度重合。",
+      "tech_stack": [
+        "Stealth Routing Audit",
+        "Timeline Tracking"
+      ],
+      "observed_upgrade": "Marks the close of the early-December Wave 2 stealth testing window.",
+      "prompt_hint": "Re-verify routing status before every new benchmark run rather than assuming an account stays pinned to a stealth checkpoint.",
+      "metrics_note": "20.6K views, 171 likes, 10 reposts, 21 bookmarks; 20.6K views, 171 likes.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-100",
+      "author_handle": "@TekonBurns",
+      "author_name": "Tekon Burns",
+      "post_url": "https://x.com/TekonBurns/status/2132886203548786941",
+      "posted_date": "2026-12-15",
+      "category": "verification",
+      "title": "Dec 15 official-facts audit: Enterprise Auto router, live API docs, and Bedrock still stop at Opus 5.5",
+      "summary_en": "Clear-eyed Dec 15 public-record audit verifying that Dec 14's Enterprise Auto router still routes exclusively to Haiku 5.5, Sonnet 5.5, or Opus 5.5, and that live API docs and Bedrock tables contain zero claude-opus-5-6 model IDs, pricing rows, or launch dates.",
+      "summary_zh": "12 月 15 日最冷静的公开事实审计（1.99 万浏览）：逐项核对 12 月 14 日企业 Auto 路由器、实时 API 文档与 Bedrock 模型表，确认线上仍仅列至 `claude-opus-5-5`，尚无任何官方 `claude-opus-5-6` model ID、定价或发布日期。",
+      "tech_stack": [
+        "Anthropic API Docs",
+        "AWS Bedrock Audit",
+        "Fact-Checking"
+      ],
+      "observed_upgrade": "Essential grounding record separating X viral hype from verifiable production API availability as of Dec 15, 2026.",
+      "prompt_hint": "Always verify live API model lists and official pricing tables before committing migration timelines to rumored checkpoints.",
+      "metrics_note": "19.9K views, 127 likes, 5 reposts, 9 bookmarks; 19.9K views, 127 likes; verified public status as of Dec 15, 2026.",
+      "media_preview_url": null,
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-101",
+      "author_handle": "@bebuu_ai",
+      "author_name": "bebu",
+      "post_url": "https://x.com/bebuu_ai/status/2133070650885787752",
+      "posted_date": "2026-12-16",
+      "category": "verification",
+      "title": "Dec 16 Claude Code system-prompt diff: updated to 'On Fable and on Opus 5.5 or later'",
+      "summary_en": "Latest Dec 16 forensic evidence showing Anthropic quietly updated the live Claude Code system prompt for /code-review behavior from 'Opus 5.5 and Fable' in public changelogs to 'On Fable and on Opus 5.5 or later' in the shipped prompt diff.",
+      "summary_zh": "12 月 16 日最新一手源码级线索（1.59 万浏览）：对比公开更新日志与真实下发的 Claude Code 系统提示词 diff，发现 `/code-review` 规则在内部提示词中已悄悄改写为 `On Fable and on Opus 5.5 or later`，被视为下一代 Opus 即将登场的强信号。",
+      "tech_stack": [
+        "Claude Code System Prompt Diff",
+        "Release Forensics"
+      ],
+      "observed_upgrade": "Concrete shipped-client evidence that Claude Code has already added forward-compatible gating for post-5.5 Opus releases.",
+      "prompt_hint": "Track official CLI system-prompt diffs and changelog phrasing as high-signal indicators of imminent model compatibility updates.",
+      "metrics_note": "15.9K views, 132 likes, 5 reposts, 22 bookmarks; 15.9K views, 132 likes; latest verified sighting on Dec 16, 2026.",
+      "media_preview_url": "https://pbs.twimg.com/media/HZowLDbbwAAthCY.jpg?name=orig",
+      "status": "community-reported-unconfirmed"
+    },
+    {
+      "id": "x-102",
+      "author_handle": "@alphabatcher",
+      "author_name": "Alpha Batcher",
+      "post_url": "https://x.com/alphabatcher/status/2127839298170876235",
+      "posted_date": "2026-12-01",
+      "category": "verification",
+      "title": "Dec 1 viral-vs-official reality check: 12.6M demo views vs zero mentions in API release notes",
+      "summary_en": "Concise Dec 1 fact-check contrasting the 12.6M+ X views accumulated by 'Opus 5.6' demos since Nov 25 against Anthropic's official model page—where Claude Opus 5.5 (released Sep 22 at $4/$20 per 1M tokens) remained the latest documented Opus with zero mentions of 5.6.",
+      "summary_zh": "12 月 1 日事实核查：对照“Opus 5.6”演示在 X 突破 1,260 万浏览的盛况与 Anthropic 官网现状——当时官方模型页与 API 更新日志中“5.6”出现次数仍为 0，最新正式版依旧是 9 月 22 日发布、$4/$20 定价的 Opus 5.5。",
+      "tech_stack": [
+        "Official Docs Fact-Check",
+        "Pricing Verification"
+      ],
+      "observed_upgrade": "Documents the exact official pricing baseline ($4/$20 per 1M tokens for Opus 5.5) and zero-announcement status during peak hype.",
+      "prompt_hint": "Always label stealth-checkpoint demos as unconfirmed and anchor pricing comparisons strictly to published official rates.",
+      "metrics_note": "1.7K views, 12 likes, 1 bookmarks; 1.7K views; records official Opus 5.5 $4/$20 baseline.",
+      "media_preview_url": "https://pbs.twimg.com/media/HYeaf19WEAAbqLc.jpg?name=orig",
       "status": "community-reported-unconfirmed"
     }
   ]

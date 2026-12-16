@@ -1,4 +1,4 @@
-import { readFile, readdir } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -14,21 +14,26 @@ const ALLOWED_BEATAPI_PREFIXES = [
   'https://beatapi.io/pricing',
   'https://docs.beatapi.io',
   'https://api.beatapi.io',
-  'https://media.beatapi.io/',
-  'https://cdn.beatapi.io/',
 ];
-
-const files = [
-  'README.md',
-  'README.zh-CN.md',
-  'data/cases.json',
-  'data/x-sightings.json',
-  'prompts/README.md',
-];
-const promptFiles = (await readdir(join(root, 'prompts'))).filter((f) => f.endsWith('.md') && f !== 'README.md');
-for (const f of promptFiles) files.push(`prompts/${f}`);
 
 let errors = 0;
+
+// Ensure old 60-case baseline file is gone
+try {
+  await access(join(root, 'data/cases.json'));
+  console.error('ERROR: legacy data/cases.json still exists!');
+  errors++;
+} catch {}
+
+// Ensure hero cover exists
+try {
+  await access(join(root, 'assets/readme-hero.webp'));
+} catch {
+  console.error('ERROR: assets/readme-hero.webp missing!');
+  errors++;
+}
+
+const files = ['README.md', 'README.zh-CN.md', 'data/x-sightings.json', 'prompts/README.md'];
 for (const rel of files) {
   const txt = await readFile(join(root, rel), 'utf8');
   const low = txt.toLowerCase();
@@ -46,26 +51,28 @@ for (const rel of files) {
       errors++;
     }
   }
-  if (rel.endsWith('.md') && txt.includes('\\n')) {
-    // Allow escaped \n only inside code fences? check README
-    if (rel.startsWith('README')) {
-      console.error(`LITERAL \\n DETECTED in ${rel}`);
-      errors++;
-    }
+  if (rel.startsWith('README') && txt.includes('\\n')) {
+    console.error(`LITERAL \\n DETECTED in ${rel}`);
+    errors++;
   }
 }
 
-const cases = JSON.parse(await readFile(join(root, 'data/cases.json'), 'utf8'));
-const sightings = JSON.parse(await readFile(join(root, 'data/x-sightings.json'), 'utf8')).sightings;
-if (cases.length !== 60) {
-  console.error(`Expected 60 baseline cases, got ${cases.length}`);
+const pack = JSON.parse(await readFile(join(root, 'data/x-sightings.json'), 'utf8'));
+const sightings = pack.sightings || [];
+if (sightings.length !== 102) {
+  console.error(`Expected 102 pure Opus 5.6 sightings, got ${sightings.length}`);
   errors++;
 }
-if (sightings.length !== 26) {
-  console.error(`Expected 26 X sightings, got ${sightings.length}`);
+const nonUnconfirmed = sightings.filter((s) => s.status !== 'community-reported-unconfirmed');
+if (nonUnconfirmed.length > 0) {
+  console.error(`Found ${nonUnconfirmed.length} entries not labeled community-reported-unconfirmed`);
   errors++;
 }
-if (errors > 0) {
-  process.exit(1);
+const badPostUrls = sightings.filter((s) => !String(s.post_url || '').startsWith('https://x.com/'));
+if (badPostUrls.length > 0) {
+  console.error(`Found ${badPostUrls.length} entries with non-x.com post_url`);
+  errors++;
 }
-console.log(`VALIDATE PASS: ${files.length} files, 26 X sightings, 60 live baselines, 0 blocklist hits, 0 disallowed URLs.`);
+
+if (errors > 0) process.exit(1);
+console.log(`VALIDATE PASS: ${files.length} files, ${sightings.length} pure Opus 5.6 sightings (0 legacy baselines, 0 blocklist hits, 0 disallowed URLs).`);

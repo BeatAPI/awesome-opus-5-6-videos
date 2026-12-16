@@ -8,7 +8,7 @@
 
 Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** pure-code videos, 3D/WebGPU demos, and coding-agent runs (as of 2026-12-16 Anthropic has not officially announced Opus 5.6; every entry below is `Community-Reported · Unconfirmed` and links directly to its creator on `x.com`). Run the same Messages API and `$0.07/1M` Prompt Caching pipeline today on [BeatAPI Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) at 65% off official rates.
 
-[Claude Opus 5.5 API (65% Off)](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Docs](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Full Catalog](./prompts/README.md)
+[Claude Opus 5.5 API (65% Off)](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Docs](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)
 
 [3D & WebGPU Worlds (14)](#3d-webgpu-worlds) · [SVG Motion & Pure-Code Films (22)](#svg-motion-pure-code-films) · [Interactive Apps & Playable Games (6)](#interactive-apps-playable-games) · [Coding Agents, MCP & 3D Pipelines (10)](#coding-agents-mcp-3d-pipelines) · [Side-by-Side Comparisons (30)](#side-by-side-comparisons) · [Speed & Token Efficiency (8)](#speed-token-efficiency) · [Verification, Diffs & Skepticism (12)](#verification-diffs-skepticism)
 
@@ -689,6 +689,8 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 - **01:15** Claude Opus 5.5 API live test: single-file HTML loop
 - **02:05** Fixing the loop seam without breaking the scene
 - **03:00** Opus 5.6 API pricing, prompt caching & Day-1 switch
+
+Also available as [Spotify Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) and the [BeatAPI GitBook Preview Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide).
 
 <details>
 <summary><strong>Evidence Boundaries, Real Cost Math ($0.56 vs $1.76) &amp; Ecosystem Repos</strong></summary>

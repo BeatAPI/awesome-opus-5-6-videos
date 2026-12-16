@@ -8,7 +8,7 @@
 
 精选全网一手 X 原作者分享的 **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** 纯代码视频、3D/WebGPU 与编码实测（截至 2026-12-16 Anthropic 尚未官宣，以下全部条目均为 `Community-Reported · Unconfirmed` 并直链原作者 `x.com` 原帖）。开发者今天即可经 [BeatAPI Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 以官方 35% 价格（立省 65%、缓存读 `$0.07/1M`）跑通同等管线，上线日一行切流。
 
-[Claude Opus 5.5 API（立省 65%）](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [实时透明定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API 文档](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [完整索引表](./prompts/README.md)
+[Claude Opus 5.5 API（立省 65%）](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [实时透明定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API 文档](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 追踪专页](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)
 
 [3D 世界与 WebGPU 渲染 (14)](#3d-世界与-webgpu-渲染) · [SVG 动效与纯代码短片 (22)](#svg-动效与纯代码短片) · [交互应用与可玩游戏 (6)](#交互应用与可玩游戏) · [编码 Agent、MCP 与 3D 管线 (10)](#编码-agentmcp-与-3d-管线) · [同题实测对比 (30)](#同题实测对比) · [推理速度与 Token 效率 (8)](#推理速度与-token-效率) · [盲测验证、源码差异与证伪 (12)](#盲测验证源码差异与证伪)
 
@@ -689,6 +689,8 @@
 - **01:15** Claude Opus 5.5 API live test: single-file HTML loop
 - **02:05** Fixing the loop seam without breaking the scene
 - **03:00** Opus 5.6 API pricing, prompt caching & Day-1 switch
+
+同步收听 [Spotify 播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) 或阅读 [BeatAPI GitBook 追踪专页](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide)。
 
 <details>
 <summary><strong>事实边界、成本算例（$0.56 vs $1.76）与配套生态仓</strong></summary>

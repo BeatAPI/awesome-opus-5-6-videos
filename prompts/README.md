@@ -1,6 +1,6 @@
-# All 60 Prompts — Awesome Opus 5.6 Videos
+# All 60 Live Baseline Prompts — Awesome Opus 5.6 Videos
 
-Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Back to README](../README.md)
+Machine-readable catalogs: [`data/cases.json`](../data/cases.json) (60 live baselines) · [`data/x-sightings.json`](../data/x-sightings.json) (26 community-reported X sightings) · [Back to README](../README.md)
 
 | # | Title | Category | Model / Baseline | Creator Credit | File |
 | --- | --- | --- | --- | --- | --- |

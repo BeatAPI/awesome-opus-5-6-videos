@@ -4,7 +4,7 @@
 
 ## Metadata
 
-- **Collection:** Awesome Opus 5.6 Videos
+- **Collection:** Awesome Opus 5.6 Videos (Opus 5.5 & Fable 5.2 Live Baselines)
 - **Category:** Explainer
 - **Model / Baseline:** Claude Opus 5.5 Baseline
 - **Tags:** svg, audio
@@ -25,4 +25,4 @@ opus 5.5 + Manim制作导数的教学视频，显然opus 5.5非常擅长使用Ma
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Back to gallery](../README.md)
+Run today on [Claude Opus 5.5 API (65% off on BeatAPI)](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Docs](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Back to gallery](../README.md)

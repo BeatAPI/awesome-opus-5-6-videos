@@ -10,6 +10,8 @@ const BLOCKLIST = [
 ];
 const ALLOWED_BEATAPI_PREFIXES = [
   'https://beatapi.io/claude-opus-5-5-api',
+  'https://beatapi.io/claude-opus-5-6-prompts',
+  'https://beatapi.io/zh/claude-opus-5-6-prompts',
   'https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5',
   'https://beatapi.io/pricing',
   'https://docs.beatapi.io',

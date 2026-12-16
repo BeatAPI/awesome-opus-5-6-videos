@@ -74,7 +74,7 @@ All **60 visual cards** below are self-hosted by BeatAPI with permanent preview 
 
 - [Motion Graphics & Animation (Live Baseline)](#motion-graphics-animation-live-baseline) (27)
 - [Explainers & Visualizations (Live Baseline)](#explainers-visualizations-live-baseline) (10)
-- [3D Worlds & Three.js (Live Baseline)](#3d-worlds-three-js-live-baseline) (9)
+- [3D Worlds & Three.js (Live Baseline)](#3d-worlds-threejs-live-baseline) (9)
 - [Games & Interactive Demos (Live Baseline)](#games-interactive-demos-live-baseline) (14)
 - [Browse all 60 prompts table](./prompts/README.md) (60)
 

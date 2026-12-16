@@ -43,7 +43,11 @@ function escPipe(s = '') {
 }
 
 function anchorId(s) {
-  return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return String(s)
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s-]/gu, '')
+    .trim()
+    .replace(/\s+/g, '-');
 }
 
 function isOwnedBeatApiMedia(url = '') {

@@ -224,8 +224,8 @@ async function buildReadme(lang, thumbSet) {
   }
 
   const navLine = isZh
-    ? `[Claude Opus 5.5 API（立省 65%）](${URLS.opusApi}) · [纯代码视频实战指南](${URLS.videoBlog}) · [实时透明定价](${URLS.pricing}) · [API 文档](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [完整索引表](./prompts/README.md)`
-    : `[Claude Opus 5.5 API (65% Off)](${URLS.opusApi}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [Live Pricing](${URLS.pricing}) · [API Docs](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [Full Catalog](./prompts/README.md)`;
+    ? `[Claude Opus 5.5 API（立省 65%）](${URLS.opusApi}) · [纯代码视频实战指南](${URLS.videoBlog}) · [实时透明定价](${URLS.pricing}) · [API 文档](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [完整索引表](./prompts/README.md)`
+    : `[Claude Opus 5.5 API (65% Off)](${URLS.opusApi}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [Live Pricing](${URLS.pricing}) · [API Docs](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Full Catalog](./prompts/README.md)`;
 
   const catLinks = CATEGORIES.map((c) => {
     const label = isZh ? c.zh : c.en;

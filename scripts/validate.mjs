@@ -15,6 +15,8 @@ const ALLOWED_BEATAPI_PREFIXES = [
   'https://beatapi.io/claude-opus-5-6-prompts',
   'https://beatapi.io/zh/claude-opus-5-6-prompts',
   'https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5',
+  'https://beatapi.io/muse-video-2-api',
+  'https://beatapi.io/muse-image-2-api',
   'https://beatapi.io/pricing',
   'https://docs.beatapi.io',
   'https://api.beatapi.io',

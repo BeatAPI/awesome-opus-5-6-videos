@@ -690,3 +690,10 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </details>
 
 <sub>Every entry links directly to the verified first-party creator post on `x.com`, with zero third-party aggregator links. See [LICENSE.md](./LICENSE.md).</sub>
+
+## Live Now on BeatAPI: Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img)
+
+- **Muse Video 2 API Docs ($0.01/s · 87.5% off Meta official):** [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2) — 4–30s 720p with native synced audio & up to 10 `reference_images`
+- **Muse Image 2 API Docs ($0.008/img flat):** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — high-res generation & multi-turn editing via `images`
+- **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
+- **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows

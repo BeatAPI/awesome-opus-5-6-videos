@@ -288,6 +288,13 @@ async function buildReadme(lang, thumbSet) {
       '',
       '<sub>全部条目直链原作者 `x.com` 公开帖文，不含第三方聚合平台链接。详见 [LICENSE.md](./LICENSE.md)。</sub>',
       '',
+      '## 现已上线 BeatAPI：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）',
+      '',
+      '- **Muse Video 2 API 文档（$0.01/秒 · 对比 Meta 官价省 87.5%）：** [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2) — 4–30 秒 720p 原生同步音频，支持 1–10 张 `reference_images`',
+      '- **Muse Image 2 API 文档（$0.008/张 全画幅同价）：** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — 高清生图与多轮 `images` 精准编辑',
+      '- **开源画廊与 API 起步包：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)',
+      '- **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多图参考链路',
+      '',
     );
   } else {
     sections.push(
@@ -303,6 +310,13 @@ async function buildReadme(lang, thumbSet) {
       '</details>',
       '',
       '<sub>Every entry links directly to the verified first-party creator post on `x.com`, with zero third-party aggregator links. See [LICENSE.md](./LICENSE.md).</sub>',
+      '',
+      '## Live Now on BeatAPI: Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img)',
+      '',
+      '- **Muse Video 2 API Docs ($0.01/s · 87.5% off Meta official):** [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2) — 4–30s 720p with native synced audio & up to 10 `reference_images`',
+      '- **Muse Image 2 API Docs ($0.008/img flat):** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — high-res generation & multi-turn editing via `images`',
+      '- **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)',
+      '- **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows',
       '',
     );
   }

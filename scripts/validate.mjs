@@ -9,6 +9,8 @@ const BLOCKLIST = [
   'reddit.com', 'redd.it'
 ];
 const ALLOWED_BEATAPI_PREFIXES = [
+  'https://beatapi.io/claude-opus-5-6-api',
+  'https://beatapi.io/zh/claude-opus-5-6-api',
   'https://beatapi.io/claude-opus-5-5-api',
   'https://beatapi.io/claude-opus-5-6-prompts',
   'https://beatapi.io/zh/claude-opus-5-6-prompts',

@@ -6,15 +6,17 @@
 
 [中文说明](./README.zh-CN.md) · [中文画廊](https://beatapi.io/zh/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [日本語の作例集](https://beatapi.io/ja/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
-Click a preview for the project and its original X post. 11 entries include the creator’s prompt. Verification covers the source and attribution. We did not rerun the projects.
+[API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
+
+Click a preview for the project and its original X post. 11 entries include the creator’s verbatim prompt. Verification covers the source and attribution. We did not rerun the projects.
 
 Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65% below the standard Anthropic rate as of December 22, 2026.
 
-[3D Builds, WebGPU & Three.js (27)](#3d-webgpu) · [Physics simulation (27)](#physics-simulation) · [SVG motion and code films (33)](#svg-motion-film) · [Frontend UI (18)](#frontend-ui-design) · [Coding agents and automation (6)](#coding-agent) · [Interactive apps and games (36)](#interactive-apps-games) · [Data visualization (4)](#docs-research-dataviz)
+[3D Projects (28)](#3d-webgpu) · [Physics simulation (26)](#physics-simulation) · [Code Art & Animation (33)](#svg-motion-film) · [Frontend UI (18)](#frontend-ui-design) · [Coding agents and automation (6)](#coding-agent) · [Interactive apps and games (36)](#interactive-apps-games) · [Data visualization (4)](#docs-research-dataviz)
 
 <a id="3d-webgpu"></a>
 
-## 3D Builds, WebGPU & Three.js
+## 3D Projects
 
 <table>
 <tr>
@@ -53,13 +55,16 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <td width="33%" valign="top"><a href="./prompts/x-239.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-239-92052ed21f5b.webp" width="100%" alt="ESP32-C6 enclosure" /><br /><b>ESP32-C6 enclosure</b></a><br /><a href="https://x.com/kanekro_x/status/2135147644401971354">@kanekro_x</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-275.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-275-9791ede0058b.webp" width="100%" alt="Cycling pelican" /><br /><b>Cycling pelican</b></a><br /><a href="https://x.com/verysmallwoods/status/2135199353669320844">@verysmallwoods</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-335.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-335-ea672b941e2f.webp" width="100%" alt="Ancient Rome" /><br /><b>Ancient Rome</b></a><br /><a href="https://x.com/servasyy_ai/status/2135215369724055619">@servasyy_ai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-337.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-337-c8f0cef229e7.webp" width="100%" alt="Leica teardown" /><br /><b>Leica teardown</b></a><br /><a href="https://x.com/SimbasJungles/status/2135215052622024706">@SimbasJungles</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-354.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-354-0ed4f4f9006d.webp" width="100%" alt="Gear keychain" /><br /><b>Gear keychain</b></a><br /><a href="https://x.com/rikotronic/status/2135213220243878055">@rikotronic</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-354.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-354-0ed4f4f9006d.webp" width="100%" alt="Gear keychain" /><br /><b>Gear keychain</b></a><br /><a href="https://x.com/rikotronic/status/2135213220243878055">@rikotronic</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-454.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-454-d4a5fa00ffa4.webp" width="100%" alt="Robot chicken" /><br /><b>Robot chicken</b></a><br /><a href="https://x.com/Flashybag/status/2135189524502512101">@Flashybag</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-524.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-524-7ba3619f51e8.webp" width="100%" alt="London Eye" /><br /><b>London Eye</b></a><br /><a href="https://x.com/yqzzzd/status/2135150548160499978">@yqzzzd</a></td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="./prompts/x-547.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-547-962848b0b1d7.webp" width="100%" alt="Character sculpt" /><br /><b>Character sculpt</b></a><br /><a href="https://x.com/AbemelechM/status/2135133948397117818">@AbemelechM</a></td>
 </tr>
 </table>
@@ -102,15 +107,14 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-252.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-252-82d2490a3098.webp" width="100%" alt="Flight trails" /><br /><b>Flight trails</b></a><br /><a href="https://x.com/kumi0708/status/2135207711520460809">@kumi0708</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp" width="100%" alt="Black hole notebook" /><br /><b>Black hole notebook</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="EUV lithography" /><br /><b>EUV lithography</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="Floating island" /><br /><b>Floating island</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srikanthvaluri</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="Floating island" /><br /><b>Floating island</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srikanthvaluri</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-256.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-256-36f0fa5a3c61.webp" width="100%" alt="Pancake physics" /><br /><b>Pancake physics</b></a><br /><a href="https://x.com/zer0tokens/status/2135200261731668193">@zer0tokens</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-257.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-257-44dc5e86dd45.webp" width="100%" alt="Gravitational lens" /><br /><b>Gravitational lens</b></a><br /><a href="https://x.com/ayushhjo/status/2135201609676476840">@ayushhjo</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-413.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-413-09d701d97986.webp" width="100%" alt="Mechanical kingfisher" /><br /><b>Mechanical kingfisher</b></a><br /><a href="https://x.com/serhatbuilds/status/2135203179147018456">@serhatbuilds</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-413.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-413-09d701d97986.webp" width="100%" alt="Mechanical kingfisher" /><br /><b>Mechanical kingfisher</b></a><br /><a href="https://x.com/serhatbuilds/status/2135203179147018456">@serhatbuilds</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-439.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-439-94ba6781f716.webp" width="100%" alt="Fourth dimension" /><br /><b>Fourth dimension</b></a><br /><a href="https://x.com/Twist_404/status/2135194977881989523">@Twist_404</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-596.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-596-b2d8659dced8.webp" width="100%" alt="Liquid shader" /><br /><b>Liquid shader</b></a><br /><a href="https://x.com/cheetohsum/status/2135109763562344631">@cheetohsum</a></td>
 </tr>
@@ -118,7 +122,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 
 <a id="svg-motion-film"></a>
 
-## SVG motion and code films
+## Code Art & Animation
 
 <table>
 <tr>
@@ -134,17 +138,17 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="Website to film" /><br /><b>Website to film</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-155.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp" width="100%" alt="New Year's harbor" /><br /><b>New Year's harbor</b></a><br /><a href="https://x.com/oziyavvo/status/2135156323280941237">@oziyavvo</a> · Prompt</td>
-<td width="33%" valign="top"><a href="./prompts/x-260.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-260-11dda1348906.webp" width="100%" alt="Motion transfer" /><br /><b>Motion transfer</b></a><br /><a href="https://x.com/AmirMushich/status/2135153900714160129">@AmirMushich</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="EUV lithography" /><br /><b>EUV lithography</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-260.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-260-11dda1348906.webp" width="100%" alt="Motion transfer" /><br /><b>Motion transfer</b></a><br /><a href="https://x.com/AmirMushich/status/2135153900714160129">@AmirMushich</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-264.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-264-4262d45aba02.webp" width="100%" alt="Interactive art" /><br /><b>Interactive art</b></a><br /><a href="https://x.com/dingchilling/status/2135152147226562890">@dingchilling</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-265.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-265-71ed4811570b.webp" width="100%" alt="Watch mechanics" /><br /><b>Watch mechanics</b></a><br /><a href="https://x.com/ElevenCreative/status/2135158317517537408">@ElevenCreative</a> · Prompt</td>
-<td width="33%" valign="top"><a href="./prompts/x-270.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-270-98ae4fa45645.webp" width="100%" alt="Garden film" /><br /><b>Garden film</b></a><br /><a href="https://x.com/KhalidDevLog/status/2135172672778850630">@KhalidDevLog</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-270.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-270-98ae4fa45645.webp" width="100%" alt="Garden film" /><br /><b>Garden film</b></a><br /><a href="https://x.com/KhalidDevLog/status/2135172672778850630">@KhalidDevLog</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-271.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-271-e0c50c88b780.webp" width="100%" alt="Painted heron" /><br /><b>Painted heron</b></a><br /><a href="https://x.com/JustinPerea/status/2135150449879622062">@JustinPerea</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-273.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-273-ea6e590450ae.webp" width="100%" alt="Four lights" /><br /><b>Four lights</b></a><br /><a href="https://x.com/nayuengin/status/2135210108762341820">@nayuengin</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-275.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-275-9791ede0058b.webp" width="100%" alt="Cycling pelican" /><br /><b>Cycling pelican</b></a><br /><a href="https://x.com/verysmallwoods/status/2135199353669320844">@verysmallwoods</a></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-277.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-277-609be0ebb33b.webp" width="100%" alt="Folding cities" /><br /><b>Folding cities</b></a><br /><a href="https://x.com/justdkd/status/2135186603438211374">@justdkd</a></td>
@@ -204,7 +208,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <td width="33%" valign="top"><a href="./prompts/x-287.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-287-4d5123ec5355.webp" width="100%" alt="Website refresh" /><br /><b>Website refresh</b></a><br /><a href="https://x.com/wellsnathan/status/2135162747428217110">@wellsnathan</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-289.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-d74f97d75729.webp" width="100%" alt="Startup redesign" /><br /><b>Startup redesign</b></a><br /><a href="https://x.com/andresfelgonz/status/2135206126207533110">@andresfelgonz</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-289.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-a4ec500553bf.webp" width="100%" alt="Startup redesign" /><br /><b>Startup redesign</b></a><br /><a href="https://x.com/andresfelgonz/status/2135206126207533110">@andresfelgonz</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-290.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-290-266b079dc109.webp" width="100%" alt="Image layers" /><br /><b>Image layers</b></a><br /><a href="https://x.com/octaviopvn1/status/2135202721464512966">@octaviopvn1</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-291.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-291-d3b8bdb2fd1f.webp" width="100%" alt="Repair shop" /><br /><b>Repair shop</b></a><br /><a href="https://x.com/Ryo0Saeba/status/2135189525634899980">@Ryo0Saeba</a> · Prompt</td>
 </tr>
@@ -315,3 +319,5 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 </table>
 
 [Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
+
+[API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)

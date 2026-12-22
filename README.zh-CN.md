@@ -6,15 +6,17 @@
 
 [English](./README.md) · [中文画廊](https://beatapi.io/zh/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [日本語の作例集](https://beatapi.io/ja/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
+[API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
+
 点击预览图查看作品和作者的 X 原帖。其中 11 个作品附作者公开的提示词原文。核验范围为原帖及作品归属，未重新运行项目。
 
 截至 2026 年 12 月 22 日，BeatAPI 上的 Opus 5.6 每百万 token **输入 $1.40，输出 $7.00**，比 Anthropic 标准价省 65%。
 
-[3D 建模、WebGPU 与 Three.js (27)](#3d-webgpu) · [物理模拟 (27)](#physics-simulation) · [SVG 动画与代码短片 (33)](#svg-motion-film) · [前端界面 (18)](#frontend-ui-design) · [编程代理与自动化 (6)](#coding-agent) · [互动应用与游戏 (36)](#interactive-apps-games) · [数据可视化 (4)](#docs-research-dataviz)
+[3D 作品 (28)](#3d-webgpu) · [物理模拟 (26)](#physics-simulation) · [代码艺术与动画 (33)](#svg-motion-film) · [前端界面 (18)](#frontend-ui-design) · [编程代理与自动化 (6)](#coding-agent) · [互动应用与游戏 (36)](#interactive-apps-games) · [数据可视化 (4)](#docs-research-dataviz)
 
 <a id="3d-webgpu"></a>
 
-## 3D 建模、WebGPU 与 Three.js
+## 3D 作品
 
 <table>
 <tr>
@@ -53,13 +55,16 @@
 <td width="33%" valign="top"><a href="./prompts/x-239.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-239-92052ed21f5b.webp" width="100%" alt="开发板外壳" /><br /><b>开发板外壳</b></a><br /><a href="https://x.com/kanekro_x/status/2135147644401971354">@kanekro_x</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-275.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-275-9791ede0058b.webp" width="100%" alt="骑车的鹈鹕" /><br /><b>骑车的鹈鹕</b></a><br /><a href="https://x.com/verysmallwoods/status/2135199353669320844">@verysmallwoods</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-335.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-335-ea672b941e2f.webp" width="100%" alt="古罗马遗迹" /><br /><b>古罗马遗迹</b></a><br /><a href="https://x.com/servasyy_ai/status/2135215369724055619">@servasyy_ai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-337.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-337-c8f0cef229e7.webp" width="100%" alt="徕卡相机拆解" /><br /><b>徕卡相机拆解</b></a><br /><a href="https://x.com/SimbasJungles/status/2135215052622024706">@SimbasJungles</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-354.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-354-0ed4f4f9006d.webp" width="100%" alt="齿轮钥匙扣" /><br /><b>齿轮钥匙扣</b></a><br /><a href="https://x.com/rikotronic/status/2135213220243878055">@rikotronic</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-354.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-354-0ed4f4f9006d.webp" width="100%" alt="齿轮钥匙扣" /><br /><b>齿轮钥匙扣</b></a><br /><a href="https://x.com/rikotronic/status/2135213220243878055">@rikotronic</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-454.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-454-d4a5fa00ffa4.webp" width="100%" alt="机械鸡" /><br /><b>机械鸡</b></a><br /><a href="https://x.com/Flashybag/status/2135189524502512101">@Flashybag</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-524.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-524-7ba3619f51e8.webp" width="100%" alt="伦敦眼" /><br /><b>伦敦眼</b></a><br /><a href="https://x.com/yqzzzd/status/2135150548160499978">@yqzzzd</a></td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="./prompts/x-547.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-547-962848b0b1d7.webp" width="100%" alt="角色塑形" /><br /><b>角色塑形</b></a><br /><a href="https://x.com/AbemelechM/status/2135133948397117818">@AbemelechM</a></td>
 </tr>
 </table>
@@ -102,15 +107,14 @@
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-252.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-252-82d2490a3098.webp" width="100%" alt="空中轨迹" /><br /><b>空中轨迹</b></a><br /><a href="https://x.com/kumi0708/status/2135207711520460809">@kumi0708</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp" width="100%" alt="笔记里的黑洞" /><br /><b>笔记里的黑洞</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="光刻机原理" /><br /><b>光刻机原理</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="悬浮岛" /><br /><b>悬浮岛</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srikanthvaluri</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="悬浮岛" /><br /><b>悬浮岛</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srikanthvaluri</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-256.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-256-36f0fa5a3c61.webp" width="100%" alt="松饼上的糖浆" /><br /><b>松饼上的糖浆</b></a><br /><a href="https://x.com/zer0tokens/status/2135200261731668193">@zer0tokens</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-257.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-257-44dc5e86dd45.webp" width="100%" alt="黑洞引力透镜" /><br /><b>黑洞引力透镜</b></a><br /><a href="https://x.com/ayushhjo/status/2135201609676476840">@ayushhjo</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-413.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-413-09d701d97986.webp" width="100%" alt="机械翠鸟" /><br /><b>机械翠鸟</b></a><br /><a href="https://x.com/serhatbuilds/status/2135203179147018456">@serhatbuilds</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-413.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-413-09d701d97986.webp" width="100%" alt="机械翠鸟" /><br /><b>机械翠鸟</b></a><br /><a href="https://x.com/serhatbuilds/status/2135203179147018456">@serhatbuilds</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-439.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-439-94ba6781f716.webp" width="100%" alt="第四维度" /><br /><b>第四维度</b></a><br /><a href="https://x.com/Twist_404/status/2135194977881989523">@Twist_404</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-596.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-596-b2d8659dced8.webp" width="100%" alt="液体着色器" /><br /><b>液体着色器</b></a><br /><a href="https://x.com/cheetohsum/status/2135109763562344631">@cheetohsum</a></td>
 </tr>
@@ -118,7 +122,7 @@
 
 <a id="svg-motion-film"></a>
 
-## SVG 动画与代码短片
+## 代码艺术与动画
 
 <table>
 <tr>
@@ -134,17 +138,17 @@
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="从网址到宣传片" /><br /><b>从网址到宣传片</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-155.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp" width="100%" alt="跨年雪港" /><br /><b>跨年雪港</b></a><br /><a href="https://x.com/oziyavvo/status/2135156323280941237">@oziyavvo</a> · 附提示词</td>
-<td width="33%" valign="top"><a href="./prompts/x-260.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-260-11dda1348906.webp" width="100%" alt="实物驱动动画" /><br /><b>实物驱动动画</b></a><br /><a href="https://x.com/AmirMushich/status/2135153900714160129">@AmirMushich</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="光刻机原理" /><br /><b>光刻机原理</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-260.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-260-11dda1348906.webp" width="100%" alt="实物驱动动画" /><br /><b>实物驱动动画</b></a><br /><a href="https://x.com/AmirMushich/status/2135153900714160129">@AmirMushich</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-264.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-264-4262d45aba02.webp" width="100%" alt="交互艺术短片" /><br /><b>交互艺术短片</b></a><br /><a href="https://x.com/dingchilling/status/2135152147226562890">@dingchilling</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-265.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-265-71ed4811570b.webp" width="100%" alt="腕表拆解" /><br /><b>腕表拆解</b></a><br /><a href="https://x.com/ElevenCreative/status/2135158317517537408">@ElevenCreative</a> · 附提示词</td>
-<td width="33%" valign="top"><a href="./prompts/x-270.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-270-98ae4fa45645.webp" width="100%" alt="花园短片" /><br /><b>花园短片</b></a><br /><a href="https://x.com/KhalidDevLog/status/2135172672778850630">@KhalidDevLog</a></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="./prompts/x-270.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-270-98ae4fa45645.webp" width="100%" alt="花园短片" /><br /><b>花园短片</b></a><br /><a href="https://x.com/KhalidDevLog/status/2135172672778850630">@KhalidDevLog</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-271.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-271-e0c50c88b780.webp" width="100%" alt="笔下的苍鹭" /><br /><b>笔下的苍鹭</b></a><br /><a href="https://x.com/JustinPerea/status/2135150449879622062">@JustinPerea</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-273.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-273-ea6e590450ae.webp" width="100%" alt="四盏灯" /><br /><b>四盏灯</b></a><br /><a href="https://x.com/nayuengin/status/2135210108762341820">@nayuengin</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-275.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-275-9791ede0058b.webp" width="100%" alt="骑车的鹈鹕" /><br /><b>骑车的鹈鹕</b></a><br /><a href="https://x.com/verysmallwoods/status/2135199353669320844">@verysmallwoods</a></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-277.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-277-609be0ebb33b.webp" width="100%" alt="折叠城市" /><br /><b>折叠城市</b></a><br /><a href="https://x.com/justdkd/status/2135186603438211374">@justdkd</a></td>
@@ -204,7 +208,7 @@
 <td width="33%" valign="top"><a href="./prompts/x-287.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-287-4d5123ec5355.webp" width="100%" alt="网站改版" /><br /><b>网站改版</b></a><br /><a href="https://x.com/wellsnathan/status/2135162747428217110">@wellsnathan</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-289.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-d74f97d75729.webp" width="100%" alt="创业公司官网重做" /><br /><b>创业公司官网重做</b></a><br /><a href="https://x.com/andresfelgonz/status/2135206126207533110">@andresfelgonz</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-289.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-a4ec500553bf.webp" width="100%" alt="创业公司官网重做" /><br /><b>创业公司官网重做</b></a><br /><a href="https://x.com/andresfelgonz/status/2135206126207533110">@andresfelgonz</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-290.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-290-266b079dc109.webp" width="100%" alt="图片分层" /><br /><b>图片分层</b></a><br /><a href="https://x.com/octaviopvn1/status/2135202721464512966">@octaviopvn1</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-291.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-291-d3b8bdb2fd1f.webp" width="100%" alt="电子维修店" /><br /><b>电子维修店</b></a><br /><a href="https://x.com/Ryo0Saeba/status/2135189525634899980">@Ryo0Saeba</a> · 附提示词</td>
 </tr>
@@ -315,3 +319,5 @@
 </table>
 
 [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
+
+[API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)

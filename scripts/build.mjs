@@ -9,10 +9,11 @@ const site = 'https://beatapi.io';
 const path = '/claude-opus-5-6-prompts';
 const api = site + '/claude-opus-5-6-api' + campaign;
 const gallery = site + path + campaign;
+const siblings = '[API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)';
 const groups = {
- '3d-webgpu': ['3D Builds, WebGPU & Three.js', '3D 建模、WebGPU 与 Three.js'],
+ '3d-webgpu': ['3D Projects', '3D 作品'],
  'physics-simulation': ['Physics simulation','物理模拟'],
- 'svg-motion-film': ['SVG motion and code films','SVG 动画与代码短片'],
+ 'svg-motion-film': ['Code Art & Animation','代码艺术与动画'],
  'frontend-ui-design': ['Frontend UI','前端界面'],
  'coding-agent': ['Coding agents and automation','编程代理与自动化'],
  'interactive-apps-games': ['Interactive apps and games','互动应用与游戏'],
@@ -31,7 +32,8 @@ function readme(zh) {
  text('# Claude Opus 5.6 Prompts & API Gallery — '+n+' Verified Official & Community Showcases (BeatAPI)', '# Claude Opus 5.6 提示词与 API 画廊 — '+n+' 个已核实来源的官方与社区作品（BeatAPI）'),
  cta(zh)+' · [Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://docs.beatapi.io/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')',
  text('[中文说明](./README.zh-CN.md)','[English](./README.md)')+' · [中文画廊]('+site+'/zh'+path+campaign+') · [日本語の作例集]('+site+'/ja'+path+campaign+')',
- text('Click a preview for the project and its original X post. '+promptCount+' entries include the creator’s prompt. Verification covers the source and attribution. We did not rerun the projects.', '点击预览图查看作品和作者的 X 原帖。其中 '+promptCount+' 个作品附作者公开的提示词原文。核验范围为原帖及作品归属，未重新运行项目。'),
+ siblings,
+ text('Click a preview for the project and its original X post. '+promptCount+' entries include the creator’s verbatim prompt. Verification covers the source and attribution. We did not rerun the projects.', '点击预览图查看作品和作者的 X 原帖。其中 '+promptCount+' 个作品附作者公开的提示词原文。核验范围为原帖及作品归属，未重新运行项目。'),
  text('Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65% below the standard Anthropic rate as of December 22, 2026.', '截至 2026 年 12 月 22 日，BeatAPI 上的 Opus 5.6 每百万 token **输入 $1.40，输出 $7.00**，比 Anthropic 标准价省 65%。'),
  Object.entries(groups).map(([k,v])=>'['+text(...v)+' ('+cases.filter(c=>c.category===k).length+')](#'+k+')').join(' · ')
  ];
@@ -49,7 +51,7 @@ function readme(zh) {
   }
   table.push('</table>');lines.push(table.join('\n'));
  }
- return lines.concat(cta(zh)).join('\n\n')+'\n';
+ return lines.concat(cta(zh), siblings).join('\n\n')+'\n';
 }
 async function emit(file,body) {
  const dest=new URL(file,root);
@@ -66,7 +68,7 @@ for(const name of await readdir(new URL('prompts/',root))) {
 }
 for(const c of cases) {
  const prompt=c.promptHint?'~~~text\n'+c.promptHint+'\n~~~':'No verbatim prompt is quoted here. · 未收录完整提示词原文。';
- await emit('prompts/'+c.id+'.md',['# '+c.title+' · '+c.titleZh,'['+c.authorHandle+']('+c.sourceUrl+') · '+c.postedDate+' UTC · Claude Opus 5.6','[!['+c.title+']('+c.thumbnail+')]('+c.sourceUrl+')',c.summaryEn,c.summaryZh,'## Original prompt · 原提示词',prompt,'[Gallery index](../README.md) · [中文目录](../README.zh-CN.md)',cta(false)].join('\n\n')+'\n');
+ await emit('prompts/'+c.id+'.md',['# '+c.title+' · '+c.titleZh,'['+c.authorHandle+']('+c.sourceUrl+') · '+c.postedDate+' UTC · Claude Opus 5.6','Creator-reported project, not independently rerun. · 作品由作者自述，未独立复跑。',...(c.techStack.length?['Tools credited by the creator · 作者注明的工具 — '+c.techStack.join(', ')]:[]),'[!['+c.title+']('+c.thumbnail+')]('+c.sourceUrl+')',c.summaryEn,c.summaryZh,'## Original prompt · 原提示词',prompt,'[Gallery index](../README.md) · [中文目录](../README.zh-CN.md)',cta(false)].join('\n\n')+'\n');
 }
 await emit('README.md',readme(false));
 await emit('README.zh-CN.md',readme(true));

@@ -61,9 +61,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145199773073510",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-103-77cc3b8660d3.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Forest dinosaur",
@@ -91,9 +89,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145201278599414",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Golden Gate Bridge",
@@ -121,9 +117,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145210166251836",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-105-a2628fc4e7ad.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Inside a watch",
@@ -151,9 +145,7 @@
       "sourceUrl": "https://x.com/nateparrott/status/2135101865327301015",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-112-58619cf1e80c.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "NYC transit map",
@@ -181,9 +173,7 @@
       "sourceUrl": "https://x.com/keydol123/status/2135122663966486929",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-115-448c2efb7ebd.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Rallycross showdown",
@@ -212,7 +202,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-117-bac4c82f6a05.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "3D Builds"
       ],
       "status": "post-launch-live",
@@ -243,7 +232,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-119-16b920b42f55.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "HTML"
       ],
@@ -275,8 +263,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp",
       "techStack": [
-        "Claude Opus 5.6",
-        "Blender",
         "FreeCAD"
       ],
       "status": "post-launch-live",
@@ -307,7 +293,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-122-94b4ec4c540c.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -337,9 +322,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145209017118991",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-124-3d21f92f834b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "PCB motor",
@@ -367,9 +350,7 @@
       "sourceUrl": "https://x.com/vib3coded/status/2135111568174055601",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-125-9b0a52a3ab3b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Pixel flight simulator",
@@ -398,7 +379,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-128-01a18af91fc2.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "JavaScript"
       ],
@@ -429,9 +409,7 @@
       "sourceUrl": "https://x.com/EnvolDev/status/2135148353919050235",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-129-30511916b2d6.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Emerald Wave",
@@ -460,7 +438,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-130-e6ba1e554755.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML"
       ],
       "status": "post-launch-live",
@@ -490,9 +467,7 @@
       "sourceUrl": "https://x.com/aollivier82/status/2135164453486539252",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-134-a018e42e066c.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Fluid flow",
@@ -521,7 +496,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-135-0e11cb42040a.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -552,7 +526,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-136-a778180de0e9.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML"
       ],
       "status": "post-launch-live",
@@ -583,7 +556,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-137-d7fb15a06ae1.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "JavaScript"
       ],
       "status": "post-launch-live",
@@ -614,7 +586,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-138-9e3c16542d19.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender",
         "Python"
       ],
@@ -645,9 +616,7 @@
       "sourceUrl": "https://x.com/satvikps/status/2135194700147785895",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-139-d6417f9668ef.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "craziest landing page the world has never seen.",
       "title": "Unravel the page",
@@ -675,9 +644,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135097194029949001",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-140-99b19e47be64.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Forest to atoms",
@@ -705,9 +672,7 @@
       "sourceUrl": "https://x.com/satyaXBT/status/2135173150866554903",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-144-b5afa8ba9edc.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Animated fish",
@@ -736,7 +701,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-147-3232f8a80537.webp",
       "techStack": [
-        "Claude Opus 5.6",
+        "JavaScript",
         "Canvas"
       ],
       "status": "post-launch-live",
@@ -767,7 +732,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-148-a1decf899ffd.webp",
       "techStack": [
-        "Claude Opus 5.6"
+        "SVG"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -796,9 +761,7 @@
       "sourceUrl": "https://x.com/mikepat711/status/2135183970408988875",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-149-d251bff74acf.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Power grid explainer",
@@ -826,9 +789,7 @@
       "sourceUrl": "https://x.com/khalil__ghalem/status/2135129538770124958",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-151-738f60899a3c.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Product launch film",
@@ -856,9 +817,7 @@
       "sourceUrl": "https://x.com/Anish_m/status/2135162205041762626",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Website to film",
@@ -887,7 +846,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -917,9 +875,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145202864337094",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Garden planner",
@@ -947,9 +903,7 @@
       "sourceUrl": "https://x.com/taylorotwell/status/2135164484125622775",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-162-bc22ff53fd4c.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Native spreadsheet",
@@ -977,9 +931,7 @@
       "sourceUrl": "https://x.com/mehmet_mly/status/2135171485702721889",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-166-03651745545d.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Open-ended web design",
@@ -1007,9 +959,7 @@
       "sourceUrl": "https://x.com/ThAIBlueprint/status/2135114459656171976",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-167-0810ff7e8835.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Support dashboard",
@@ -1037,24 +987,21 @@
       "sourceUrl": "https://x.com/Ayoubka_/status/2135178758181331258",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-168-b75fd23c34ba.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Figma"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Pixel card pack",
       "shortTitle": "Pixel card pack",
-      "summaryEn": "A Figma design becomes an animated pack that tears open.",
+      "summaryEn": "The creator supplied a design for a pixel-art pack that tears open in the browser.",
       "titleZh": "像素卡包",
       "shortTitleZh": "像素卡包",
-      "summaryZh": "把 Figma 设计稿变成可以撕开的像素卡包。",
+      "summaryZh": "作者提供设计稿，让像素卡包在浏览器中呈现撕开的效果。",
       "titleJa": "ドット絵のカードパック",
       "shortTitleJa": "ドット絵のカードパック",
-      "summaryJa": "Figmaのデザインを開封できるカードパックに変える。",
+      "summaryJa": "作者のデザインを基に、ブラウザ上で開封できるカードパックを制作。",
       "titleKo": "픽셀 카드 팩",
       "shortTitleKo": "픽셀 카드 팩",
-      "summaryKo": "피그마 시안을 브라우저로 옮기고 포장지를 뜯는 순간도 픽셀로 그렸습니다."
+      "summaryKo": "제작자의 시안을 바탕으로 브라우저에서 뜯을 수 있는 픽셀 카드 팩을 만들었습니다."
     },
     {
       "id": "x-170",
@@ -1069,7 +1016,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-170-fbef889ae10c.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML",
         "MCP"
       ],
@@ -1100,9 +1046,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135097195284324682",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-172-8240c88f31c6.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Jigsaw challenge",
@@ -1130,9 +1074,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145197570859121",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-173-e8c59532d48d.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Robot board game",
@@ -1160,9 +1102,7 @@
       "sourceUrl": "https://x.com/claudeai/status/2135145204839497902",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-174-ec38200f3f4a.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Board diagnostics",
@@ -1191,7 +1131,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-178-604390263732.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML",
         "Blender"
       ],
@@ -1222,9 +1161,7 @@
       "sourceUrl": "https://x.com/Leo_Elory/status/2135137966590984366",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-180-62f7e7510148.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Big-wave surfing",
@@ -1252,9 +1189,7 @@
       "sourceUrl": "https://x.com/maxleiter/status/2135110195638628677",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-181-0d05b79a46d6.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Webcam snowboarding",
@@ -1282,9 +1217,7 @@
       "sourceUrl": "https://x.com/Haruk9an/status/2135132018451087450",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-183-a8d61c2e91fb.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Two-phase boss fight",
@@ -1312,9 +1245,7 @@
       "sourceUrl": "https://x.com/ridark_eth/status/2135116628467810666",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-184-3f05b9812d7d.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Alpine snowplow",
@@ -1342,9 +1273,7 @@
       "sourceUrl": "https://x.com/dfeinition/status/2135103027962908938",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-185-87ae672a642a.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "One-key worlds",
@@ -1373,7 +1302,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-187-fd55fff51814.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "Blender"
       ],
@@ -1404,10 +1332,7 @@
       "sourceUrl": "https://x.com/robertiuoras/status/2135178521886724336",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-188-3523deef7120.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Claude Code"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Browser desktop",
@@ -1435,9 +1360,7 @@
       "sourceUrl": "https://x.com/raja_saikia_/status/2135192723246530930",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-189-7ef1c2c72d4d.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Walkable map",
@@ -1465,9 +1388,7 @@
       "sourceUrl": "https://x.com/alecwilcock/status/2135166136287121728",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-199-53ba331cabde.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Ski route in 3D",
@@ -1496,7 +1417,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-212-0a016b109089.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "WebGL",
         "Three.js",
         "GLSL"
@@ -1528,9 +1448,7 @@
       "sourceUrl": "https://x.com/gamemangaanime/status/2135116115558961374",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-218-fcfd188c890b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Low-poly figure",
@@ -1559,9 +1477,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-220-1269b3b080ea.webp",
       "techStack": [
-        "Claude Opus 5.6",
-        "Blender",
-        "Roblox"
+        "Blender"
       ],
       "status": "post-launch-live",
       "promptHint": "recreate a post-apocalyptic tokyo",
@@ -1591,7 +1507,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-221-174d17750969.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -1621,9 +1536,7 @@
       "sourceUrl": "https://x.com/dfeinition/status/2135105022929310040",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-222-9501b89afc26.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "A tower in detail",
@@ -1652,7 +1565,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-224-3d1d1f600ce9.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -1682,9 +1594,7 @@
       "sourceUrl": "https://x.com/bobaaa_ai/status/2135126940721828155",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-231-09232b39fc14.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "NYC snow globe",
@@ -1713,7 +1623,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-232-3324d697914d.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -1743,9 +1652,7 @@
       "sourceUrl": "https://x.com/thisisrayouf/status/2135187065168089402",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-233-207fc404fb18.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Shadow sculpture",
@@ -1773,9 +1680,7 @@
       "sourceUrl": "https://x.com/Siyi_Chen1/status/2135149493095985348",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-235-a271ca3d964c.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Race car assembly",
@@ -1803,9 +1708,7 @@
       "sourceUrl": "https://x.com/lateascent/status/2135110626682839278",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-daa1e211d89b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "research the real layout of sfo, then make every terminal stand up into one giant robot and stomp around. keep the physics credible.",
       "title": "Walking airport",
@@ -1834,7 +1737,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-238-3f463bcecd05.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender",
         "Python"
       ],
@@ -1865,9 +1767,7 @@
       "sourceUrl": "https://x.com/kanekro_x/status/2135147644401971354",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-239-92052ed21f5b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "ESP32-C6 enclosure",
@@ -1895,9 +1795,7 @@
       "sourceUrl": "https://x.com/dfeinition/status/2135097841798312262",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-240-c0d6b51a211b.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Weightless still life",
@@ -1925,9 +1823,7 @@
       "sourceUrl": "https://x.com/evgenia_vibes/status/2135107707115819052",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-242-87609b65afe5.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "build a tiny planet with a living city",
       "title": "Tiny planet",
@@ -1956,7 +1852,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-244-2599a2c47e35.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -1986,10 +1881,7 @@
       "sourceUrl": "https://x.com/mattworkman/status/2135203999963906133",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-245-b7accf3b1e44.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Unreal Engine"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Camera car",
@@ -2018,7 +1910,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-246-e2010d261f56.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Python"
       ],
       "status": "post-launch-live",
@@ -2048,9 +1939,7 @@
       "sourceUrl": "https://x.com/byjohnjoey/status/2135159166553747950",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-248-0774595692f3.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Galaxy to atom",
@@ -2079,7 +1968,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-250-b402e3faaa6a.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -2109,9 +1997,7 @@
       "sourceUrl": "https://x.com/vedhsaka/status/2135191023693561862",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-251-211fd3ff50c6.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Jet engine cutaway",
@@ -2139,11 +2025,7 @@
       "sourceUrl": "https://x.com/kumi0708/status/2135207711520460809",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-252-82d2490a3098.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "WebGL",
-        "GLSL"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Flight trails",
@@ -2172,7 +2054,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "GLSL"
       ],
@@ -2195,7 +2076,7 @@
       "id": "x-254",
       "releasePhase": "post-launch-ga",
       "sourceRole": "opus-5-6-ga",
-      "category": "physics-simulation",
+      "category": "svg-motion-film",
       "postedDate": "2026-12-21",
       "postedAt": "2026-12-21T21:22:37.174Z",
       "authorName": "Christoph",
@@ -2203,11 +2084,7 @@
       "sourceUrl": "https://x.com/christoph_roh/status/2135123799645331556",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Three.js",
-        "Blender"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "EUV lithography",
@@ -2236,7 +2113,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -2266,9 +2142,7 @@
       "sourceUrl": "https://x.com/zer0tokens/status/2135200261731668193",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-256-36f0fa5a3c61.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Pancake physics",
@@ -2297,7 +2171,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-257-44dc5e86dd45.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML"
       ],
       "status": "post-launch-live",
@@ -2327,9 +2200,7 @@
       "sourceUrl": "https://x.com/AmirMushich/status/2135153900714160129",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-260-11dda1348906.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Motion transfer",
@@ -2357,9 +2228,7 @@
       "sourceUrl": "https://x.com/dingchilling/status/2135152147226562890",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-264-4262d45aba02.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Interactive art",
@@ -2388,7 +2257,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-265-71ed4811570b.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "MCP"
       ],
       "status": "post-launch-live",
@@ -2418,10 +2286,7 @@
       "sourceUrl": "https://x.com/KhalidDevLog/status/2135172672778850630",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-270-98ae4fa45645.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Blender"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Garden film",
@@ -2449,10 +2314,7 @@
       "sourceUrl": "https://x.com/JustinPerea/status/2135150449879622062",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-271-e0c50c88b780.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Canvas"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Painted heron",
@@ -2481,7 +2343,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-273-ea6e590450ae.webp",
       "techStack": [
-        "Claude Opus 5.6"
+        "Blender"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -2502,7 +2364,7 @@
       "id": "x-275",
       "releasePhase": "post-launch-ga",
       "sourceRole": "opus-5-6-ga",
-      "category": "svg-motion-film",
+      "category": "3d-webgpu",
       "postedDate": "2026-12-22",
       "postedAt": "2026-12-22T02:22:50.657Z",
       "authorName": "VerySmallWoods",
@@ -2511,9 +2373,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-275-9791ede0058b.webp",
       "techStack": [
-        "Claude Opus 5.6",
-        "Blender",
-        "SVG"
+        "Blender"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -2543,7 +2403,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-277-609be0ebb33b.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -2574,7 +2433,7 @@
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-279-200efd5cf854.webp",
       "techStack": [
-        "Claude Opus 5.6"
+        "SVG"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -2604,7 +2463,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-280-341ecf3f341d.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "HTML",
         "SVG"
       ],
@@ -2635,9 +2493,7 @@
       "sourceUrl": "https://x.com/clockendbader/status/2135186564065972542",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-282-235096cea7e5.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Nshrab homepage",
@@ -2665,9 +2521,7 @@
       "sourceUrl": "https://x.com/hrogerzzz/status/2135132044183380046",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-284-14fae85367e3.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Freight website",
@@ -2695,10 +2549,7 @@
       "sourceUrl": "https://x.com/openmys/status/2135208909904453987",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-286-e7a3c715ae20.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Canvas"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "build a cool infinite canvas ADE.",
       "title": "Infinite canvas",
@@ -2726,9 +2577,7 @@
       "sourceUrl": "https://x.com/wellsnathan/status/2135162747428217110",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-287-4d5123ec5355.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Website refresh",
@@ -2755,24 +2604,22 @@
       "authorHandle": "@andresfelgonz",
       "sourceUrl": "https://x.com/andresfelgonz/status/2135206126207533110",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-d74f97d75729.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-289-a4ec500553bf.webp",
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Startup redesign",
       "shortTitle": "Startup redesign",
-      "summaryEn": "The model picked dated sections and redrew them.",
+      "summaryEn": "The author shows the redesigned homepage in the “After” sequence.",
       "titleZh": "创业公司官网重做",
       "shortTitleZh": "创业公司官网重做",
-      "summaryZh": "让模型找出显旧的部分并重新设计。",
+      "summaryZh": "作者在 After 片段中展示改版后的首页。",
       "titleJa": "自社サイトの再設計",
       "shortTitleJa": "自社サイトの再設計",
-      "summaryJa": "古く見える箇所を探して描き直す。",
+      "summaryJa": "作者が「After」の場面で改修後のトップページを紹介。",
       "titleKo": "스타트업 사이트 재설계",
       "shortTitleKo": "스타트업 사이트 재설계",
-      "summaryKo": "낡아 보이는 부분을 찾아 다시 그립니다."
+      "summaryKo": "제작자가 After 장면에서 새로 디자인한 홈페이지를 보여 줍니다."
     },
     {
       "id": "x-290",
@@ -2786,9 +2633,7 @@
       "sourceUrl": "https://x.com/octaviopvn1/status/2135202721464512966",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-290-266b079dc109.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Image layers",
@@ -2816,9 +2661,7 @@
       "sourceUrl": "https://x.com/Ryo0Saeba/status/2135189525634899980",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-291-d3b8bdb2fd1f.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "make me an awwards winning website that does small electronics repair , use real images",
       "title": "Repair shop",
@@ -2846,9 +2689,7 @@
       "sourceUrl": "https://x.com/felixrieseberg/status/2135104418165211159",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-292-b491229ff4ce.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Hometown sandbox",
@@ -2877,7 +2718,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-295-362ac37d6cbb.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "JavaScript"
       ],
@@ -2908,9 +2748,7 @@
       "sourceUrl": "https://x.com/BadCatCoder/status/2135119583027859610",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-296-60d602569348.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Virtual range",
@@ -2939,7 +2777,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-297-66db22b86334.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js",
         "JavaScript"
       ],
@@ -2970,9 +2807,7 @@
       "sourceUrl": "https://x.com/saizuodev/status/2135141333786673207",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-298-dcf702d78aab.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Pixel blossoms",
@@ -3000,9 +2835,7 @@
       "sourceUrl": "https://x.com/AIandDesign/status/2135159716104093959",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-299-c0a62b3e38d9.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Helicopter geography",
@@ -3030,9 +2863,7 @@
       "sourceUrl": "https://x.com/Heyeyestudios/status/2135191302233055720",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-300-7d731d99e978.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Warrior redesign",
@@ -3061,7 +2892,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-302-39f8101cfaf4.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "WebGPU",
         "HTML",
         "Blender",
@@ -3096,7 +2926,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-303-d44a06405083.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -3126,9 +2955,7 @@
       "sourceUrl": "https://x.com/Mr_nexp/status/2135161433281216835",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-304-bab2d6c82074.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "Build a racing game where every checkpoint upgrades the graphics.",
       "title": "Racing through time",
@@ -3156,9 +2983,7 @@
       "sourceUrl": "https://x.com/dilemma017/status/2135163876358463852",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-305-65d5894daa7f.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Last train",
@@ -3187,7 +3012,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-306-5af0cb380b18.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Claude Code"
       ],
       "status": "post-launch-live",
@@ -3218,9 +3042,7 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-307-8e1a88f19398.webp",
       "techStack": [
-        "Claude Opus 5.6",
-        "Canvas",
-        "Claude Code"
+        "Canvas"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -3250,7 +3072,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-308-1654292bf62e.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Godot"
       ],
       "status": "post-launch-live",
@@ -3280,9 +3101,7 @@
       "sourceUrl": "https://x.com/kaireceipts/status/2135207628804657362",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-309-084d9159cf59.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Snowman chase",
@@ -3310,9 +3129,7 @@
       "sourceUrl": "https://x.com/Logesh236/status/2135121366987030765",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-310-d824cacd5f21.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Tornado drive",
@@ -3341,7 +3158,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-311-8a942d88b675.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Roblox"
       ],
       "status": "post-launch-live",
@@ -3371,9 +3187,7 @@
       "sourceUrl": "https://x.com/timourxyz/status/2135136242035810661",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-313-567ca0ee57e3.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Overhead satellites",
@@ -3401,9 +3215,7 @@
       "sourceUrl": "https://x.com/nymboafterdark/status/2135140680284405897",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-317-537d9c6c6da0.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "zoom from the Milky Way all the way down to a quark.",
       "title": "Milky Way to quark",
@@ -3432,7 +3244,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-321-8ef35e6a4a3f.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Roblox"
       ],
       "status": "post-launch-live",
@@ -3463,7 +3274,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-335-ea672b941e2f.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender",
         "Python"
       ],
@@ -3495,7 +3305,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-337-c8f0cef229e7.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Python"
       ],
       "status": "post-launch-live",
@@ -3525,9 +3334,7 @@
       "sourceUrl": "https://x.com/ungspirit/status/2135214061218308458",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-346-0eb1a0d80e74.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Design defaults",
@@ -3555,9 +3362,7 @@
       "sourceUrl": "https://x.com/castedev/status/2135213770599530924",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-348-055f25f38b97.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Board game redesign",
@@ -3585,9 +3390,7 @@
       "sourceUrl": "https://x.com/MinLiBuilds/status/2135213298199196023",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-353-448120ad6c17.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Circular transitions",
@@ -3616,7 +3419,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-354-0ed4f4f9006d.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "3D Builds"
       ],
       "status": "post-launch-live",
@@ -3646,9 +3448,7 @@
       "sourceUrl": "https://x.com/thestandard122/status/2135212664687149098",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-360-90c4bda7ae61.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Game trailer",
@@ -3676,9 +3476,7 @@
       "sourceUrl": "https://x.com/nectara_teo/status/2135211227122909437",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-373-f7ce8b138bcb.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Office escape",
@@ -3706,9 +3504,7 @@
       "sourceUrl": "https://x.com/codeSudee/status/2135211074349895850",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-376-dae77a7820e5.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Launch animation",
@@ -3736,9 +3532,7 @@
       "sourceUrl": "https://x.com/BAKInvesting/status/2135210668773052602",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-380-c035c9373644.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Stock order flow",
@@ -3767,7 +3561,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-382-f448306d9817.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "MCP",
         "Unreal Engine"
       ],
@@ -3799,7 +3592,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-384-e5f6c6cf5725.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -3829,9 +3621,7 @@
       "sourceUrl": "https://x.com/_umardeveloper/status/2135209777554997345",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-387-88df4aca20a3.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Agent alerts",
@@ -3859,9 +3649,7 @@
       "sourceUrl": "https://x.com/Technickel_/status/2135206681739177990",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-401-faa78ea8da32.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Jewelry ad",
@@ -3889,9 +3677,7 @@
       "sourceUrl": "https://x.com/julianwells_/status/2135203302857998789",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-412-b89022d01fce.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Orbital game",
@@ -3920,7 +3706,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-413-09d701d97986.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -3951,7 +3736,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-425-9d724d3170a8.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Three.js"
       ],
       "status": "post-launch-live",
@@ -3981,9 +3765,7 @@
       "sourceUrl": "https://x.com/peterkang34/status/2135198999523062148",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-427-a2d795f17368.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Recursive tree",
@@ -4011,9 +3793,7 @@
       "sourceUrl": "https://x.com/M0kh11/status/2135198594848244209",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-428-59b2b6091fa9.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Greek vase film",
@@ -4041,9 +3821,7 @@
       "sourceUrl": "https://x.com/lucasprado_777/status/2135196987767046433",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-434-7d5d8a467846.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Sunset road",
@@ -4071,9 +3849,7 @@
       "sourceUrl": "https://x.com/TimothyZ77/status/2135195934254620701",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-437-ad691077d004.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Gingerbread fox",
@@ -4101,9 +3877,7 @@
       "sourceUrl": "https://x.com/Twist_404/status/2135194977881989523",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-439-94ba6781f716.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Fourth dimension",
@@ -4131,9 +3905,7 @@
       "sourceUrl": "https://x.com/mr_igor_sanz/status/2135192852351074588",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-444-f49e64125917.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Rainy rally",
@@ -4161,9 +3933,7 @@
       "sourceUrl": "https://x.com/wh0sumit/status/2135191617908994296",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-446-b63513f4642a.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Fantasy adventure",
@@ -4192,7 +3962,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-449-f9f28c0cb119.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -4223,24 +3992,22 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-454-d4a5fa00ffa4.webp",
       "techStack": [
-        "Claude Opus 5.6",
-        "Blender",
-        "Roblox"
+        "Blender"
       ],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Robot chicken",
       "shortTitle": "Robot chicken",
-      "summaryEn": "Two photos guide a Blender model for Roblox.",
+      "summaryEn": "Two reference photos guide a Blender model of a robot chicken.",
       "titleZh": "机械鸡",
       "shortTitleZh": "机械鸡",
-      "summaryZh": "参照两张图在 Blender 中制作 Roblox 角色。",
+      "summaryZh": "参照两张图在 Blender 中制作机械鸡。",
       "titleJa": "ロボットのニワトリ",
       "shortTitleJa": "ロボットのニワトリ",
-      "summaryJa": "画像2枚からRobloxのキャラを作る。",
+      "summaryJa": "画像2枚を参考にBlenderでロボットのニワトリを制作。",
       "titleKo": "로봇 닭",
       "shortTitleKo": "로봇 닭",
-      "summaryKo": "사진 두 장으로 Roblox 캐릭터를 만듭니다."
+      "summaryKo": "사진 두 장을 참고해 블렌더로 로봇 닭을 만들었습니다."
     },
     {
       "id": "x-467",
@@ -4255,7 +4022,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-467-cadeb14fa967.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "Blender"
       ],
       "status": "post-launch-live",
@@ -4285,9 +4051,7 @@
       "sourceUrl": "https://x.com/yukkygtr/status/2135175727863693601",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-472-a31922eb3d34.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Flight practice",
@@ -4315,9 +4079,7 @@
       "sourceUrl": "https://x.com/munjiro06/status/2135169761331892691",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-485-6ae98e3463c5.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Drone racing",
@@ -4345,11 +4107,7 @@
       "sourceUrl": "https://x.com/woopleer/status/2135164450969891237",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-496-884c61a63a8a.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Blender",
-        "Unity"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Anime duel",
@@ -4377,9 +4135,7 @@
       "sourceUrl": "https://x.com/Izkimar/status/2135164356388180388",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-497-a39d487ca65a.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Multiplayer world",
@@ -4407,9 +4163,7 @@
       "sourceUrl": "https://x.com/SyedKashifSEO/status/2135160090395136331",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-503-298b54c92650.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Video introduction",
@@ -4437,9 +4191,7 @@
       "sourceUrl": "https://x.com/lndsmedia/status/2135150857503019442",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-523-0293ff97eb15.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Patterns in nature",
@@ -4468,7 +4220,6 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-524-7ba3619f51e8.webp",
       "techStack": [
-        "Claude Opus 5.6",
         "3D Builds"
       ],
       "status": "post-launch-live",
@@ -4498,9 +4249,7 @@
       "sourceUrl": "https://x.com/Charleskrook/status/2135146142472212605",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-529-1a7492b75a72.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Squirrel simulator",
@@ -4528,9 +4277,7 @@
       "sourceUrl": "https://x.com/AnkanXplorer/status/2135136181189038262",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-543-b817fa025c43.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Shadow lamp",
@@ -4558,9 +4305,7 @@
       "sourceUrl": "https://x.com/AbemelechM/status/2135133948397117818",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-547-962848b0b1d7.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Character sculpt",
@@ -4588,9 +4333,7 @@
       "sourceUrl": "https://x.com/Zruft14/status/2135116822617952598",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-581-a0a29a2e2e23.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "ASCII knight",
@@ -4618,9 +4361,7 @@
       "sourceUrl": "https://x.com/byZeroToAi/status/2135115561332068389",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-585-ed91a70f0a9a.webp",
-      "techStack": [
-        "Claude Opus 5.6"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Robot repair",
@@ -4648,24 +4389,21 @@
       "sourceUrl": "https://x.com/cheetohsum/status/2135109763562344631",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-596-b2d8659dced8.webp",
-      "techStack": [
-        "Claude Opus 5.6",
-        "Godot"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Liquid shader",
       "shortTitle": "Liquid shader",
-      "summaryEn": "A Godot shader adds diffraction to bottles of liquid.",
+      "summaryEn": "The liquid shader shows light diffracting through a bottle.",
       "titleZh": "液体着色器",
       "shortTitleZh": "液体着色器",
-      "summaryZh": "用 Godot 给瓶中液体添加衍射效果。",
+      "summaryZh": "瓶中液体的着色器呈现光的衍射。",
       "titleJa": "液体シェーダー",
       "shortTitleJa": "液体シェーダー",
-      "summaryJa": "Godotで瓶の液体に回折表現を加える。",
+      "summaryJa": "瓶の中の液体に光の回折を表現するシェーダー。",
       "titleKo": "액체 셰이더",
       "shortTitleKo": "액체 셰이더",
-      "summaryKo": "Godot에서 병 속 액체에 회절 효과를 더합니다."
+      "summaryKo": "병 속 액체에 빛이 회절하는 모습을 셰이더로 표현했습니다."
     }
   ]
 }

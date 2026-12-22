@@ -25,8 +25,29 @@ for(const c of rows) {
 }
 for(const lang of ['README.md','README.zh-CN.md']) {
  const s=read(lang);
+ const sections=[s.split('<table>')[0],s.split('</table>').at(-1)];
+ for(const part of sections) {
+  for(const repo of ['claude-opus-5-6-api','claude-opus-5-6-mcp','n8n-nodes-claude-opus-5-6'])
+   assert(part.includes('(https://github.com/BeatAPI/'+repo+')'), lang+' missing '+repo);
+  for(const path of ['api','prompts'])
+   assert(part.includes('https://beatapi.io/claude-opus-5-6-'+path+'?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'));
+ }
+ assert(!s.includes('beatapi.io/ko/'));
+ for(const url of s.match(/https:\/\/(?:docs\.)?beatapi\.io\/[^")]+/g))
+  assert(url.replaceAll('&amp;','&').endsWith('?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'),url);
  assert.equal(s.match(/<td /g).length,rows.length);
  assert(!/duet|archive|stealth|opus-5-5|reddit|openrouter/i.test(s));
  for(const c of rows) assert(s.includes(c.thumbnail)&&s.includes('./prompts/'+c.id+'.md'));
+}
+for(const [id,tags] of Object.entries({
+ 120:['FreeCAD'],220:['Blender'],254:[],270:[],275:['Blender'],496:[],188:[],307:['Canvas'],
+ 252:[],271:[],286:[],245:[],168:[],454:['Blender'],596:[]
+})) assert.deepEqual(rows.find(c=>c.id==='x-'+id).techStack,tags,'x-'+id);
+assert.match(rows.find(c=>c.id==='x-289').thumbnail,/x-289-a4ec500553bf\.webp$/);
+for(const c of rows) {
+ const body=read('prompts/'+c.id+'.md');
+ assert.equal(body.includes('Tools credited by the creator'),c.techStack.length>0);
+ assert(body.includes('Creator-reported project'));
+ if(c.promptHint) assert(body.includes('~~~text\n'+c.promptHint+'\n~~~'));
 }
 console.log('Verified '+rows.length+' source-linked pages and both grids');

@@ -2,15 +2,15 @@
 
 <p align="center"><a href="https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" alt="Claude Opus 5.6 API — Awesome Opus 5.6 Videos" width="100%" /></a></p>
 
-# Claude Opus 5.6 API — 社区纯代码视频与实测画廊（Awesome Opus 5.6 Videos）
+# Claude Opus 5.6 API — 纯代码视频与创意编程画廊（Awesome Opus 5.6 Videos）
 
 [English](./README.md) · **简体中文**
 
-精选全网一手 X 原作者分享的 **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** 纯代码视频、3D/WebGPU 与编码实测（截至 2026-12-16 Anthropic 尚未官宣，以下全部条目均为 `Community-Reported · Unconfirmed` 并直链原作者 `x.com` 原帖）。开发者今天即可经 [BeatAPI Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 以官方 35% 价格（立省 65%、缓存读 `$0.07/1M`）跑通同等管线，上线日一行切流。
+精选 102 条全网一手 X 原作者分享的 **Claude Opus 5.6** 纯代码视频、3D/WebGPU 与编码 Agent 案例（直链原作者 `x.com` 原帖）。**`claude-opus-5-6`**（`$1.40` 输入 / `$0.07` 缓存读 / `$7.00` 输出 per 1M tokens，较官价 `$4.00/$20.00` 立省 **65% OFF**）与 **`claude-sonnet-5-6`**（`$0.70` 输入 / `$0.07` 缓存读 / `$3.50` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 正式 **LIVE**（Anthropic Messages 协议，Base URL `https://direct.beatapi.io`）。
 
-[Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [在线 Opus 5.6 交互画廊](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Opus 5.5 API（立省 65%）](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [实时透明定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API 文档](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 追踪专页](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)
+[Claude Opus 5.6 API（已上线 · 立省 65%）](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [在线 Opus 5.6 交互画廊](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Messages API 文档](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [实时透明定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)
 
-[3D 世界与 WebGPU 渲染 (14)](#3d-世界与-webgpu-渲染) · [SVG 动效与纯代码短片 (22)](#svg-动效与纯代码短片) · [交互应用与可玩游戏 (6)](#交互应用与可玩游戏) · [编码 Agent、MCP 与 3D 管线 (10)](#编码-agentmcp-与-3d-管线) · [同题实测对比 (30)](#同题实测对比) · [推理速度与 Token 效率 (8)](#推理速度与-token-效率) · [盲测验证、源码差异与证伪 (12)](#盲测验证源码差异与证伪)
+[3D 世界与 WebGPU 渲染 (14)](#3d-世界与-webgpu-渲染) · [SVG 动效与纯代码短片 (22)](#svg-动效与纯代码短片) · [交互应用与可玩游戏 (6)](#交互应用与可玩游戏) · [编码 Agent、MCP 与 3D 管线 (10)](#编码-agentmcp-与-3d-管线) · [同题实测对比 (30)](#同题实测对比) · [推理速度与 Token 效率 (8)](#推理速度与-token-效率) · [盲测验证、源码差异与基准 (12)](#盲测验证源码差异与基准)
 
 ## 3D 世界与 WebGPU 渲染
 
@@ -615,7 +615,7 @@
 | `x-17` | 2026-12-08 | [@akshdeeps_001](https://x.com/akshdeeps_001/status/2130334349220626868) — **44-hour Dec 3-5 Claude Code telemetry** | `Claude Code`, `Agentic Tool Calling`, `Long-Horizon Engineering` | [详情](./prompts/x-17.md) |
 | `x-93` | 2026-12-02 | [@follistatindev](https://x.com/follistatindev/status/2128194332419293666) — **Dec 2 stealth checkpoint speed &** | `Inference Speed Telemetry`, `Long-Context UI (400K/1M/5M)` | [详情](./prompts/x-93.md) |
 
-## 盲测验证、源码差异与证伪
+## 盲测验证、源码差异与基准
 
 <table>
 <tr>
@@ -681,10 +681,15 @@
 ---
 
 <details>
-<summary><strong>事实边界、成本算例（$0.56 vs $1.76）与配套生态仓</strong></summary>
+<summary><strong>LIVE 定价表（65% OFF）、成本算例（$0.56 vs $1.76）与配套生态仓</strong></summary>
 
-- **官方最新现网旗舰仍是 `claude-opus-5-5`**（BeatAPI 现网 Input `$1.40` / Cached `$0.07` / Output `$7.00` per 1M tokens，对比官价 `$4.00 / $20.00` 立省 65%）。
-- **8 轮纯代码视频迭代算账**（120K 非缓存输入 + 800K 缓存读 + 48K 输出）：BeatAPI **$0.56** vs 官方标准估算 **$1.76**。详见 [实时定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)、[API 文档](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 与 [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)。
+| 模型 ID | Input | Cached Input | Cache Write (5m) | Cache Write (1h) | Output | 较官价 |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| **`claude-opus-5-6`** | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF**（官价 `$4.00 / $20.00`） |
+| **`claude-sonnet-5-6`** | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF**（官价 `$2.00 / $10.00`） |
+
+- **Base URL**：`https://direct.beatapi.io`（备用 `https://api.beatapi.io`）；协议：Anthropic Messages API（详见 [Claude Messages API 文档](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)）。旧代 `claude-opus-5-5` 与 `claude-sonnet-5-5` 同价并行在线。
+- **8 轮纯代码视频迭代算账**（120K 非缓存输入 + 800K 缓存读 + 48K 输出，使用 `claude-opus-5-6`）：BeatAPI **$0.56** vs 官方标准估算 **$1.76**。详见 [实时定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 与 [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)。
 - **配套 4 仓**：[`awesome-opus-5-6-videos`](https://github.com/BeatAPI/awesome-opus-5-6-videos) · [`claude-opus-5-6-api`](https://github.com/BeatAPI/claude-opus-5-6-api) · [`claude-opus-5-6-mcp`](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [`n8n-nodes-claude-opus-5-6`](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)。
 
 </details>

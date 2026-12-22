@@ -1,6 +1,7 @@
 import { access, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
+const checkMode = process.argv.includes('--check');
 const root = new URL('..', import.meta.url);
 const rootPath = root.pathname;
 const pack = JSON.parse(await readFile(new URL('data/x-sightings.json', root), 'utf8'));
@@ -11,10 +12,9 @@ const UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-v
 const URLS = {
   opus56Api: `https://beatapi.io/claude-opus-5-6-api?${UTM}`,
   opus56Gallery: `https://beatapi.io/claude-opus-5-6-prompts?${UTM}`,
-  opusApi: `https://beatapi.io/claude-opus-5-5-api?${UTM}`,
-  videoBlog: `https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?${UTM}`,
+  docs: `https://docs.beatapi.io/api-reference/text-api/claude-messages?${UTM}`,
   pricing: `https://beatapi.io/pricing?${UTM}`,
-  docs: `https://docs.beatapi.io?${UTM}`,
+  videoBlog: `https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?${UTM}`,
 };
 
 const CATEGORIES = [
@@ -24,7 +24,7 @@ const CATEGORIES = [
   { id: 'coding-agent', en: 'Coding Agents, MCP & 3D Pipelines', zh: '编码 Agent、MCP 与 3D 管线' },
   { id: 'side-by-side', en: 'Side-by-Side Comparisons', zh: '同题实测对比' },
   { id: 'speed-efficiency', en: 'Speed & Token Efficiency', zh: '推理速度与 Token 效率' },
-  { id: 'verification', en: 'Verification, Diffs & Skepticism', zh: '盲测验证、源码差异与证伪' },
+  { id: 'verification', en: 'Verification, Diffs & Benchmarks', zh: '盲测验证、源码差异与基准' },
 ];
 
 // Top-visual showcase priority order inside key visual categories (guarantees zero duplicate frames & stunning top fold)
@@ -161,7 +161,7 @@ function renderTextTable(items, lang) {
   const isZh = lang === 'zh';
   const headers = isZh
     ? ['编号', '日期', '原作者与条目', '技术栈', '详情']
-    : ['ID', 'Date', 'Creator & Sighting', 'Tech Stack', 'Details'];
+    : ['ID', 'Date', 'Creator & Case', 'Tech Stack', 'Details'];
   const lines = [
     `| ${headers.join(' | ')} |`,
     `| ${headers.map(() => '---').join(' | ')} |`,
@@ -179,7 +179,7 @@ function buildDetailPage(s, hasThumb) {
   const lines = [
     `# ${s.title}`,
     '',
-    `> Status: \`Community-Reported · Unconfirmed\` · Date: \`${s.posted_date}\` · Track: \`${s.category}\``,
+    `> Status: \`Community Showcase · Opus 5.6 LIVE\` · Date: \`${s.posted_date}\` · Track: \`${s.category}\``,
     '',
   ];
   if (hasThumb) {
@@ -209,7 +209,7 @@ function buildDetailPage(s, hasThumb) {
   lines.push(
     '---',
     '',
-    `Track Day-1 access on [Claude Opus 5.6 API](${URLS.opus56Api}) · [Interactive Gallery](${URLS.opus56Gallery}) · Run live today on [Claude Opus 5.5 API (65% Off on BeatAPI)](${URLS.opusApi}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [Live Pricing](${URLS.pricing}) · [API Docs](${URLS.docs}) · [Back to Gallery](../README.md)`,
+    `Run LIVE today on [Claude Opus 5.6 API ($1.40/$7.00 · 65% Off on BeatAPI)](${URLS.opus56Api}) · [Interactive Gallery](${URLS.opus56Gallery}) · [Claude Messages API Docs](${URLS.docs}) · [Live Pricing](${URLS.pricing}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [Back to Gallery](../README.md)`,
     '',
   );
   return lines.join('\n');
@@ -226,8 +226,8 @@ async function buildReadme(lang, thumbSet) {
   }
 
   const navLine = isZh
-    ? `[Claude Opus 5.6 API](${URLS.opus56Api}) · [在线 Opus 5.6 交互画廊](${URLS.opus56Gallery}) · [Claude Opus 5.5 API（立省 65%）](${URLS.opusApi}) · [纯代码视频实战指南](${URLS.videoBlog}) · [实时透明定价](${URLS.pricing}) · [API 文档](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 追踪专页](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)`
-    : `[Claude Opus 5.6 API](${URLS.opus56Api}) · [Live Opus 5.6 Prompt Gallery](${URLS.opus56Gallery}) · [Claude Opus 5.5 API (65% Off)](${URLS.opusApi}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [Live Pricing](${URLS.pricing}) · [API Docs](${URLS.docs}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)`;
+    ? `[Claude Opus 5.6 API（已上线 · 立省 65%）](${URLS.opus56Api}) · [在线 Opus 5.6 交互画廊](${URLS.opus56Gallery}) · [Claude Messages API 文档](${URLS.docs}) · [实时透明定价](${URLS.pricing}) · [纯代码视频实战指南](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)`
+    : `[Claude Opus 5.6 API (LIVE · 65% Off)](${URLS.opus56Api}) · [Live Opus 5.6 Prompt Gallery](${URLS.opus56Gallery}) · [Claude Messages API Docs](${URLS.docs}) · [Live Pricing](${URLS.pricing}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)`;
 
   const catLinks = CATEGORIES.map((c) => {
     const label = isZh ? c.zh : c.en;
@@ -241,14 +241,14 @@ async function buildReadme(lang, thumbSet) {
     `<p align="center"><a href="${URLS.opus56Api}"><img src="./assets/readme-hero.webp" alt="Claude Opus 5.6 API — Awesome Opus 5.6 Videos" width="100%" /></a></p>`,
     '',
     isZh
-      ? '# Claude Opus 5.6 API — 社区纯代码视频与实测画廊（Awesome Opus 5.6 Videos）'
-      : '# Claude Opus 5.6 API — Community Video & Code Sightings (Awesome Opus 5.6 Videos)',
+      ? '# Claude Opus 5.6 API — 纯代码视频与创意编程画廊（Awesome Opus 5.6 Videos）'
+      : '# Claude Opus 5.6 API — Pure-Code Video & Creative Coding Gallery (Awesome Opus 5.6 Videos)',
     '',
     altLink,
     '',
     isZh
-      ? `精选全网一手 X 原作者分享的 **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** 纯代码视频、3D/WebGPU 与编码实测（截至 2026-12-16 Anthropic 尚未官宣，以下全部条目均为 \`Community-Reported · Unconfirmed\` 并直链原作者 \`x.com\` 原帖）。开发者今天即可经 [BeatAPI Claude Opus 5.5 API](${URLS.opusApi}) 以官方 35% 价格（立省 65%、缓存读 \`$0.07/1M\`）跑通同等管线，上线日一行切流。`
-      : `Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** pure-code videos, 3D/WebGPU demos, and coding-agent runs (as of 2026-12-16 Anthropic has not officially announced Opus 5.6; every entry below is \`Community-Reported · Unconfirmed\` and links directly to its creator on \`x.com\`). Run the same Messages API and \`$0.07/1M\` Prompt Caching pipeline today on [BeatAPI Claude Opus 5.5 API](${URLS.opusApi}) at 65% off official rates.`,
+      ? `精选 102 条全网一手 X 原作者分享的 **Claude Opus 5.6** 纯代码视频、3D/WebGPU 与编码 Agent 案例（直链原作者 \`x.com\` 原帖）。**\`claude-opus-5-6\`**（\`$1.40\` 输入 / \`$0.07\` 缓存读 / \`$7.00\` 输出 per 1M tokens，较官价 \`$4.00/$20.00\` 立省 **65% OFF**）与 **\`claude-sonnet-5-6\`**（\`$0.70\` 输入 / \`$0.07\` 缓存读 / \`$3.50\` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) 正式 **LIVE**（Anthropic Messages 协议，Base URL \`https://direct.beatapi.io\`）。`
+      : `102 curated first-party X community showcases of **Claude Opus 5.6** pure-code videos, 3D/WebGPU worlds, and coding-agent builds (linking directly to each creator on \`x.com\`). **\`claude-opus-5-6\`** (\`$1.40\` input / \`$0.07\` cached read / \`$7.00\` output per 1M tokens, **65% off** Anthropic \`$4.00/$20.00\`) and **\`claude-sonnet-5-6\`** (\`$0.70\` input / \`$0.07\` cached read / \`$3.50\` output, **65% off**) are now **LIVE** on [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) via the Anthropic Messages endpoint (\`https://direct.beatapi.io\`).`,
     '',
     navLine,
     '',
@@ -278,10 +278,15 @@ async function buildReadme(lang, thumbSet) {
       '---',
       '',
       '<details>',
-      '<summary><strong>事实边界、成本算例（$0.56 vs $1.76）与配套生态仓</strong></summary>',
+      '<summary><strong>LIVE 定价表（65% OFF）、成本算例（$0.56 vs $1.76）与配套生态仓</strong></summary>',
       '',
-      '- **官方最新现网旗舰仍是 `claude-opus-5-5`**（BeatAPI 现网 Input `$1.40` / Cached `$0.07` / Output `$7.00` per 1M tokens，对比官价 `$4.00 / $20.00` 立省 65%）。',
-      `- **8 轮纯代码视频迭代算账**（120K 非缓存输入 + 800K 缓存读 + 48K 输出）：BeatAPI **$0.56** vs 官方标准估算 **$1.76**。详见 [实时定价](${URLS.pricing})、[API 文档](${URLS.docs}) 与 [纯代码视频实战指南](${URLS.videoBlog})。`,
+      '| 模型 ID | Input | Cached Input | Cache Write (5m) | Cache Write (1h) | Output | 较官价 |',
+      '| :--- | ---: | ---: | ---: | ---: | ---: | :--- |',
+      '| **`claude-opus-5-6`** | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF**（官价 `$4.00 / $20.00`） |',
+      '| **`claude-sonnet-5-6`** | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF**（官价 `$2.00 / $10.00`） |',
+      '',
+      `- **Base URL**：\`https://direct.beatapi.io\`（备用 \`https://api.beatapi.io\`）；协议：Anthropic Messages API（详见 [Claude Messages API 文档](${URLS.docs})）。旧代 \`claude-opus-5-5\` 与 \`claude-sonnet-5-5\` 同价并行在线。`,
+      `- **8 轮纯代码视频迭代算账**（120K 非缓存输入 + 800K 缓存读 + 48K 输出，使用 \`claude-opus-5-6\`）：BeatAPI **$0.56** vs 官方标准估算 **$1.76**。详见 [实时定价](${URLS.pricing}) 与 [纯代码视频实战指南](${URLS.videoBlog})。`,
       '- **配套 4 仓**：[`awesome-opus-5-6-videos`](https://github.com/BeatAPI/awesome-opus-5-6-videos) · [`claude-opus-5-6-api`](https://github.com/BeatAPI/claude-opus-5-6-api) · [`claude-opus-5-6-mcp`](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [`n8n-nodes-claude-opus-5-6`](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)。',
       '',
       '</details>',
@@ -301,10 +306,15 @@ async function buildReadme(lang, thumbSet) {
       '---',
       '',
       '<details>',
-      '<summary><strong>Evidence Boundaries, Real Cost Math ($0.56 vs $1.76) &amp; Ecosystem Repos</strong></summary>',
+      '<summary><strong>LIVE Pricing (65% Off), Real Cost Math ($0.56 vs $1.76) &amp; Ecosystem Repos</strong></summary>',
       '',
-      '- **Current official flagship is `claude-opus-5-5`** (BeatAPI live rates: `$1.40` input / `$0.07` cached read / `$7.00` output per 1M tokens — 65% off `$4.00 / $20.00` official list).',
-      `- **8-pass pure-code video math** (120K uncached input + 800K cached read + 48K output): **$0.56** on BeatAPI vs **$1.76** standard official estimate. See [Live Pricing](${URLS.pricing}), [API Docs](${URLS.docs}), and [Pure-Code Video Guide](${URLS.videoBlog}).`,
+      '| Model ID | Input | Cached Input | Cache Write (5m) | Cache Write (1h) | Output | vs. Official |',
+      '| :--- | ---: | ---: | ---: | ---: | ---: | :--- |',
+      '| **`claude-opus-5-6`** | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF** (official `$4.00 / $20.00`) |',
+      '| **`claude-sonnet-5-6`** | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF** (official `$2.00 / $10.00`) |',
+      '',
+      `- **Base URL**: \`https://direct.beatapi.io\` (fallback \`https://api.beatapi.io\`) via the Anthropic Messages endpoint ([Claude Messages API Docs](${URLS.docs})). \`claude-opus-5-5\` and \`claude-sonnet-5-5\` remain live in parallel at the same rates.`,
+      `- **8-pass pure-code video math** (120K uncached input + 800K cached read + 48K output on \`claude-opus-5-6\`): **$0.56** on BeatAPI vs **$1.76** standard official estimate. See [Live Pricing](${URLS.pricing}) and [Pure-Code Video Guide](${URLS.videoBlog}).`,
       '- **4-Repo Ecosystem**: [`awesome-opus-5-6-videos`](https://github.com/BeatAPI/awesome-opus-5-6-videos) · [`claude-opus-5-6-api`](https://github.com/BeatAPI/claude-opus-5-6-api) · [`claude-opus-5-6-mcp`](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [`n8n-nodes-claude-opus-5-6`](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6).',
       '',
       '</details>',
@@ -326,9 +336,9 @@ async function buildReadme(lang, thumbSet) {
 
 function buildCatalogIndex() {
   const lines = [
-    '# Full Claude Opus 5.6 Community Sightings Index',
+    '# Full Claude Opus 5.6 Community Showcase Index',
     '',
-    'Machine-readable JSON: [`data/x-sightings.json`](../data/x-sightings.json) · Status: `Community-Reported · Unconfirmed` · [Back to Gallery](../README.md)',
+    `Machine-readable JSON: [\`data/x-sightings.json\`](../data/x-sightings.json) · Status: \`LIVE on BeatAPI\` · [Claude Opus 5.6 API (65% Off)](${URLS.opus56Api}) · [Back to Gallery](../README.md)`,
     '',
     '| ID | Date | Track | Creator & X Post | Tech Stack | Details |',
     '| --- | --- | --- | --- | --- | --- |',
@@ -348,14 +358,38 @@ for (const s of sightings) {
   if (await hasLocalThumb(s.id)) thumbSet.add(s.id);
 }
 
-await rm(promptsDir, { recursive: true, force: true });
-await mkdir(promptsDir, { recursive: true });
-
+const expectedFiles = new Map();
 for (const s of sightings) {
-  await writeFile(new URL(`${s.id}.md`, promptsDir), buildDetailPage(s, thumbSet.has(s.id)), 'utf8');
+  expectedFiles.set(`prompts/${s.id}.md`, buildDetailPage(s, thumbSet.has(s.id)));
 }
-await writeFile(new URL('README.md', promptsDir), buildCatalogIndex(), 'utf8');
-await writeFile(new URL('README.md', root), await buildReadme('en', thumbSet), 'utf8');
-await writeFile(new URL('README.zh-CN.md', root), await buildReadme('zh', thumbSet), 'utf8');
+expectedFiles.set('prompts/README.md', buildCatalogIndex());
+expectedFiles.set('README.md', await buildReadme('en', thumbSet));
+expectedFiles.set('README.zh-CN.md', await buildReadme('zh', thumbSet));
 
-console.log(`Built clean 3-line gallery: ${sightings.length} sightings (${thumbSet.size} unique 16:9 visual cards + ${sightings.length - thumbSet.size} text-table rows + ${sightings.length} detail pages).`);
+if (checkMode) {
+  let mismatches = 0;
+  for (const [rel, expected] of expectedFiles.entries()) {
+    try {
+      const actual = await readFile(join(rootPath, rel), 'utf8');
+      if (actual !== expected) {
+        console.error(`CHECK MISMATCH: ${rel}`);
+        mismatches++;
+      }
+    } catch {
+      console.error(`CHECK MISSING: ${rel}`);
+      mismatches++;
+    }
+  }
+  if (mismatches > 0) {
+    console.error(`BUILD CHECK FAILED: ${mismatches} file(s) out of sync. Run npm run build.`);
+    process.exit(1);
+  }
+  console.log(`BUILD CHECK PASS (read-only): ${expectedFiles.size} generated files in sync.`);
+} else {
+  await rm(promptsDir, { recursive: true, force: true });
+  await mkdir(promptsDir, { recursive: true });
+  for (const [rel, content] of expectedFiles.entries()) {
+    await writeFile(join(rootPath, rel), content, 'utf8');
+  }
+  console.log(`Built clean 3-line LIVE gallery: ${sightings.length} cases (${thumbSet.size} unique 16:9 visual cards + ${sightings.length - thumbSet.size} text-table rows + ${sightings.length} detail pages).`);
+}

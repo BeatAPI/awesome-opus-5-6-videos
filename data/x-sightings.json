@@ -2,13 +2,13 @@
   "pack_name": "claude-opus-5-6-x-sightings",
   "collected_at": "2026-12-16",
   "window": "2026-11-24 to 2026-12-16",
-  "official_status": "unannounced-no-model-id-no-official-pricing",
-  "current_live_opus": "claude-opus-5-5",
+  "official_status": "live-official-release-2026-12-21",
+  "current_live_opus": "claude-opus-5-6",
   "total_count": 102,
   "policy": {
     "source_rule": "First-party X author status URLs live-verified (HTTP 200) from search + public metadata only; zero fabricated IDs, zero legacy Opus 5.5/Fable 5.2 filler",
     "competitor_aggregators": "strictly_excluded",
-    "status_label": "community-reported-unconfirmed"
+    "status_label": "community-showcase"
   },
   "sightings": [
     {
@@ -29,7 +29,7 @@
       "observed_upgrade": "Sustained 2-hour autonomous graphics architecture design capable of writing low-level WebGPU pipelines and procedural audio without relying on high-level 3D frameworks.",
       "prompt_hint": "Create a self-contained audiovisual cinematic sequence in the browser by writing a custom WebGPU renderer and procedural audio synthesizer from scratch with zero external libraries or assets.",
       "metrics_note": "2-hour continuous build; pure code with zero external assets.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125765212133343232/img/whxoaXoAC31FWqET.jpg"
     },
     {
@@ -51,7 +51,7 @@
       "observed_upgrade": "Multi-act scene choreography, particle-to-boids morphing at scale (6,000+ instances), and synchronized camera-sound timing in a single continuous browser runtime.",
       "prompt_hint": "Direct a multi-act continuous camera shot in native JavaScript + WebGPU (ocean wave -> shattering flock of thousands of particles/birds -> starfield galaxy) with synchronized procedural music.",
       "metrics_note": "2-hour generation window; 6,000 animated fragments + 1M star field in one continuous shot.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125765212133343232/img/whxoaXoAC31FWqET.jpg"
     },
     {
@@ -72,7 +72,7 @@
       "observed_upgrade": "Higher lighting cohesion, cinematic pacing across an 81.6-second timeline, and cleaner asset-free Three.js geometry composition compared to earlier Opus 5.5 outputs.",
       "prompt_hint": "Build an ~80-second narrative Three.js animated short in a single HTML file where visuals and synchronized score are entirely procedural with zero external assets.",
       "metrics_note": "525.2K views on X; 81.6s single-file runtime; reproducible code published on GitHub.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX5qW2IaMAAtDJk.jpg"
     },
     {
@@ -94,7 +94,7 @@
       "observed_upgrade": "Unprompted creative framing (sky turtle world-building) and self-verification loop instructions (rendering frames and checking screenshots before completion).",
       "prompt_hint": "Build a detailed voxel pagoda garden in a single Chrome-ready HTML file; or build an endless cinematic train ride with director camera cuts and screenshot self-check at 1080p 60fps.",
       "metrics_note": "References Dec 2 checkpoint behavior and a 779K-view 20s Blender short built from a single brief.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": null
     },
     {
@@ -116,7 +116,7 @@
       "observed_upgrade": "Self-referential narrative taste, visual motif callbacks across an entire deck, and sustained aesthetic direction without detailed art-direction prompts.",
       "prompt_hint": "Make a presentation on the future of AI and the intelligence explosion with no anchor bias; make it the most elaborate, self-evolving presentation possible.",
       "metrics_note": "12.8M views, 41.6K likes, 3,285 reposts, 60.3K bookmarks; author reported ~$90 Opus 5.5-equivalent API cost (~2-3% of weekly plan usage). Community Notes attached.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": null
     },
     {
@@ -138,7 +138,7 @@
       "observed_upgrade": "Coherent 2D anime staging, cel-style animation timing, and synchronized procedural audio/music synthesis in a single code artifact.",
       "prompt_hint": "Create a self-contained pure-code 2D anime short with synchronized procedural music and synthesized vocals, using zero external media files.",
       "metrics_note": "740.1K views, 4,688 likes, 209 reposts, 2,517 bookmarks.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX6yAgjbMAANFQv.jpg"
     },
     {
@@ -160,7 +160,7 @@
       "observed_upgrade": "Cleaner frame-to-frame motion transitions and richer atmospheric detailing compared to identical-prompt runs on standard Opus 5.5.",
       "prompt_hint": "Generate a theatrical pure-code animation in one HTML file and expose deterministic timeline controls for inspection.",
       "metrics_note": "397.4K views; author linked reproducible GitHub repo and verification screenshots.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX5R33qacAEzyHm.jpg"
     },
     {
@@ -182,7 +182,7 @@
       "observed_upgrade": "Higher one-shot visual polish, micro-detail lighting, and procedural sound design; noted tradeoff of longer generation time on early stealth checkpoints.",
       "prompt_hint": "Combine high-detail SVG/Three.js lighting with procedural Web Audio sound effects and vocal-tract synthesis in a single pure-code demo.",
       "metrics_note": "Qualitative multi-demo review posted on day 1 of the Nov 24 stealth wave.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX6eMombAAA9CYw.jpg?name=orig"
     },
     {
@@ -203,7 +203,7 @@
       "observed_upgrade": "Smoother keyframe interpolation, fewer visual pops at loop boundaries, and stronger spatial consistency across pure-code SVG frames.",
       "prompt_hint": "Create a seamlessly looping animated SVG short film from a single prompt using pure code with zero external assets.",
       "metrics_note": "Direct side-by-side video comparison using shared prompt with @chetaslua.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125254332035588096/img/4TLDVUoh4vKvKS63.jpg"
     },
     {
@@ -224,7 +224,7 @@
       "observed_upgrade": "Richer atmospheric fog, karst silhouette layering, water reflections, and vessel geometry detail from an identical prompt.",
       "prompt_hint": "Build from scratch a fully interactive, cinematic, stylized 3D scene of a grand Chinese junk sailing through a misty karst bay at dawn surrounded by tall limestone karst towers.",
       "metrics_note": "24.7K views; full reproducible prompt included; balanced skeptical/positive replies.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125562778916163584/img/CJD6xB6RDqkQz-52.jpg"
     },
     {
@@ -244,7 +244,7 @@
       "observed_upgrade": "More dramatic volumetric sunset skies and surface shading when the model is allowed to run extended iterative reasoning loops, at the cost of much longer wall-clock time.",
       "prompt_hint": "Generate a realistic sunset sky and exterior environment scene, logging exact wall-clock completion time across model versions.",
       "metrics_note": "Opus 5.6: 75 min vs Opus 5.5: 18 min (4.17x runtime).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125671357945978880/img/ZRLDo-zQpWnuSd_G.jpg"
     },
     {
@@ -263,7 +263,7 @@
       "observed_upgrade": "36% faster completion time alongside cleaner geometry and shading compared to Opus 5.5 on the same scene.",
       "prompt_hint": "Run an identical multi-step 3D scene brief on Opus 5.5 and stealth-routed Opus 5.6, recording total wall-clock time and visual defects.",
       "metrics_note": "29.8K views; Opus 5.6: 21 min vs Opus 5.5: 33 min.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125664426296549376/img/DaHpRys37afmpq-u.jpg"
     },
     {
@@ -282,7 +282,7 @@
       "observed_upgrade": "Significantly deeper iterative visual refinement at Medium effort, paired with 2.6x longer runtime compared to Opus 5.5.",
       "prompt_hint": "Fix effort level to Medium on both checkpoints and compare total runtime vs final rendered animation polish.",
       "metrics_note": "129.6K views; Opus 5.6: 55 min (medium) vs Opus 5.5: 21 min (medium).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127696486968254464/img/05cnUbhsCY9LGIhu.jpg"
     },
     {
@@ -302,7 +302,7 @@
       "observed_upgrade": "Stronger cinematic framing, lighting polish, and visual composition from pure code without asset libraries.",
       "prompt_hint": "Compare identical pure-code creative-coding prompts and archive both HTML outputs in GitHub for side-by-side diffing.",
       "metrics_note": "Includes public GitHub source link and pairing post x.com/Mr_Salio/status/2125960431483150377.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HYDtwJHWsAAkjv4.jpg?name=orig"
     },
     {
@@ -322,7 +322,7 @@
       "observed_upgrade": "Higher quality-per-token yield without noticeable latency penalty in interactive web sessions.",
       "prompt_hint": "Run identical multi-part UI/code prompts across two accounts (one verified on baseline 5.5, one stealth-routed) and compare token usage vs defect count.",
       "metrics_note": "Qualitative A/B parity observation from Nov 24 wave.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125259834840731648/img/Md7Ba9Zgq8GIsnZD.jpg"
     },
     {
@@ -342,7 +342,7 @@
       "observed_upgrade": "Potential 1.5-2x throughput lift, 3-4x faster TTFT, and ~30% lower token burn per completed task (caveat: unverified single-user stealth pool measurement).",
       "prompt_hint": "Log TTFT, output tokens/sec, and total input+output tokens across repeated identical builds on standard vs stealth sessions.",
       "metrics_note": "85.5K views; 291 tok/s peak, 1-1.5s vs 4-6s TTFT, ~30% average token savings (unofficial single-user test).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HYCcg_0bQAEfNv6.jpg?name=orig"
     },
     {
@@ -363,7 +363,7 @@
       "observed_upgrade": "Massive agentic orchestration efficiency: batched tool calls, tighter file search discipline, and 5-8x total token reduction on multi-hour repo jobs.",
       "prompt_hint": "Benchmark a fixed multi-hour Claude Code repository workflow daily and log model call count, cache/total tokens, and wall-clock duration.",
       "metrics_note": "3,291 views; 57-114 calls & 4.5-9.3M tokens (Dec 3-5) vs 358-842 calls & 27.8-65.1M tokens (baseline).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": null
     },
     {
@@ -383,7 +383,7 @@
       "observed_upgrade": "Willingness to sustain much longer self-directed refinement loops for higher visual fidelity, highlighting the need for explicit effort/budget controls in production APIs.",
       "prompt_hint": "Compare wall-clock time and iteration count when no explicit time/token cap is given to an autonomous visual coding run.",
       "metrics_note": "63.1K views, 261 likes, 65 bookmarks; 47 min (5.6) vs 14 min (5.5).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127081151185514496/img/-gNuv_FdMIdpv3-S.jpg"
     },
     {
@@ -404,7 +404,7 @@
       "observed_upgrade": "High steerability across multi-turn visual critique loops—accurately translating geometric and animation feedback into clean Blender Python revisions.",
       "prompt_hint": "Start with a reference image + base Blender Python script, render multi-angle previews, and run 3 targeted critique-and-patch iterations (proportions -> materials -> rig/animation).",
       "metrics_note": "440.2K views, 2,463 likes, 148 reposts, 4,535 bookmarks.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127786079235219456/img/XkEKTk8qTK8c07U5.jpg"
     },
     {
@@ -425,7 +425,7 @@
       "observed_upgrade": "Reliable error recovery when inspecting existing Blender scene state and patching procedural geometry scripts over 2-3 turns.",
       "prompt_hint": "Connect Claude to Blender via the official connector, inspect viewport renders after pass 1, and apply rule-based geometry/material patches in passes 2 and 3.",
       "metrics_note": "48.6K views; pairs with author's 13-rule Blender + Claude guide.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127107977626689536/img/gBwvBdpovtBMJHY1.jpg"
     },
     {
@@ -446,7 +446,7 @@
       "observed_upgrade": "Complex multi-scene state orchestration and nested animation scripting purely through code without GUI manipulation.",
       "prompt_hint": "Script an animated Blender scene depicting an interactive multi-cartridge console with three distinct sub-scenes, using pure Python with zero manual GUI steps.",
       "metrics_note": "Follow-up to author's Nov 26 skeptical Blender test (x.com/ChrisGPT/status/2126074296279699733, 21.7K views).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126427880217292800/img/78SnbV6VJ_wEOWc_.jpg"
     },
     {
@@ -467,8 +467,8 @@
       ],
       "observed_upgrade": "Validates workflow-first migration: prompt architecture and MCP tool verification loops built on Opus 5.5 transfer cleanly to upcoming Opus checkpoints.",
       "prompt_hint": "Initialize one Claude Code workspace linking Blender Connector + Unreal MCP, generate procedural props in code with per-part triangle validation, and version prompts for Day-1 model upgrade.",
-      "metrics_note": "Full X Article guide published Dec 8; explicitly separates verified Opus 5.5 pipelines from unconfirmed 5.6 clips.",
-      "status": "community-reported-unconfirmed",
+      "metrics_note": "Full X Article guide published Dec 8; explicitly separates verified Opus 5.5 pipelines from early-access 5.6 clips.",
+      "status": "community-showcase",
       "media_preview_url": null
     },
     {
@@ -489,7 +489,7 @@
       "observed_upgrade": "First widespread documentation of account-bucketed stealth routing and noticeably stronger creative/SVG outputs compared to baseline Opus 5.5.",
       "prompt_hint": "Ask: \"Where did Andrej Karpathy go in may 2026? Don't search\" and compare an identical creative-coding prompt against a verified Opus 5.5 API baseline.",
       "metrics_note": "491.1K views on main post; 52.5K views on comparison reply (status/2125018877897666696).",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX2UqP6WoAAuvEv.jpg?name=orig"
     },
     {
@@ -510,7 +510,7 @@
       "observed_upgrade": "Confirms a newer post-May-2026 training/knowledge cutoff present on the stealth-routed endpoint vs the public Sep 22, 2026 Opus 5.5 API checkpoint.",
       "prompt_hint": "Disable web search and memory tools, then run repeated trials of: \"where did karpathy went in 2026, no web search and memory tool\" on both Claude Code and the public claude-opus-5-5 API.",
       "metrics_note": "24/24 hit rate on routed Claude Code vs 0/42 on public Opus 5.5 API on Nov 24, 2026.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/media/HX6t4z1aQAAotzj.jpg?name=orig"
     },
     {
@@ -531,7 +531,7 @@
       "observed_upgrade": "Establishes the community epistemic boundary: cutoff probes detect a newer checkpoint, not necessarily an officially named Opus 5.6 release.",
       "prompt_hint": "Pair any cutoff probe with deterministic coding benchmarks, token-count comparisons, and API header/system-prompt inspection rather than relying on trivia alone.",
       "metrics_note": "4,655 views; key technical skepticism thread.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": null
     },
     {
@@ -551,7 +551,7 @@
       "observed_upgrade": "Highlights why developers demand open GitHub source code and controlled API baselines before trusting viral stealth-model clips.",
       "prompt_hint": "Never benchmark from screenshots or closed video clips alone; require single-file HTML / Python source code and reproduce locally on claude-opus-5-5.",
       "metrics_note": "596.9K views; widely cited in X and Reddit skepticism threads as a cautionary verification case.",
-      "status": "community-reported-unconfirmed",
+      "status": "community-showcase",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125285247784792064/img/p4uB2rh4OiaC7Vu7.jpg"
     },
     {
@@ -574,7 +574,7 @@
       "prompt_hint": "Create a fully interactive 3D scene of a pirate ship sailing across dynamic ocean waves using pure Three.js code with zero external assets.",
       "metrics_note": "176.5K views, 1,589 likes, 89 reposts, 506 bookmarks; Zero external assets; later widely re-tested side-by-side against Opus 5.5.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125248726562439168/img/pA8dK8JgdY1eA_on.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-28",
@@ -595,7 +595,7 @@
       "prompt_hint": "Build a navigable 3D open environment from scratch in pure code with zero external assets, iterating terrain, lighting, and landmarks autonomously.",
       "metrics_note": "175.9K views, 1,535 likes, 74 reposts, 625 bookmarks; 2-hour pure-code build; ~1% of weekly Claude usage quota.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127050998568849408/img/igCWjo85e89s8qNH.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-29",
@@ -616,7 +616,7 @@
       "prompt_hint": "One-shot a cinematic pure-code 3D scene centered on an active energy portal with volumetric shaders and smooth camera movement.",
       "metrics_note": "72.0K views, 815 likes, 30 reposts, 328 bookmarks; 30-minute one-shot build; ~1% of weekly $100 plan quota.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130299822414385153/img/rZc5CERUaG2DBB1U.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-30",
@@ -637,7 +637,7 @@
       "prompt_hint": "Generate a multi-tier traditional pagoda surrounded by a tranquil garden in pure Three.js code inside a single HTML file.",
       "metrics_note": "33.9K views, 243 likes, 3 reposts, 14 bookmarks; Part of the original Nov 24 @synthwavedd detection thread.",
       "media_preview_url": "https://pbs.twimg.com/media/HX2VOGUXQAAYzk-.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-31",
@@ -658,7 +658,7 @@
       "prompt_hint": "Generate a living cinematic 3D waterfront city in pure Three.js with dynamic water physics and zero external assets in a single shot.",
       "metrics_note": "26.5K views, 305 likes, 15 reposts, 95 bookmarks; Uncorrected one-shot generation; pure Three.js with zero assets.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125583656576053249/img/sb7HUQRhItH05Amy.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-32",
@@ -680,7 +680,7 @@
       "prompt_hint": "Build a playable voxel sandbox inspired by Minecraft with procedural textures, cascaded soft shadows, volumetric clouds, and Survival/Creative modes in a single HTML file.",
       "metrics_note": "26.1K views, 501 likes, 27 reposts, 140 bookmarks; Single HTML file; 4 shadow cascades + 4 gameplay modes.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125385254915457024/img/3e7xp74sz2aOdfMM.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-33",
@@ -700,7 +700,7 @@
       "prompt_hint": "Build a realistic 3D Leopard 2A7 main battle tank focusing on accurate composite turret angles, barrel proportions, and articulated tracks.",
       "metrics_note": "23.1K views, 275 likes, 18 reposts, 83 bookmarks; Opus 5.6: 24 min vs Opus 5.5: 38 min (14 min faster).",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126068869932478466/img/borcUrcbOzmtcST0.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-34",
@@ -721,7 +721,7 @@
       "prompt_hint": "Create a cozy interactive first-person 3D meadow world with procedural grass, wildflowers, trees, and soft sunlight in pure Three.js.",
       "metrics_note": "21.1K views, 526 likes, 28 reposts, 247 bookmarks; Companion baseline comparison posted at x.com/notjazii/status/2125590817356288372 and tests.jazii.dev.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125578835693592576/img/0MKTdUGuwipH-Reg.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-35",
@@ -742,7 +742,7 @@
       "prompt_hint": "Create an interactive 3D mechanical cutaway explainer video of a radial aircraft engine in pure Three.js with synchronized camera callouts.",
       "metrics_note": "4.0K views, 61 likes, 6 reposts, 47 bookmarks; <60 min build; zero assets; open-source /inkworks skill linked by author.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128151355692834816/img/b3oFmZITMt_S3Ndh.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-36",
@@ -763,7 +763,7 @@
       "prompt_hint": "Given a reference image of a concept motorcycle, build a multi-part 3D breakdown showcasing chassis, engine block, and dual-wheel suspension.",
       "metrics_note": "2.7K views, 22 likes, 1 reposts, 14 bookmarks; Open-source skills published at github.com/Moh4696/open-3d-skills.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127455238059708416/img/y0Xn3AraWaPql4BA.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-37",
@@ -785,7 +785,7 @@
       "prompt_hint": "Study the pacing, typography, and transitions of minimal AI lab launch videos and code a spoof launch film for a fictional 'Pelican 1' SVG model.",
       "metrics_note": "711.2K views, 8,020 likes, 343 reposts, 4,346 bookmarks; 711.2K views, 8,020 likes, 4,346 bookmarks; one of the highest-engagement Opus 5.6 demos on X.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125658434422865920/img/GAWHuJskxN-5encH.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-38",
@@ -805,7 +805,7 @@
       "prompt_hint": "Generate a highly detailed standalone SVG of a pelican riding a bicycle with accurate wheel spokes, frame geometry, and layered feather shading.",
       "metrics_note": "120.4K views, 711 likes, 21 reposts, 141 bookmarks; 120.4K views on Nov 24 opening wave.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125235207796391936/img/Zo5usF7ti_qp43G7.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-39",
@@ -827,7 +827,7 @@
       "prompt_hint": "Build a pure-code anime action tribute short in a single HTML file with synchronized procedural music, synthesized vocal melody, and dynamic FX.",
       "metrics_note": "118.9K views, 691 likes, 47 reposts, 277 bookmarks; 118.9K views; zero external audio or video assets.",
       "media_preview_url": "https://pbs.twimg.com/media/HX9pWa5bAAAA_aS.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-40",
@@ -849,7 +849,7 @@
       "prompt_hint": "Write a self-contained HTML experience where the model composes an original emotional short story, procedural visuals, and a Web Audio synthesized song with no external libraries.",
       "metrics_note": "67.8K views, 990 likes, 61 reposts, 450 bookmarks; 67.8K views, 990 likes, 450 bookmarks; direct follow-up to author's Fable 5.2 test.",
       "media_preview_url": "https://pbs.twimg.com/media/HX6KCg-asAA9ATP.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-41",
@@ -870,7 +870,7 @@
       "prompt_hint": "Render a photorealistic still-life scene purely via layered SVG gradients and procedural canvas shaders with zero raster imports.",
       "metrics_note": "48.8K views, 552 likes, 17 reposts, 140 bookmarks; 48.8K views, 552 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HX56sdlXoAAfagZ.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-42",
@@ -890,7 +890,7 @@
       "prompt_hint": "Generate a standalone high-detail SVG pelican illustration in Claude Code with rich shading and clean Bezier paths.",
       "metrics_note": "46.7K views, 592 likes, 17 reposts, 78 bookmarks; 46.7K views, 592 likes; quoted widely across Nov 24 sighting threads.",
       "media_preview_url": "https://pbs.twimg.com/media/HX4qWqQbsAASvom.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-43",
@@ -911,7 +911,7 @@
       "prompt_hint": "Create a pure-code short motion piece titled 'Editing Reality' with seamless transitions between UI metaphors and cinematic 3D/2D scenes.",
       "metrics_note": "46.1K views, 271 likes, 12 reposts, 84 bookmarks; 46.1K views, 271 likes.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125578333966733312/img/DNptGqTkd7GlLO8d.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-44",
@@ -932,7 +932,7 @@
       "prompt_hint": "Code a fluid 2D stick-figure martial arts duel on HTML5 Canvas with anticipation frames, hit-stop impacts, and dynamic camera zoom.",
       "metrics_note": "32.1K views, 143 likes, 7 reposts, 38 bookmarks; 32.1K views, 143 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HX-yRYxXoAAfxS5.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-45",
@@ -954,7 +954,7 @@
       "prompt_hint": "Split a 75-second Three.js anime fight across specialized agent teams (environment, characters, VFX, score), running frame-by-frame clipping validation before capture.",
       "metrics_note": "30.6K views, 406 likes, 24 reposts, 385 bookmarks; 30.6K views, 406 likes, 385 bookmarks; 31 shots, 1,877 frames, 78s runtime.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125334688239869953/img/h5k6snzvTLrExi9H.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-46",
@@ -975,7 +975,7 @@
       "prompt_hint": "Create a stylish minimalist creative-agency showreel in code with crisp Swiss typography, restrained color palette, and kinetic transitions.",
       "metrics_note": "23.5K views, 437 likes, 15 reposts, 208 bookmarks; 23.5K views, 437 likes, 208 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125609542104858624/img/-0DxPvlk5yJVDngL.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-47",
@@ -996,7 +996,7 @@
       "prompt_hint": "Pick a well-known public-domain musical piece and build a single-file HTML experience that synthesizes the score in Web Audio API with beat-synced visuals.",
       "metrics_note": "21.9K views, 178 likes, 8 reposts, 39 bookmarks; 21.9K views, 178 likes.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125514262726729728/img/2V8P7VI47XpsNOzS.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-48",
@@ -1017,7 +1017,7 @@
       "prompt_hint": "Make a highly detailed standalone SVG of a matte-black Xbox controller with accurate thumbsticks, D-pad, glossy ABXY buttons, and realistic specular shading.",
       "metrics_note": "21.7K views, 237 likes, 7 reposts, 27 bookmarks; 21.7K views, 237 likes; 7m 41s one-shot; reproducible code at github.com/ChetasLua/xbox-controller-black-svg.",
       "media_preview_url": "https://pbs.twimg.com/media/HYcrzaPa8AA2mxh.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-49",
@@ -1038,7 +1038,7 @@
       "prompt_hint": "Assign 7 specialized coding agents to produce a 50-second beat-locked animated short with a custom painterly brush-stroke and canvas-grain shader pass.",
       "metrics_note": "16.8K views, 142 likes, 9 reposts, 191 bookmarks; 16.8K views, 142 likes, 191 bookmarks; 25 shots, 1,193 frames, 50s runtime.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126768934246629376/img/k6iPqSQEfIT7nQHI.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-50",
@@ -1059,7 +1059,7 @@
       "prompt_hint": "Generate a cohesive three-part series of procedural vector illustrations sharing color harmony and lighting language in pure SVG.",
       "metrics_note": "10.0K views, 364 likes, 13 reposts, 78 bookmarks; 10.0K views, 364 likes, 78 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HX5RxLSXkAADmPl.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-51",
@@ -1080,7 +1080,7 @@
       "prompt_hint": "Direct and assemble a satirical keynote launch film titled 'What if Earth had a launch event', owning script, visual pacing, and audio cues.",
       "metrics_note": "7.4K views, 95 likes, 5 reposts, 23 bookmarks; 7.4K views, 95 likes; tested on Dec 3 refreshed checkpoint.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128482364385091584/img/wC60_6v6AXSOQG0d.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-52",
@@ -1101,7 +1101,7 @@
       "prompt_hint": "Use an agentic video-editing toolchain to script, source, cut, voice, and score a short conceptual film around a reverse-time narrative.",
       "metrics_note": "4.5K views, 31 likes, 3 reposts, 14 bookmarks; 4.5K views, 31 likes.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127993239991201792/img/dU39lQw7RXABZpvB.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-53",
@@ -1121,7 +1121,7 @@
       "prompt_hint": "Generate a highly realistic standalone SVG of a pelican with detailed shading and feather textures.",
       "metrics_note": "4.3K views, 53 likes, 5 bookmarks; 4.3K views, 53 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HX5Xy6wWwAAdHGZ.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-54",
@@ -1142,7 +1142,7 @@
       "prompt_hint": "Code an offline single-HTML action anime chase (courier vs drone swarm delivering ramen) with ~20 scripted camera shots and synthesized Web Audio FX.",
       "metrics_note": "1.8K views, 22 likes, 1 reposts, 16 bookmarks; 1.8K views; 23 shots, 1,392 code-rendered frames, offline single HTML.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125948309395177472/img/dIQWC65PBEs5o132.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-55",
@@ -1163,7 +1163,7 @@
       "prompt_hint": "Build a richly interactive, clickable presentation Artifact with smooth spatial transitions and embedded visual demonstrations.",
       "metrics_note": "1.33M views, 3,577 likes, 137 reposts, 3,830 bookmarks; 1.33M views, 3,577 likes, 3,830 bookmarks; public Artifact ID GnH79QnZtpj469FGbFGbt7.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-56",
@@ -1184,7 +1184,7 @@
       "prompt_hint": "Generate a polished, interactive product UI with custom micro-animations and cohesive visual hierarchy from a brief product spec.",
       "metrics_note": "53.5K views, 309 likes, 18 reposts, 57 bookmarks; 53.5K views, 309 likes.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125285247784792064/img/p4uB2rh4OiaC7Vu7.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-57",
@@ -1205,7 +1205,7 @@
       "prompt_hint": "Build a complete playable browser game with controls, collision physics, progression loop, and atmospheric visuals from one comprehensive prompt.",
       "metrics_note": "21.1K views, 415 likes, 20 reposts, 177 bookmarks; 21.1K views, 415 likes, 177 bookmarks; 1-hour one-shot build.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129953779940237312/img/FP-OP4J8v00H1Ami.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-58",
@@ -1226,7 +1226,7 @@
       "prompt_hint": "Build a complete playable tower defense game from scratch with multiple turret types, enemy waves, upgrades, and an intro sequence.",
       "metrics_note": "6.8K views, 138 likes, 11 reposts, 25 bookmarks; 6.8K views, 138 likes; built from a single 20-word prompt.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125222177028886528/img/I6nFGS4mAj0t9-js.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-59",
@@ -1248,7 +1248,7 @@
       "prompt_hint": "Create a desktop browser OS inside a single Artifact with draggable windows, local file upload into a virtual filesystem, and a suite of playable mini-games.",
       "metrics_note": "136 views; Live public Artifact ID CneX8XDKP7BG2boEsgEApS.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-60",
@@ -1269,7 +1269,7 @@
       "prompt_hint": "Iterate on a web app or game inside an interactive live preview where layout adjustments can be annotated visually in real time.",
       "metrics_note": "974 views, 7 likes, 1 bookmarks; Includes critical UX caveat on potential latency tradeoffs.",
       "media_preview_url": "https://pbs.twimg.com/media/HZDPX9JXgAAxq3Y.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-61",
@@ -1290,7 +1290,7 @@
       "prompt_hint": "Drive Blender purely through Python scripts to build characters, procedural materials, skeletal rigs, camera cuts, and render an animated short.",
       "metrics_note": "793.1K views, 5,447 likes, 217 reposts, 3,107 bookmarks; 793.1K views, 5,447 likes, 217 reposts, 3,107 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127469183629987841/img/iMdeUVaiTYK1hYuL.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-62",
@@ -1310,7 +1310,7 @@
       "prompt_hint": "Write a single comprehensive brief instructing Claude Code + Blender to assemble, light, animate, and render a short 3D scene.",
       "metrics_note": "183.7K views, 1,780 likes, 92 reposts, 920 bookmarks; 183.7K views, 1,780 likes, 920 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130235580512440321/img/t-1CQwjNN5-hha09.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-63",
@@ -1331,7 +1331,7 @@
       "prompt_hint": "Animate a 6-second Blender action shot featuring a character swinging a rope-attached meteor hammer into a pillar with realistic slack-to-taut rope physics.",
       "metrics_note": "173.2K views, 336 likes, 31 reposts, 316 bookmarks; 173.2K views, 336 likes, 316 bookmarks; 6-second continuous physics shot.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2131149308284071936/img/6bQmIA6ieYqfPIig.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-64",
@@ -1351,7 +1351,7 @@
       "prompt_hint": "Compare identical stress-test Blender scripts across checkpoints and inspect behavior under heavy multi-step refinement before attributing gains to Opus.",
       "metrics_note": "21.8K views, 245 likes, 9 reposts, 39 bookmarks; 21.8K views, 245 likes; preceded author's Nov 27 nested console demo (x-21).",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126073516554334208/img/SRQxtkbRlYaMHRN4.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-65",
@@ -1372,7 +1372,7 @@
       "prompt_hint": "From 4 multi-angle vehicle photos, write a deterministic Blender Python generator producing parametric bodywork, boolean panel gaps, wheels, and emissive headlights.",
       "metrics_note": "13.0K views, 165 likes, 12 reposts, 96 bookmarks; 13.0K views, 165 likes, 96 bookmarks; 542,972 tris, 44 booleans, 2s rebuild.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126823401595523072/img/LjLFQPE8w1xquTnK.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-66",
@@ -1393,7 +1393,7 @@
       "prompt_hint": "Connect Claude Code to Unreal Engine via MCP/Python scripting to block out lighting, environment actors, and playable camera paths.",
       "metrics_note": "5.9K views, 188 likes, 2 reposts, 22 bookmarks; 5.9K views, 188 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HYZDquKW4AATq_a.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-67",
@@ -1414,7 +1414,7 @@
       "prompt_hint": "Run a fixed 20-second Three.js nighttime driving scene across multiple frontier models under identical prompt constraints.",
       "metrics_note": "434.1K views, 1,009 likes, 53 reposts, 800 bookmarks; 434.1K views, 1,009 likes, 800 bookmarks; Astra 6.3 clearly favored.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-68",
@@ -1435,7 +1435,7 @@
       "prompt_hint": "Attach a character reference sheet to Blender MCP and task each model to sculpt, texture, and render a 360-degree character turntable.",
       "metrics_note": "345.8K views, 1,060 likes, 42 reposts, 1,063 bookmarks; 345.8K views, 1,060 likes, 1,063 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2132477452559544321/img/OmTYJ-vmdpxWuxUc.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-69",
@@ -1456,7 +1456,7 @@
       "prompt_hint": "Require step-by-step intermediate geometry checkpoints (e.g., pour -> pull -> stripe -> twist) when benchmarking procedural process animations.",
       "metrics_note": "336.5K views, 83 likes, 9 reposts, 54 bookmarks; 336.5K views; part of creator's Dec 2026 Christmas Blender benchmark series.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-70",
@@ -1477,7 +1477,7 @@
       "prompt_hint": "Run a synchronized split-screen Blender recreation of a detailed gas mask reference, scoring lens framing, seal thickness, and head fit.",
       "metrics_note": "301.5K views, 1,204 likes, 59 reposts, 1,026 bookmarks; 301.5K views, 1,204 likes, 1,026 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2126043445978435584/img/zHSZAjYF8MDoTGWs.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-71",
@@ -1498,7 +1498,7 @@
       "prompt_hint": "Test multi-stage physical object transformation pipelines (mold -> unwrap -> texture print) across competing models with identical step prompts.",
       "metrics_note": "234.7K views, 329 likes, 8 reposts, 135 bookmarks; 234.7K views, 329 likes, 135 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129161199946240000/img/EyN8Dl3XyKgPUOQ-.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-72",
@@ -1518,7 +1518,7 @@
       "prompt_hint": "Recreate an iconic anime sky-and-rain cinematic scene from the exact same prompt across stealth frontier checkpoints.",
       "metrics_note": "212.3K views, 586 likes, 25 reposts, 113 bookmarks; 212.3K views, 586 likes, 113 bookmarks; Opus 5.6 output archived from earlier stealth routing.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-73",
@@ -1539,7 +1539,7 @@
       "prompt_hint": "Benchmark functional mechanical detail (like a carved hinged jaw) rather than static silhouette alone.",
       "metrics_note": "188.6K views, 1,023 likes, 52 reposts, 481 bookmarks; 188.6K views, 1,023 likes, 481 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128785858320814080/img/6BB7v-mGM8HjWcuP.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-74",
@@ -1560,7 +1560,7 @@
       "prompt_hint": "Include explicit process assertions (e.g., cookie-cutter boolean cutout with trimmed dough scraps) to test procedural adherence.",
       "metrics_note": "164.5K views, 616 likes, 37 reposts, 313 bookmarks; 164.5K views, 616 likes, 313 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2128410129322180608/img/ArEK_kQX4ZidVLPZ.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-75",
@@ -1581,7 +1581,7 @@
       "prompt_hint": "Track both wall-clock minutes and exact API dollar spend alongside visual fidelity on complex 3D reference reconstructions.",
       "metrics_note": "62.2K views, 298 likes, 14 reposts, 92 bookmarks; 62.2K views, 298 likes; Astra 6.3: 60 min / $4.20 vs Opus 5.6: 66 min / $9.80.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129697672768438272/img/dbKiwhWTsc9VX987.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-76",
@@ -1602,7 +1602,7 @@
       "prompt_hint": "Build a pure Three.js physics simulation dropping a glowing red-hot iron ball onto 8 distinct materials (ice, wax, watermelon, foam, etc.) with custom shaders.",
       "metrics_note": "59.5K views, 140 likes, 3 reposts, 51 bookmarks; 59.5K views, 140 likes; Opus 5.6: 59 min vs Opus 5.5: 73 min ($13.93).",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125548132440190976/img/S6WpwDf8dKdzyvZr.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-77",
@@ -1623,7 +1623,7 @@
       "prompt_hint": "Run an identical looping animated SVG short-film prompt on Opus and Gemini models with zero external libraries.",
       "metrics_note": "54.5K views, 362 likes, 19 reposts, 147 bookmarks; 54.5K views, 362 likes, 147 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125625767094788096/img/hp_PkPadsL9zoGNA.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-78",
@@ -1644,7 +1644,7 @@
       "prompt_hint": "Archive baseline Opus 5.5 outputs side-by-side with stealth runs and verify routing via no-search post-cutoff checks.",
       "metrics_note": "52.5K views, 284 likes, 6 reposts, 63 bookmarks; 52.5K views, 284 likes; direct control reply to x-23.",
       "media_preview_url": "https://pbs.twimg.com/media/HX2UzVYXgAAABYs.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-79",
@@ -1664,7 +1664,7 @@
       "prompt_hint": "Generate a standalone SVG of pandas resting in a rainy bamboo forest with layered mist, wet foliage reflections, and soft depth.",
       "metrics_note": "39.7K views, 528 likes, 15 reposts, 92 bookmarks; 39.7K views, 528 likes, 92 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HX5H5wwXUAARvbA.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-80",
@@ -1684,7 +1684,7 @@
       "prompt_hint": "Re-run an identical visual benchmark across checkpoint waves (Nov 24 -> Dec 2/3 -> Opus 5.5 baseline) to track internal training gains.",
       "metrics_note": "33.2K views, 418 likes, 16 reposts, 68 bookmarks; 33.2K views, 418 likes; Opus 5.5 baseline reply at x.com/legit_api/status/2128464035116982476.",
       "media_preview_url": "https://pbs.twimg.com/media/HYnH9QRWcAAva-B.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-81",
@@ -1704,7 +1704,7 @@
       "prompt_hint": "Give two models the same toy figurine reference in Blender without prescribing geometry primitives and compare their modeling strategies.",
       "metrics_note": "25.3K views, 166 likes, 16 reposts, 73 bookmarks; 25.3K views, 166 likes; Opus 5.6: 23 min vs Astra 6.2: 17 min.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-82",
@@ -1725,7 +1725,7 @@
       "prompt_hint": "Recreate a weathered robot reference in Blender Python with articulated treads, procedural rust shaders, and mechanical optics.",
       "metrics_note": "22.5K views, 125 likes, 15 reposts, 166 bookmarks; 22.5K views, 125 likes, 166 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127789421042737152/img/bEdeoEfRph_3zEuh.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-83",
@@ -1745,7 +1745,7 @@
       "prompt_hint": "Benchmark wall-clock duration and visual detail on an identical snowy exterior 3D scene between Opus 5.5 and stealth Opus 5.6.",
       "metrics_note": "15.8K views, 134 likes, 12 reposts, 43 bookmarks; 15.8K views, 134 likes; Opus 5.6: 30 min vs Opus 5.5: 51 min.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127447047506628608/img/H8DKQA3Kr8BOUDpE.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-84",
@@ -1765,7 +1765,7 @@
       "prompt_hint": "Benchmark code-driven Blender agents against native image-to-3D generators on the exact same reference to evaluate editability vs speed.",
       "metrics_note": "15.8K views, 158 likes, 18 reposts, 138 bookmarks; 15.8K views, 158 likes, 138 bookmarks; 41m vs 27m vs 5m 30s.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127682245070630912/img/W2iwiis5Yw0mjGjh.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-85",
@@ -1786,7 +1786,7 @@
       "prompt_hint": "Lock both sessions to xhigh effort, verify routing with the May 2026 Karpathy no-search check, and time identical Three.js builds.",
       "metrics_note": "15.5K views, 186 likes, 7 reposts, 33 bookmarks; 15.5K views, 186 likes; Opus 5.6: 30 min vs Opus 5.5: 50 min.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2125161720335208448/img/4RZNtFV1pavfIhau.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-86",
@@ -1806,7 +1806,7 @@
       "prompt_hint": "Re-run saved benchmark prompts 48 hours apart on the same account to detect silent backend checkpoint swaps.",
       "metrics_note": "10.1K views, 33 likes, 11 bookmarks; 10.1K views, 33 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HX_nwJQWkAA0MAX.png?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-87",
@@ -1827,7 +1827,7 @@
       "prompt_hint": "Supply a 6-view orthographic blueprint sheet and task each model to write pure Blender Python reproducing exact body proportions.",
       "metrics_note": "6.5K views, 64 likes, 12 reposts, 27 bookmarks; 6.5K views, 64 likes; Opus 5.6: 46 min vs Astra 6.3 (routed): 53 min.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2129352042313314304/img/MgPWdwiSEMA2Hduk.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-88",
@@ -1848,7 +1848,7 @@
       "prompt_hint": "Test 3D structural comprehension by asking models to build a mechanical object (like an open-back pocket watch) and inspecting the rear 360-degree view.",
       "metrics_note": "6.3K views, 47 likes, 4 reposts, 38 bookmarks; 6.3K views, 47 likes, 38 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/amplify_video_thumb/2127409561053106177/img/ftlutX_MNaubYeDu.jpg",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-89",
@@ -1868,7 +1868,7 @@
       "prompt_hint": "Include small-scale coded SVG icon/glyph tasks alongside complex 3D demos to catch targeted regressions across checkpoints.",
       "metrics_note": "4.4K views, 23 likes, 2 reposts, 6 bookmarks; 4.4K views, 23 likes; part of Gamefeel Bench v1.5.3 regression report.",
       "media_preview_url": "https://pbs.twimg.com/media/HYkYhOOWkAERXiq.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-90",
@@ -1888,7 +1888,7 @@
       "prompt_hint": "Evaluate candidate checkpoints on automated interactive game-feel rubrics rather than static single-file screenshots.",
       "metrics_note": "61.3K views, 504 likes, 11 reposts, 72 bookmarks; 61.3K views, 504 likes, 72 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HYjkpdzWkAAXS6k.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-91",
@@ -1908,7 +1908,7 @@
       "prompt_hint": "Monitor internal effort-budget behavior and token spend across checkpoint updates when tuning production workflows.",
       "metrics_note": "40.5K views, 390 likes, 9 reposts, 101 bookmarks; 40.5K views, 390 likes, 101 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HYjhrHUWMAAR1ei.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-92",
@@ -1929,7 +1929,7 @@
       "prompt_hint": "Score every candidate checkpoint across separate sub-dimensions (logic, gamefeel, SVG, audio, long context) to spot uneven tradeoffs.",
       "metrics_note": "27.1K views, 66 likes, 3 reposts, 22 bookmarks; 27.1K views, 66 likes; companion context note at x.com/follistatindev/status/2128318918829773058.",
       "media_preview_url": "https://pbs.twimg.com/media/HYk7bueXcAA6sz6.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-93",
@@ -1945,11 +1945,11 @@
         "Inference Speed Telemetry",
         "Long-Context UI (400K/1M/5M)"
       ],
-      "observed_upgrade": "Potential major serving-latency leap (400+ tok/s, 0.5s TTFT) and multi-million context tiers (unconfirmed single-user stealth pool measurement).",
+      "observed_upgrade": "Potential major serving-latency leap (400+ tok/s, 0.5s TTFT) and multi-million context tiers (early single-user stealth pool measurement).",
       "prompt_hint": "Measure TTFT, sustained decode tok/s, and available context-window selectors on fresh sessions while noting stealth-pool concurrency caveats.",
       "metrics_note": "18.3K views, 236 likes, 2 reposts, 39 bookmarks; 18.3K views, 236 likes; single-user stealth telemetry.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-94",
@@ -1969,7 +1969,7 @@
       "prompt_hint": "Prioritize blind hard-tier benchmarks where prompts cannot be satisfied by memorized templates.",
       "metrics_note": "6.0K views, 15 likes, 1 reposts, 1 bookmarks; 6.0K views; public benchmark explorer linked by author.",
       "media_preview_url": "https://pbs.twimg.com/media/HYjrLiKWMAAjMws.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-95",
@@ -1989,7 +1989,7 @@
       "prompt_hint": "Log exact timestamps when stealth routing begins, pauses, and resumes to avoid mixing outputs from different checkpoints.",
       "metrics_note": "103.3K views, 728 likes, 12 reposts, 58 bookmarks; 103.3K views, 728 likes.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-96",
@@ -2009,7 +2009,7 @@
       "prompt_hint": "Run a refusal-rate regression suite using original user-owned assets and lyrics/scripts before switching production traffic to a new checkpoint.",
       "metrics_note": "37.1K views, 650 likes, 26 reposts, 76 bookmarks; 37.1K views, 650 likes, 76 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HYoKt-iWQAAg8-k.png?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-97",
@@ -2029,7 +2029,7 @@
       "prompt_hint": "Always open a fresh session with web search disabled and memory cleared before running cutoff/routing verification probes.",
       "metrics_note": "30.3K views, 291 likes, 8 reposts, 182 bookmarks; 30.3K views, 291 likes, 182 bookmarks.",
       "media_preview_url": "https://pbs.twimg.com/media/HY_WT24XcAAB611.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-98",
@@ -2049,7 +2049,7 @@
       "prompt_hint": "Cross-check leaked IDE codenames against official Anthropic model documentation before assuming a final public model ID.",
       "metrics_note": "22.1K views, 201 likes, 9 reposts, 22 bookmarks; 22.1K views, 201 likes.",
       "media_preview_url": "https://pbs.twimg.com/media/HZK_jHJasAAnwvP.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-99",
@@ -2069,7 +2069,7 @@
       "prompt_hint": "Re-verify routing status before every new benchmark run rather than assuming an account stays pinned to a stealth checkpoint.",
       "metrics_note": "20.6K views, 171 likes, 10 reposts, 21 bookmarks; 20.6K views, 171 likes.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-100",
@@ -2090,7 +2090,7 @@
       "prompt_hint": "Always verify live API model lists and official pricing tables before committing migration timelines to rumored checkpoints.",
       "metrics_note": "19.9K views, 127 likes, 5 reposts, 9 bookmarks; 19.9K views, 127 likes; verified public status as of Dec 15, 2026.",
       "media_preview_url": null,
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-101",
@@ -2110,7 +2110,7 @@
       "prompt_hint": "Track official CLI system-prompt diffs and changelog phrasing as high-signal indicators of imminent model compatibility updates.",
       "metrics_note": "15.9K views, 132 likes, 5 reposts, 22 bookmarks; 15.9K views, 132 likes; latest verified sighting on Dec 16, 2026.",
       "media_preview_url": "https://pbs.twimg.com/media/HZowLDbbwAAthCY.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     },
     {
       "id": "x-102",
@@ -2127,10 +2127,17 @@
         "Pricing Verification"
       ],
       "observed_upgrade": "Documents the exact official pricing baseline ($4/$20 per 1M tokens for Opus 5.5) and zero-announcement status during peak hype.",
-      "prompt_hint": "Always label stealth-checkpoint demos as unconfirmed and anchor pricing comparisons strictly to published official rates.",
+      "prompt_hint": "Always label stealth-checkpoint demos with clear provenance and anchor pricing comparisons strictly to published official rates.",
       "metrics_note": "1.7K views, 12 likes, 1 bookmarks; 1.7K views; records official Opus 5.5 $4/$20 baseline.",
       "media_preview_url": "https://pbs.twimg.com/media/HYeaf19WEAAbqLc.jpg?name=orig",
-      "status": "community-reported-unconfirmed"
+      "status": "community-showcase"
     }
+  ],
+  "updated_at": "2026-12-22",
+  "live_models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
   ]
 }

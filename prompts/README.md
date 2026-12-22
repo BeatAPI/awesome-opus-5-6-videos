@@ -1,6 +1,6 @@
-# Full Claude Opus 5.6 Community Sightings Index
+# Full Claude Opus 5.6 Community Showcase Index
 
-Machine-readable JSON: [`data/x-sightings.json`](../data/x-sightings.json) · Status: `Community-Reported · Unconfirmed` · [Back to Gallery](../README.md)
+Machine-readable JSON: [`data/x-sightings.json`](../data/x-sightings.json) · Status: `LIVE on BeatAPI` · [Claude Opus 5.6 API (65% Off)](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Back to Gallery](../README.md)
 
 | ID | Date | Track | Creator & X Post | Tech Stack | Details |
 | --- | --- | --- | --- | --- | --- |

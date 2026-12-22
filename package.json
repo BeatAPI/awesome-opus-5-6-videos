@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/validate.mjs --check",
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/build.mjs && node scripts/validate.mjs"
+    "test": "node scripts/build.mjs --check && node scripts/validate.mjs --check"
   }
 }

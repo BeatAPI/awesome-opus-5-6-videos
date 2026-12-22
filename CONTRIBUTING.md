@@ -4,17 +4,17 @@ Thank you for helping build the most reliable, source-backed prompt and demo lib
 
 ## What we accept
 
-1. **Pre-release & baseline entries** — Verified examples from the immediate prior generation (clearly labeled as baseline) that serve as repeatable Day-1 test prompts.
-2. **Day-1 Claude Opus 5.6 cases & side-by-side comparisons** — Once Claude Opus 5.6 opens publicly, we prioritize verified outputs and same-prompt before/after comparisons.
+1. **Verified Claude Opus 5.6 & Sonnet 5.6 showcases** — Pure-code videos, 3D/WebGPU scenes, SVG animations, playable apps, and coding-agent runs using `claude-opus-5-6` or `claude-sonnet-5-6`.
+2. **Side-by-side comparisons** — Same-prompt comparisons against earlier Claude releases (`claude-opus-5-5`, `claude-sonnet-5-5`) with clear model labels.
 3. **Honest provenance** — Every submission must include:
-   - Primary creator link (X post, GitHub repo, official doc, or demo URL)
-   - Accurate model label (never label a baseline output as Claude Opus 5.6)
-   - Exact prompt text (or an honest note when the creator did not publish the full prompt)
+   - Primary creator link (first-party X post, GitHub repo, official doc, or demo URL)
+   - Accurate model label
+   - Exact prompt text (or a concise note when the creator did not publish the full prompt)
 
 ## How to submit
 
-- **Fastest:** Open a structured issue via the [submission form](https://github.com/BeatAPI/awesome-opus-5-6-videos/issues/new?template=prompt.yml).
+- **Fastest:** Open an issue on [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos/issues) with the primary creator link and summary.
 - **Pull Request:**
-  1. Add your entry to `data/cases.json`.
-  2. Run `node scripts/build.mjs` to regenerate `README.md`, `README.zh-CN.md`, and `prompts/`.
+  1. Add your entry to `data/x-sightings.json`.
+  2. Run `npm run build && npm run check` to regenerate and verify `README.md`, `README.zh-CN.md`, and `prompts/`.
   3. Open a PR with a link to the primary source.

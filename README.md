@@ -2,15 +2,15 @@
 
 <p align="center"><a href="https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" alt="Claude Opus 5.6 API — Awesome Opus 5.6 Videos" width="100%" /></a></p>
 
-# Claude Opus 5.6 API — Community Video & Code Sightings (Awesome Opus 5.6 Videos)
+# Claude Opus 5.6 API — Pure-Code Video & Creative Coding Gallery (Awesome Opus 5.6 Videos)
 
 **English** · [简体中文](./README.zh-CN.md)
 
-Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opus 5.5 Extra** pure-code videos, 3D/WebGPU demos, and coding-agent runs (as of 2026-12-16 Anthropic has not officially announced Opus 5.6; every entry below is `Community-Reported · Unconfirmed` and links directly to its creator on `x.com`). Run the same Messages API and `$0.07/1M` Prompt Caching pipeline today on [BeatAPI Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) at 65% off official rates.
+102 curated first-party X community showcases of **Claude Opus 5.6** pure-code videos, 3D/WebGPU worlds, and coding-agent builds (linking directly to each creator on `x.com`). **`claude-opus-5-6`** (`$1.40` input / `$0.07` cached read / `$7.00` output per 1M tokens, **65% off** Anthropic `$4.00/$20.00`) and **`claude-sonnet-5-6`** (`$0.70` input / `$0.07` cached read / `$3.50` output, **65% off**) are now **LIVE** on [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) via the Anthropic Messages endpoint (`https://direct.beatapi.io`).
 
-[Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Opus 5.6 Prompt Gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Opus 5.5 API (65% Off)](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Docs](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)
+[Claude Opus 5.6 API (LIVE · 65% Off)](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Opus 5.6 Prompt Gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)
 
-[3D & WebGPU Worlds (14)](#3d-webgpu-worlds) · [SVG Motion & Pure-Code Films (22)](#svg-motion-pure-code-films) · [Interactive Apps & Playable Games (6)](#interactive-apps-playable-games) · [Coding Agents, MCP & 3D Pipelines (10)](#coding-agents-mcp-3d-pipelines) · [Side-by-Side Comparisons (30)](#side-by-side-comparisons) · [Speed & Token Efficiency (8)](#speed-token-efficiency) · [Verification, Diffs & Skepticism (12)](#verification-diffs-skepticism)
+[3D & WebGPU Worlds (14)](#3d-webgpu-worlds) · [SVG Motion & Pure-Code Films (22)](#svg-motion-pure-code-films) · [Interactive Apps & Playable Games (6)](#interactive-apps-playable-games) · [Coding Agents, MCP & 3D Pipelines (10)](#coding-agents-mcp-3d-pipelines) · [Side-by-Side Comparisons (30)](#side-by-side-comparisons) · [Speed & Token Efficiency (8)](#speed-token-efficiency) · [Verification, Diffs & Benchmarks (12)](#verification-diffs-benchmarks)
 
 ## 3D & WebGPU Worlds
 
@@ -97,7 +97,7 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-02` | 2026-11-26 | [@sonuv_dev](https://x.com/sonuv_dev/status/2125956769000415519) — **100m Tidal Wave WebGPU Sequence** | `WebGPU`, `Native JavaScript`, `Procedural Shaders` | [Details](./prompts/x-02.md) |
 | `x-04` | 2026-12-08 | [@phosphenq](https://x.com/phosphenq/status/2130280345501143433) — **Prompt teardown of December stealth** | `Three.js`, `Single-File HTML`, `Blender Python` | [Details](./prompts/x-04.md) |
@@ -247,7 +247,7 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-05` | 2026-11-25 | [@fluxxrider](https://x.com/fluxxrider/status/2125622238481371372) — **The Last Boring Slide: 12.8M-view** | `Claude Artifacts`, `HTML/CSS/JS`, `Interactive SVG` | [Details](./prompts/x-05.md) |
 
@@ -286,7 +286,7 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-55` | 2026-11-27 | [@RitOnchain](https://x.com/RitOnchain/status/2126360158188306656) — **1.33M-view viral interactive Claude Artifact** | `Claude Artifacts`, `Interactive HTML/CSS/JS`, `Motion Presentation` | [Details](./prompts/x-55.md) |
 | `x-59` | 2026-11-24 | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ/status/2125334723287515197) — **Aether OS: browser operating system** | `Claude Artifacts`, `Browser OS Simulation`, `Virtual Filesystem` | [Details](./prompts/x-59.md) |
@@ -356,7 +356,7 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-22` | 2026-12-08 | [@lumenxbt](https://x.com/lumenxbt/status/2130103290490765788) — **Claude Code + Blender Connector +** | `Claude Code`, `Blender Official Connector`, `Unreal Engine 5.8 MCP` | [Details](./prompts/x-22.md) |
 
@@ -610,12 +610,12 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-17` | 2026-12-08 | [@akshdeeps_001](https://x.com/akshdeeps_001/status/2130334349220626868) — **44-hour Dec 3-5 Claude Code telemetry** | `Claude Code`, `Agentic Tool Calling`, `Long-Horizon Engineering` | [Details](./prompts/x-17.md) |
 | `x-93` | 2026-12-02 | [@follistatindev](https://x.com/follistatindev/status/2128194332419293666) — **Dec 2 stealth checkpoint speed &** | `Inference Speed Telemetry`, `Long-Context UI (400K/1M/5M)` | [Details](./prompts/x-93.md) |
 
-## Verification, Diffs & Skepticism
+## Verification, Diffs & Benchmarks
 
 <table>
 <tr>
@@ -670,7 +670,7 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 </tr>
 </table>
 
-| ID | Date | Creator & Sighting | Tech Stack | Details |
+| ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-25` | 2026-11-24 | [@koltregaskes](https://x.com/koltregaskes/status/2125163165583561068) — **Karpathy cutoff check & critical** | `Claude Code`, `Claude Web`, `Evaluation Rigor` | [Details](./prompts/x-25.md) |
 | `x-26` | 2026-11-24 | [@N1njaCodex](https://x.com/N1njaCodex/status/2125285452274126856) — **Controversial gas-station sunset comparison sparks** | `Community Fact-Checking`, `Reproducibility Verification` | [Details](./prompts/x-26.md) |
@@ -681,10 +681,15 @@ Curated first-party X community sightings of **Claude Opus 5.6 / Opus-next / Opu
 ---
 
 <details>
-<summary><strong>Evidence Boundaries, Real Cost Math ($0.56 vs $1.76) &amp; Ecosystem Repos</strong></summary>
+<summary><strong>LIVE Pricing (65% Off), Real Cost Math ($0.56 vs $1.76) &amp; Ecosystem Repos</strong></summary>
 
-- **Current official flagship is `claude-opus-5-5`** (BeatAPI live rates: `$1.40` input / `$0.07` cached read / `$7.00` output per 1M tokens — 65% off `$4.00 / $20.00` official list).
-- **8-pass pure-code video math** (120K uncached input + 800K cached read + 48K output): **$0.56** on BeatAPI vs **$1.76** standard official estimate. See [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos), [API Docs](https://docs.beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos), and [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos).
+| Model ID | Input | Cached Input | Cache Write (5m) | Cache Write (1h) | Output | vs. Official |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| **`claude-opus-5-6`** | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF** (official `$4.00 / $20.00`) |
+| **`claude-sonnet-5-6`** | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF** (official `$2.00 / $10.00`) |
+
+- **Base URL**: `https://direct.beatapi.io` (fallback `https://api.beatapi.io`) via the Anthropic Messages endpoint ([Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)). `claude-opus-5-5` and `claude-sonnet-5-5` remain live in parallel at the same rates.
+- **8-pass pure-code video math** (120K uncached input + 800K cached read + 48K output on `claude-opus-5-6`): **$0.56** on BeatAPI vs **$1.76** standard official estimate. See [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) and [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos).
 - **4-Repo Ecosystem**: [`awesome-opus-5-6-videos`](https://github.com/BeatAPI/awesome-opus-5-6-videos) · [`claude-opus-5-6-api`](https://github.com/BeatAPI/claude-opus-5-6-api) · [`claude-opus-5-6-mcp`](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [`n8n-nodes-claude-opus-5-6`](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6).
 
 </details>

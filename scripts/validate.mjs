@@ -1,10 +1,26 @@
+import { createHash } from 'node:crypto';
 import { strict as assert } from 'node:assert';
 import { readFileSync, readdirSync } from 'node:fs';
 const read = file => readFileSync(new URL('../'+file,import.meta.url),'utf8');
 const pack=JSON.parse(read('data/x-sightings.json')), rows=pack.sightings;
+// Independent review ledger. Never derive these pins in the README generator.
+const digest = value => createHash('sha256').update(value).digest('hex');
+const evidence = JSON.parse(read('scripts/source-checks.json'));
+const video = read('scripts/x153-media.json');
+assert.equal(digest(video),'6ac916a366cddc03a9af80030fb3ae4a1f89145c15977d11e3f17314493c62fe');
+assert.deepEqual(rows.map(c=>c.id),Object.keys(evidence));
+assert.equal(pack.breakdown.original_prompts,12);
+for (const c of rows) {
+ assert.deepEqual([c.sourceUrl,c.postedAt,c.category,c.techStack,c.thumbnail,digest(c.promptHint),c.mediaType],evidence[c.id],c.id+' differs from the reviewed post');
+}
+const filmed=rows.find(c=>c.id==='x-153');
+assert.equal(filmed.promptHint,JSON.parse(video).transcript);
+assert.equal(filmed.sourceUrl,JSON.parse(video).post);
+assert(!/46[.,]5|Canvas/i.test(JSON.stringify(rows.find(c=>c.id==='x-307'))));
+assert(!rows.find(c=>c.id==='x-220').summaryKo.includes('두 도시'));
 assert.equal(rows.length,pack.total_count);
 assert.equal(rows.length,151);
-assert.equal(rows.filter(c=>c.promptHint).length,11);
+assert.equal(rows.filter(c=>c.promptHint).length,12);
 assert.equal(rows.filter(c=>c.sourceRole==='opus-5-6-official').length,9);
 assert.equal(readdirSync(new URL('../prompts/',import.meta.url)).filter(x=>x.endsWith('.md')).length,rows.length);
 for(const key of ['id','sourceUrl','thumbnail']) assert.equal(new Set(rows.map(c=>c[key])).size,rows.length);
@@ -40,7 +56,7 @@ for(const lang of ['README.md','README.zh-CN.md']) {
  for(const c of rows) assert(s.includes(c.thumbnail)&&s.includes('./prompts/'+c.id+'.md'));
 }
 for(const [id,tags] of Object.entries({
- 120:['FreeCAD'],220:['Blender'],254:[],270:[],275:['Blender'],496:[],188:[],307:['Canvas'],
+ 120:['FreeCAD'],220:['Blender'],254:[],270:[],275:['Blender'],496:[],188:[],307:[],384:['Blender','Unreal Engine'],
  252:[],271:[],286:[],245:[],168:[],454:['Blender'],596:[]
 })) assert.deepEqual(rows.find(c=>c.id==='x-'+id).techStack,tags,'x-'+id);
 assert.match(rows.find(c=>c.id==='x-289').thumbnail,/x-289-a4ec500553bf\.webp$/);

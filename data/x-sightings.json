@@ -41,11 +41,11 @@
     "community_post_launch_ga": 142,
     "visual_r2_webp": 151,
     "categories": 7,
-    "original_prompts": 11
+    "original_prompts": 12
   },
   "policy": {
     "source_rule": "Original X posts explicitly crediting Opus 5.6 for a specific project. Dates come from status IDs and post timestamps. Author reports, not independent reruns.",
-    "promptHint": "Exact prompt text quoted by the author. Blank where unavailable or incomplete.",
+    "promptHint": "Exact text from 11 original posts and the visible Prompt field in the x-153 video at 0.5 and 1.5 seconds. Blank where unavailable or incomplete.",
     "rights": "Creator content and previews remain with their authors."
   },
   "sightings": [
@@ -819,7 +819,7 @@
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp",
       "techStack": [],
       "status": "post-launch-live",
-      "promptHint": "",
+      "promptHint": "www.ngram.com create a hyped marketing video",
       "title": "Website to film",
       "shortTitle": "Website to film",
       "summaryEn": "A web address and a short instruction lead to a 43-second spot.",
@@ -903,7 +903,9 @@
       "sourceUrl": "https://x.com/taylorotwell/status/2135164484125622775",
       "mediaType": "image",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-162-bc22ff53fd4c.webp",
-      "techStack": [],
+      "techStack": [
+        "Rune"
+      ],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Native spreadsheet",
@@ -1388,7 +1390,9 @@
       "sourceUrl": "https://x.com/alecwilcock/status/2135166136287121728",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-199-53ba331cabde.webp",
-      "techStack": [],
+      "techStack": [
+        "ElevenLabs"
+      ],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Ski route in 3D",
@@ -1483,16 +1487,16 @@
       "promptHint": "recreate a post-apocalyptic tokyo",
       "title": "Ruined Tokyo",
       "shortTitle": "Ruined Tokyo",
-      "summaryEn": "Two Blender scenes reveal what remains without textures.",
+      "summaryEn": "Compare the two models’ reconstructions of Tokyo in Blender with textures off.",
       "titleZh": "废墟中的东京",
       "shortTitleZh": "废墟中的东京",
-      "summaryZh": "关掉纹理，比较两组东京街景的建模。",
+      "summaryZh": "关掉纹理，比较两个模型各自在 Blender 中重建的东京。",
       "titleJa": "荒廃した東京",
       "shortTitleJa": "荒廃した東京",
-      "summaryJa": "テクスチャを外して街並みの造形を比べる。",
+      "summaryJa": "テクスチャを外し、2つのモデルがそれぞれBlenderで再現した東京を比べる。",
       "titleKo": "폐허가 된 도쿄",
       "shortTitleKo": "폐허가 된 도쿄",
-      "summaryKo": "텍스처를 끄고 두 도시의 구조를 비교합니다."
+      "summaryKo": "텍스처를 끄고 두 모델이 각각 재현한 도쿄의 구조를 비교합니다."
     },
     {
       "id": "x-221",
@@ -2896,7 +2900,9 @@
         "HTML",
         "Blender",
         "Python",
-        "JavaScript"
+        "JavaScript",
+        "WGSL",
+        "Devin"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -3041,23 +3047,21 @@
       "sourceUrl": "https://x.com/robertiuoras/status/2135130686717931644",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-307-8e1a88f19398.webp",
-      "techStack": [
-        "Canvas"
-      ],
+      "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Volleyball court",
       "shortTitle": "Volleyball court",
-      "summaryEn": "A 46.5 KB demo simulates a 3D match.",
+      "summaryEn": "Six players serve, dive and spike in a 3D volleyball simulation with slow-motion replay.",
       "titleZh": "排球场",
       "shortTitleZh": "排球场",
-      "summaryZh": "用 46.5 KB 代码模拟三维排球赛。",
+      "summaryZh": "六名球员在三维球场上发球、鱼跃救球和扣球，支持慢动作回放。",
       "titleJa": "バレーボールコート",
       "shortTitleJa": "バレーボールコート",
-      "summaryJa": "46.5KBのコードで立体的な試合を再現。",
+      "summaryJa": "6人の選手がサーブやスパイクを繰り出す3Dバレー。スロー再生にも対応。",
       "titleKo": "배구 코트",
       "shortTitleKo": "배구 코트",
-      "summaryKo": "46.5KB 코드로 입체 경기를 재현합니다."
+      "summaryKo": "선수 6명이 3D 코트에서 서브와 스파이크를 선보입니다. 슬로 모션으로 경기를 다시 볼 수 있습니다."
     },
     {
       "id": "x-308",
@@ -3592,7 +3596,8 @@
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-384-e5f6c6cf5725.webp",
       "techStack": [
-        "Blender"
+        "Blender",
+        "Unreal Engine"
       ],
       "status": "post-launch-live",
       "promptHint": "",
@@ -3905,7 +3910,9 @@
       "sourceUrl": "https://x.com/mr_igor_sanz/status/2135192852351074588",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-444-f49e64125917.webp",
-      "techStack": [],
+      "techStack": [
+        "Greenlight Forge"
+      ],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Rainy rally",
@@ -4135,7 +4142,9 @@
       "sourceUrl": "https://x.com/Izkimar/status/2135164356388180388",
       "mediaType": "video",
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-497-a39d487ca65a.webp",
-      "techStack": [],
+      "techStack": [
+        "Spawn"
+      ],
       "status": "post-launch-live",
       "promptHint": "",
       "title": "Multiplayer world",

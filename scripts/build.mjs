@@ -33,7 +33,7 @@ function readme(zh) {
  cta(zh)+' · [Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://docs.beatapi.io/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')',
  text('[中文说明](./README.zh-CN.md)','[English](./README.md)')+' · [中文画廊]('+site+'/zh'+path+campaign+') · [日本語の作例集]('+site+'/ja'+path+campaign+')',
  siblings,
- text('Click a preview for the project and its original X post. '+promptCount+' entries include the creator’s verbatim prompt. Verification covers the source and attribution. We did not rerun the projects.', '点击预览图查看作品和作者的 X 原帖。其中 '+promptCount+' 个作品附作者公开的提示词原文。核验范围为原帖及作品归属，未重新运行项目。'),
+ text('Click a preview for the project and its original X post. '+promptCount+' entries include the creator’s verbatim prompt (11 in post text, one on video). Verification covers the source and attribution. We did not rerun the projects.', '点击预览图查看作品和作者的 X 原帖。其中 '+promptCount+' 个作品附作者公开的提示词原文，11 条来自正文，1 条来自视频。核验范围为原帖及作品归属，未重新运行项目。'),
  text('Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65% below the standard Anthropic rate as of December 22, 2026.', '截至 2026 年 12 月 22 日，BeatAPI 上的 Opus 5.6 每百万 token **输入 $1.40，输出 $7.00**，比 Anthropic 标准价省 65%。'),
  Object.entries(groups).map(([k,v])=>'['+text(...v)+' ('+cases.filter(c=>c.category===k).length+')](#'+k+')').join(' · ')
  ];
@@ -68,7 +68,7 @@ for(const name of await readdir(new URL('prompts/',root))) {
 }
 for(const c of cases) {
  const prompt=c.promptHint?'~~~text\n'+c.promptHint+'\n~~~':'No verbatim prompt is quoted here. · 未收录完整提示词原文。';
- await emit('prompts/'+c.id+'.md',['# '+c.title+' · '+c.titleZh,'['+c.authorHandle+']('+c.sourceUrl+') · '+c.postedDate+' UTC · Claude Opus 5.6','Creator-reported project, not independently rerun. · 作品由作者自述，未独立复跑。',...(c.techStack.length?['Tools credited by the creator · 作者注明的工具 — '+c.techStack.join(', ')]:[]),'[!['+c.title+']('+c.thumbnail+')]('+c.sourceUrl+')',c.summaryEn,c.summaryZh,'## Original prompt · 原提示词',prompt,'[Gallery index](../README.md) · [中文目录](../README.zh-CN.md)',cta(false)].join('\n\n')+'\n');
+ await emit('prompts/'+c.id+'.md',['# '+c.title+' · '+c.titleZh,'['+c.authorHandle+']('+c.sourceUrl+') · '+c.postedDate+' UTC · Claude Opus 5.6','Creator-reported project, not independently rerun. · 作品由作者自述，未独立复跑。',...(c.techStack.length?['Tools credited by the creator · 作者注明的工具 — '+c.techStack.join(', ')]:[]),'[!['+c.title+']('+c.thumbnail+')]('+c.sourceUrl+')',c.summaryEn,c.summaryZh,'## Original prompt · 原提示词',...(c.id==='x-153'?['Transcribed from the Prompt field in the original video at 0.5 and 1.5 seconds. · 逐字转录自原视频 0.5 秒和 1.5 秒的 Prompt 栏。']:[]),prompt,'[Gallery index](../README.md) · [中文目录](../README.zh-CN.md)',cta(false)].join('\n\n')+'\n');
 }
 await emit('README.md',readme(false));
 await emit('README.zh-CN.md',readme(true));

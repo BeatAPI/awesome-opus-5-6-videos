@@ -8,7 +8,7 @@
 
 [API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
-点击预览图查看作品和作者的 X 原帖。其中 11 个作品附作者公开的提示词原文。核验范围为原帖及作品归属，未重新运行项目。
+点击预览图查看作品和作者的 X 原帖。其中 12 个作品附作者公开的提示词原文，11 条来自正文，1 条来自视频。核验范围为原帖及作品归属，未重新运行项目。
 
 截至 2026 年 12 月 22 日，BeatAPI 上的 Opus 5.6 每百万 token **输入 $1.40，输出 $7.00**，比 Anthropic 标准价省 65%。
 
@@ -136,7 +136,7 @@
 <td width="33%" valign="top"><a href="./prompts/x-151.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-151-738f60899a3c.webp" width="100%" alt="产品发布短片" /><br /><b>产品发布短片</b></a><br /><a href="https://x.com/khalil__ghalem/status/2135129538770124958">@khalil__ghalem</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="从网址到宣传片" /><br /><b>从网址到宣传片</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="从网址到宣传片" /><br /><b>从网址到宣传片</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a> · 附提示词</td>
 <td width="33%" valign="top"><a href="./prompts/x-155.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp" width="100%" alt="跨年雪港" /><br /><b>跨年雪港</b></a><br /><a href="https://x.com/oziyavvo/status/2135156323280941237">@oziyavvo</a> · 附提示词</td>
 <td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="光刻机原理" /><br /><b>光刻机原理</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
 </tr>

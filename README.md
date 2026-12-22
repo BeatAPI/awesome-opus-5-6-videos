@@ -8,7 +8,7 @@
 
 [API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
-Click a preview for the project and its original X post. 11 entries include the creator’s verbatim prompt. Verification covers the source and attribution. We did not rerun the projects.
+Click a preview for the project and its original X post. 12 entries include the creator’s verbatim prompt (11 in post text, one on video). Verification covers the source and attribution. We did not rerun the projects.
 
 Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65% below the standard Anthropic rate as of December 22, 2026.
 
@@ -136,7 +136,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <td width="33%" valign="top"><a href="./prompts/x-151.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-151-738f60899a3c.webp" width="100%" alt="Product launch film" /><br /><b>Product launch film</b></a><br /><a href="https://x.com/khalil__ghalem/status/2135129538770124958">@khalil__ghalem</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="Website to film" /><br /><b>Website to film</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" width="100%" alt="Website to film" /><br /><b>Website to film</b></a><br /><a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a> · Prompt</td>
 <td width="33%" valign="top"><a href="./prompts/x-155.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp" width="100%" alt="New Year's harbor" /><br /><b>New Year's harbor</b></a><br /><a href="https://x.com/oziyavvo/status/2135156323280941237">@oziyavvo</a> · Prompt</td>
 <td width="33%" valign="top"><a href="./prompts/x-254.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-254-b14f37d0772c.webp" width="100%" alt="EUV lithography" /><br /><b>EUV lithography</b></a><br /><a href="https://x.com/christoph_roh/status/2135123799645331556">@christoph_roh</a></td>
 </tr>

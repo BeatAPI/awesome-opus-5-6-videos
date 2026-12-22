@@ -11,6 +11,7 @@ const promptsDir = new URL('prompts/', root);
 const UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos';
 const URLS = {
   opus56Api: `https://beatapi.io/claude-opus-5-6-api?${UTM}`,
+  sonnet56Api: `https://beatapi.io/claude-sonnet-5-6-api?${UTM}`,
   opus56Gallery: `https://beatapi.io/claude-opus-5-6-prompts?${UTM}`,
   docs: `https://docs.beatapi.io/api-reference/text-api/claude-messages?${UTM}`,
   pricing: `https://beatapi.io/pricing?${UTM}`,
@@ -226,8 +227,8 @@ async function buildReadme(lang, thumbSet) {
   }
 
   const navLine = isZh
-    ? `[Claude Opus 5.6 API（已上线 · 立省 65%）](${URLS.opus56Api}) · [在线 Opus 5.6 交互画廊](${URLS.opus56Gallery}) · [Claude Messages API 文档](${URLS.docs}) · [实时透明定价](${URLS.pricing}) · [纯代码视频实战指南](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)`
-    : `[Claude Opus 5.6 API (LIVE · 65% Off)](${URLS.opus56Api}) · [Live Opus 5.6 Prompt Gallery](${URLS.opus56Gallery}) · [Claude Messages API Docs](${URLS.docs}) · [Live Pricing](${URLS.pricing}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)`;
+    ? `[Claude Opus 5.6 API（已上线 · 立省 65%）](${URLS.opus56Api}) · [Claude Sonnet 5.6 API（已上线 · 立省 65%）](${URLS.sonnet56Api}) · [在线 Opus 5.6 交互画廊](${URLS.opus56Gallery}) · [Claude Messages API 文档](${URLS.docs}) · [实时透明定价](${URLS.pricing}) · [纯代码视频实战指南](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整索引表](./prompts/README.md)`
+    : `[Claude Opus 5.6 API (LIVE · 65% Off)](${URLS.opus56Api}) · [Claude Sonnet 5.6 API (LIVE · 65% Off)](${URLS.sonnet56Api}) · [Live Opus 5.6 Prompt Gallery](${URLS.opus56Gallery}) · [Claude Messages API Docs](${URLS.docs}) · [Live Pricing](${URLS.pricing}) · [Pure-Code Video Guide](${URLS.videoBlog}) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)`;
 
   const catLinks = CATEGORIES.map((c) => {
     const label = isZh ? c.zh : c.en;

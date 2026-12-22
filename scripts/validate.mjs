@@ -17,11 +17,11 @@ const STALE_PATTERNS = [
   'bW9kZWwgaWQgcGVuZGluZw==',
   'cHJlcGFyZSBvbiBvcHVzLTUtNQ==',
   'Y2hhdC1hcGkvY2xhdWRlLW9wdXMtNS02',
-  'Y2xhdWRlLXNvbm5ldC01LTYtYXBp',
 ].map((b64) => Buffer.from(b64, 'base64').toString('utf8'));
 
 const ALLOWED_BEATAPI_PREFIXES = [
   'https://beatapi.io/claude-opus-5-6-api',
+  'https://beatapi.io/claude-sonnet-5-6-api',
   'https://beatapi.io/zh/claude-opus-5-6-api',
   'https://beatapi.io/claude-opus-5-5-api',
   'https://beatapi.io/claude-opus-5-6-prompts',

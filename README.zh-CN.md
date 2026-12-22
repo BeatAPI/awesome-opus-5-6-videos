@@ -1,6 +1,6 @@
 <p align="center"><a href="https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
 
-# Claude Opus 5.6 提示词与 API 画廊 — 151 个已核实来源的官方与社区作品（BeatAPI）
+# Claude Opus 5.6 提示词与 API 画廊 — 201 个已核实来源的官方与社区作品（BeatAPI）
 
 [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 

@@ -62,7 +62,7 @@ for(const c of rows) {
 }
 for(const lang of ['README.md','README.zh-CN.md']) {
  const s=read(lang);
- assert.equal(s.split('\n')[2],lang==='README.md'?"# Claude Opus 5.6 Prompts & API Gallery \u2014 151 Verified Official & Community Showcases (BeatAPI)":"# Claude Opus 5.6 提示词与 API 画廊 — 151 个已核实来源的官方与社区作品（BeatAPI）");
+ assert.equal(s.split('\n')[2],lang==='README.md'?"# Claude Opus 5.6 Prompts & API Gallery \u2014 201 Verified Official & Community Showcases (BeatAPI)":"# Claude Opus 5.6 提示词与 API 画廊 — 201 个已核实来源的官方与社区作品（BeatAPI）");
  assert(s.includes('200+') && s.includes('201') && s.includes('192') && s.includes('23'));
  assert.equal((s.split('\n')[4].match(/\]\(/g)||[]).length,2);
  const index = s.split('\n')[8];

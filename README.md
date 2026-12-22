@@ -1,6 +1,6 @@
 <p align="center"><a href="https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
 
-# Claude Opus 5.6 Prompts & API Gallery — 151 Verified Official & Community Showcases (BeatAPI)
+# Claude Opus 5.6 Prompts & API Gallery — 201 Verified Official & Community Showcases (BeatAPI)
 
 [Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 

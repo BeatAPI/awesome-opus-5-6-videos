@@ -27,7 +27,7 @@ const prompts = cases.filter(c => c.promptHint);
 const replies = pack.prompt_replies;
 const promptCount = prompts.length;
 const official = cases.filter(c => c.sourceRole === 'opus-5-6-official').length;
-const frozen = ["# Claude Opus 5.6 Prompts & API Gallery — 151 Verified Official & Community Showcases (BeatAPI)", "# Claude Opus 5.6 提示词与 API 画廊 — 151 个已核实来源的官方与社区作品（BeatAPI）"];
+const frozen = ["# Claude Opus 5.6 Prompts & API Gallery — 201 Verified Official & Community Showcases (BeatAPI)", "# Claude Opus 5.6 提示词与 API 画廊 — 201 个已核实来源的官方与社区作品（BeatAPI）"];
 if (cases.length !== 201 || promptCount !== 23 || official !== 9) throw Error('Insufficient verified projects');
 for (const [idx, file] of ['README.md','README.zh-CN.md'].entries()) {
  const current = await readFile(new URL(file, root), 'utf8');

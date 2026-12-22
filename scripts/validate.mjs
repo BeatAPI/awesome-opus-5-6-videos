@@ -3,15 +3,36 @@ import { strict as assert } from 'node:assert';
 import { readFileSync, readdirSync } from 'node:fs';
 const read = file => readFileSync(new URL('../'+file,import.meta.url),'utf8');
 const pack=JSON.parse(read('data/x-sightings.json')), rows=pack.sightings;
-// Independent review ledger. Never derive these pins in the README generator.
+// Source evidence pins are separate from the README generator.
 const digest = value => createHash('sha256').update(value).digest('hex');
 const evidence = JSON.parse(read('scripts/source-checks.json'));
 const video = read('scripts/x153-media.json');
 assert.equal(digest(video),'6ac916a366cddc03a9af80030fb3ae4a1f89145c15977d11e3f17314493c62fe');
 assert.deepEqual(rows.map(c=>c.id),Object.keys(evidence));
-assert.equal(pack.breakdown.original_prompts,12);
+assert.equal(pack.breakdown.original_prompts,23);
 for (const c of rows) {
  assert.deepEqual([c.sourceUrl,c.postedAt,c.category,c.techStack,c.thumbnail,digest(c.promptHint),c.mediaType],evidence[c.id],c.id+' differs from the reviewed post');
+}
+assert.equal(rows.filter(c=>c.sourceRole==='opus-5-6-ga').length,192);
+assert.deepEqual(pack.breakdown,{post_launch_ga:201,official_claudeai:9,community_post_launch_ga:192,visual_r2_webp:201,categories:7,original_prompts:23});
+assert.equal(new Set(rows.map(c=>c.category)).size,7);
+assert.deepEqual(pack.prompt_replies,{
+  "x-617": "https://x.com/mika_systems/status/2135398957144563842",
+  "x-618": "https://x.com/0xMitto/status/2135384828975382656",
+  "x-620": "https://x.com/azygod/status/2135382734008660372",
+  "x-624": "https://x.com/mayank0324/status/2135356683329397234"
+});
+for (const [id, url] of Object.entries(pack.prompt_replies)) {
+ const c=rows.find(c=>c.id===id);
+ assert(c.promptHint && url.startsWith('https://x.com/'+c.authorHandle.slice(1)+'/status/'));
+ assert(read('prompts/'+id+'.md').includes(']('+url+')'));
+}
+// Any change to the previously reviewed rows must be explicitly reconciled.
+assert.equal(digest(JSON.stringify(rows.slice(0,151))),'7a399c1562981f1ee89b911fb72a7af65f92fe1c4d3208df00680a35b4d727c3');
+assert.deepEqual(rows.slice(151).map(c=>c.id),Array.from({length:50},(_,i)=>'x-'+(615+i)));
+for (const c of rows) {
+ for (const field of ['title','titleZh','titleJa','titleKo','summaryEn','summaryZh','summaryJa','summaryKo']) assert(c[field].trim());
+ assert.equal(c.sourceRole,c.authorHandle.toLowerCase()==='@claudeai'?'opus-5-6-official':'opus-5-6-ga');
 }
 const filmed=rows.find(c=>c.id==='x-153');
 assert.equal(filmed.promptHint,JSON.parse(video).transcript);
@@ -19,8 +40,8 @@ assert.equal(filmed.sourceUrl,JSON.parse(video).post);
 assert(!/46[.,]5|Canvas/i.test(JSON.stringify(rows.find(c=>c.id==='x-307'))));
 assert(!rows.find(c=>c.id==='x-220').summaryKo.includes('두 도시'));
 assert.equal(rows.length,pack.total_count);
-assert.equal(rows.length,151);
-assert.equal(rows.filter(c=>c.promptHint).length,12);
+assert.equal(rows.length,201);
+assert.equal(rows.filter(c=>c.promptHint).length,23);
 assert.equal(rows.filter(c=>c.sourceRole==='opus-5-6-official').length,9);
 assert.equal(readdirSync(new URL('../prompts/',import.meta.url)).filter(x=>x.endsWith('.md')).length,rows.length);
 for(const key of ['id','sourceUrl','thumbnail']) assert.equal(new Set(rows.map(c=>c[key])).size,rows.length);
@@ -41,6 +62,15 @@ for(const c of rows) {
 }
 for(const lang of ['README.md','README.zh-CN.md']) {
  const s=read(lang);
+ assert.equal(s.split('\n')[2],lang==='README.md'?"# Claude Opus 5.6 Prompts & API Gallery \u2014 151 Verified Official & Community Showcases (BeatAPI)":"# Claude Opus 5.6 提示词与 API 画廊 — 151 个已核实来源的官方与社区作品（BeatAPI）");
+ assert(s.includes('200+') && s.includes('201') && s.includes('192') && s.includes('23'));
+ assert.equal((s.split('\n')[4].match(/\]\(/g)||[]).length,2);
+ const index = s.split('\n')[8];
+ assert.equal(index.match(/#original-prompt--原提示词/g).length,23);
+ for(const c of rows) assert.equal(index.includes('./prompts/'+c.id+'.md#original-prompt--原提示词'),!!c.promptHint);
+ for(const category of new Set(rows.map(c=>c.category))) {
+  assert(s.includes('](#'+category+')') && s.includes('<a id="'+category+'"></a>'));
+ }
  const sections=[s.split('<table>')[0],s.split('</table>').at(-1)];
  for(const part of sections) {
   for(const repo of ['claude-opus-5-6-api','claude-opus-5-6-mcp','n8n-nodes-claude-opus-5-6'])

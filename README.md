@@ -2,284 +2,605 @@
 
 <p align="center"><a href="https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" alt="Claude Opus 5.6 API — Awesome Opus 5.6 Videos" width="100%" /></a></p>
 
-# Claude Opus 5.6 API — Pure-Code Video & Creative Coding Gallery (Awesome Opus 5.6 Videos)
+# Claude Opus 5.6 API — 201 Pure-Code Video & Creative Coding Showcases (Awesome Opus 5.6 Videos)
 
 **English** · [简体中文](./README.zh-CN.md)
 
-102 curated first-party X community showcases of **Claude Opus 5.6** pure-code videos, 3D/WebGPU worlds, and coding-agent builds (linking directly to each creator on `x.com`). **`claude-opus-5-6`** (`$1.40` input / `$0.07` cached read / `$7.00` output per 1M tokens, **65% off** Anthropic `$4.00/$20.00`) and **`claude-sonnet-5-6`** (`$0.70` input / `$0.07` cached read / `$3.50` output, **65% off**) are now **LIVE** on [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) via the Anthropic Messages endpoint (`https://direct.beatapi.io`).
+**201 curated first-party X showcases** of **Claude Opus 5.6** (**102 post-launch GA cases** including **16 official `@claudeai` launch demos** + **99 verified pre-launch archive cases**; 189 visual cards on permanent `cdn.beatapi.io` R2 WebP + 12 text-only index rows across 11 tracks covering all 7 official launch pillars: Claude 3D Builds, Physics Simulation, Animation/SVG/Canvas/WebGPU, Frontend & UI Design, Agentic Coding, Complex Docs/Research/Data Viz, and Claude Duet). **`claude-opus-5-6`** (`$1.40` input / `$0.07` cached read / `$7.00` output per 1M tokens, **65% off** Anthropic `$4.00/$20.00`) and **`claude-sonnet-5-6`** (`$0.70` input / `$0.07` cached read / `$3.50` output, **65% off**) are **LIVE** on [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) and [Claude Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) via native Anthropic Messages (`https://direct.beatapi.io`).
 
-[Claude Opus 5.6 API (LIVE · 65% Off)](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Sonnet 5.6 API (LIVE · 65% Off)](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Opus 5.6 Prompt Gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full Catalog](./prompts/README.md)
+[Claude Opus 5.6 API (LIVE · 65% Off)](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Sonnet 5.6 API (LIVE · 65% Off)](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Opus 5.6 Prompt Gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Release Guide](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n Workflows](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube Walkthrough](https://www.youtube.com/watch?v=UwExuYZVuOM) · [Podcast EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [Full 201-Case Catalog](./prompts/README.md)
 
-[3D & WebGPU Worlds (14)](#3d-webgpu-worlds) · [SVG Motion & Pure-Code Films (22)](#svg-motion-pure-code-films) · [Interactive Apps & Playable Games (6)](#interactive-apps-playable-games) · [Coding Agents, MCP & 3D Pipelines (10)](#coding-agents-mcp-3d-pipelines) · [Side-by-Side Comparisons (30)](#side-by-side-comparisons) · [Speed & Token Efficiency (8)](#speed-token-efficiency) · [Verification, Diffs & Benchmarks (12)](#verification-diffs-benchmarks)
+[Claude 3D Builds and WebGPU Worlds (33)](#claude-3d-builds-and-webgpu-worlds) · [Physics Simulation (17)](#physics-simulation) · [Animation, SVG, Canvas and WebGPU Films (38)](#animation-svg-canvas-and-webgpu-films) · [Frontend and UI Design (14)](#frontend-and-ui-design) · [Agentic Coding, MCP and Hardware Labs (15)](#agentic-coding-mcp-and-hardware-labs) · [Interactive Apps and Playable Games (18)](#interactive-apps-and-playable-games) · [Complex Docs, Research and Data Viz (10)](#complex-docs-research-and-data-viz) · [Claude Duet (8)](#claude-duet) · [Side-by-Side Comparisons (Pre-Launch Archive) (29)](#side-by-side-comparisons-pre-launch-archive) · [Speed and Token Efficiency (Pre-Launch Archive) (7)](#speed-and-token-efficiency-pre-launch-archive) · [Verification, Diffs and Telemetry (Pre-Launch Archive) (12)](#verification-diffs-and-telemetry-pre-launch-archive)
 
-## 3D & WebGPU Worlds
+## Claude 3D Builds and WebGPU Worlds
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-30.md"><img src="./assets/thumbs/x-30.webp" alt="Cloud Pagoda Floating 3D Island" width="100%"></a><br>
-<a href="./prompts/x-30.md"><strong>Cloud Pagoda Floating 3D Island</strong></a><br>
-<a href="https://x.com/synthwavedd/status/2125018880170967146">@synthwavedd</a> · <a href="./prompts/x-30.md">Details</a><br>
-<sub>Three.js · 33.9K views</sub>
+<a href="./prompts/x-103.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-103-77cc3b8660d3.webp" alt="Official 3D software comparison: dinosaur in a forest" width="100%"></a><br>
+<a href="./prompts/x-103.md"><strong>Official 3D software comparison: dinosaur in a forest</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145199773073510">@claudeai</a> · <a href="./prompts/x-103.md">Details</a><br>
+<sub>Official · Claude Opus 5.6 · 54.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-29.md"><img src="./assets/thumbs/x-29.webp" alt="Saturn Asteroid Portal 3D Film" width="100%"></a><br>
+<a href="./prompts/x-104.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp" alt="Official computer-use Blender build" width="100%"></a><br>
+<a href="./prompts/x-104.md"><strong>Official computer-use Blender build</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145201278599414">@claudeai</a> · <a href="./prompts/x-104.md">Details</a><br>
+<sub>Official · Blender · 15.7K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-105.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-105-a2628fc4e7ad.webp" alt="Official interactive 3D mechanical watch showing..." width="100%"></a><br>
+<a href="./prompts/x-105.md"><strong>Official interactive 3D mechanical watch showing...</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145210166251836">@claudeai</a> · <a href="./prompts/x-105.md">Details</a><br>
+<sub>Official · Claude Opus 5.6 · 9.5K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-106.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-106-01216b6cb964.webp" alt="Official interactive 3D animal cell biology course" width="100%"></a><br>
+<a href="./prompts/x-106.md"><strong>Official interactive 3D animal cell biology course</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145206483726410">@claudeai</a> · <a href="./prompts/x-106.md">Details</a><br>
+<sub>Official · Claude Opus 5.6 · 10.5K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-107.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-107-f2a329ecf36b.webp" alt="Inside Claude 3D Builds" width="100%"></a><br>
+<a href="./prompts/x-107.md"><strong>Inside Claude 3D Builds</strong></a><br>
+<a href="https://x.com/bherbruckx/status/2135120874244362516">@bherbruckx</a> · <a href="./prompts/x-107.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 31.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-108.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-108-f15815dac918.webp" alt="Architectural blueprints converted into an..." width="100%"></a><br>
+<a href="./prompts/x-108.md"><strong>Architectural blueprints converted into an...</strong></a><br>
+<a href="https://x.com/dfeinition/status/2135098550564348191">@dfeinition</a> · <a href="./prompts/x-108.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 56.4K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-109.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-109-2e65896383c8.webp" alt="Stress-tested 3-device laptop stand designed..." width="100%"></a><br>
+<a href="./prompts/x-109.md"><strong>Stress-tested 3-device laptop stand designed...</strong></a><br>
+<a href="https://x.com/0xaneri/status/2135104672897827060">@0xaneri</a> · <a href="./prompts/x-109.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 56.4K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-110.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-110-1001641be3ad.webp" alt="rebuilding the Montreal office nearly down to the..." width="100%"></a><br>
+<a href="./prompts/x-110.md"><strong>rebuilding the Montreal office nearly down to the...</strong></a><br>
+<a href="https://x.com/unitygames/status/2135103153339056189">@unitygames</a> · <a href="./prompts/x-110.md">Details</a><br>
+<sub>GA · Unity · 25.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-111.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-111-bf800c909a07.webp" alt="Studio CAD workflow in Claude 3D Builds" width="100%"></a><br>
+<a href="./prompts/x-111.md"><strong>Studio CAD workflow in Claude 3D Builds</strong></a><br>
+<a href="https://x.com/rpnickson/status/2135098660941914228">@rpnickson</a> · <a href="./prompts/x-111.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 25.3K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-112.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-112-58619cf1e80c.webp" alt="Interactive 3D New York City map with landmarks and..." width="100%"></a><br>
+<a href="./prompts/x-112.md"><strong>Interactive 3D New York City map with landmarks and...</strong></a><br>
+<a href="https://x.com/nateparrott/status/2135101865327301015">@nateparrott</a> · <a href="./prompts/x-112.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 13.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-113.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-113-bb540686ed5e.webp" alt="One-shotting the Pelican on a Bicycle benchmark as..." width="100%"></a><br>
+<a href="./prompts/x-113.md"><strong>One-shotting the Pelican on a Bicycle benchmark as...</strong></a><br>
+<a href="https://x.com/markletree/status/2135099137729478805">@markletree</a> · <a href="./prompts/x-113.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 33.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-114.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-114-507e1c3ab07d.webp" alt="Claude 3D Builds end-to-end demo" width="100%"></a><br>
+<a href="./prompts/x-114.md"><strong>Claude 3D Builds end-to-end demo</strong></a><br>
+<a href="https://x.com/alexmichael/status/2135100796190765500">@alexmichael</a> · <a href="./prompts/x-114.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 14.9K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-115.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-115-448c2efb7ebd.webp" alt="Realistic 3D rallycross race with custom license..." width="100%"></a><br>
+<a href="./prompts/x-115.md"><strong>Realistic 3D rallycross race with custom license...</strong></a><br>
+<a href="https://x.com/keydol123/status/2135122663966486929">@keydol123</a> · <a href="./prompts/x-115.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 20.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-116.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-116-7ed5c49e5363.webp" alt="Space capsule cinematic modeled via Blender..." width="100%"></a><br>
+<a href="./prompts/x-116.md"><strong>Space capsule cinematic modeled via Blender...</strong></a><br>
+<a href="https://x.com/Klonzu/status/2135131404153561154">@Klonzu</a> · <a href="./prompts/x-116.md">Details</a><br>
+<sub>GA · Blender · 7.6K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-117.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-117-bac4c82f6a05.webp" alt="Hollow-book Odyssey chess set with Trojan horse..." width="100%"></a><br>
+<a href="./prompts/x-117.md"><strong>Hollow-book Odyssey chess set with Trojan horse...</strong></a><br>
+<a href="https://x.com/0xaneri/status/2135132775699333357">@0xaneri</a> · <a href="./prompts/x-117.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 3.5K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-118.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-118-fc5a047eaac2.webp" alt="Procedural 3D Gaussian Splats scene in Three.js..." width="100%"></a><br>
+<a href="./prompts/x-118.md"><strong>Procedural 3D Gaussian Splats scene in Three.js...</strong></a><br>
+<a href="https://x.com/loktar00/status/2135122753858502668">@loktar00</a> · <a href="./prompts/x-118.md">Details</a><br>
+<sub>GA · Three.js · 3.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-119.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-119-16b920b42f55.webp" alt="One-shot 2,920-line HTML Three.js NYC at golden..." width="100%"></a><br>
+<a href="./prompts/x-119.md"><strong>One-shot 2,920-line HTML Three.js NYC at golden...</strong></a><br>
+<a href="https://x.com/aipulseda1ly/status/2135130750949208214">@aipulseda1ly</a> · <a href="./prompts/x-119.md">Details</a><br>
+<sub>GA · Three.js · 3.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-120.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp" alt="Working 3.5:1 involute planetary gearbox coded..." width="100%"></a><br>
+<a href="./prompts/x-120.md"><strong>Working 3.5:1 involute planetary gearbox coded...</strong></a><br>
+<a href="https://x.com/KuusiToni/status/2135103582558970057">@KuusiToni</a> · <a href="./prompts/x-120.md">Details</a><br>
+<sub>GA · CAD / 3D Print · 2.5K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-121.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-121-229f763d6655.webp" alt="7.6M-polygon Blender rally car across 1,935 parts..." width="100%"></a><br>
+<a href="./prompts/x-121.md"><strong>7.6M-polygon Blender rally car across 1,935 parts...</strong></a><br>
+<a href="https://x.com/matthewabides/status/2135196244297613421">@matthewabides</a> · <a href="./prompts/x-121.md">Details</a><br>
+<sub>GA · Blender · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-122.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-122-94b4ec4c540c.webp" alt="Blender needle-felted village: 3.1M procedural fibers" width="100%"></a><br>
+<a href="./prompts/x-122.md"><strong>Blender needle-felted village: 3.1M procedural fibers</strong></a><br>
+<a href="https://x.com/kaireceipts/status/2135192460888559752">@kaireceipts</a> · <a href="./prompts/x-122.md">Details</a><br>
+<sub>GA · Blender · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-29.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-29-64fadb071db0.webp" alt="Saturn Asteroid Portal 3D Film" width="100%"></a><br>
 <a href="./prompts/x-29.md"><strong>Saturn Asteroid Portal 3D Film</strong></a><br>
 <a href="https://x.com/Octoberry/status/2130303642154549535">@Octoberry</a> · <a href="./prompts/x-29.md">Details</a><br>
-<sub>Three.js · 72.0K views</sub>
+<sub>Archive · Three.js · 72.0K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-03.md"><img src="./assets/thumbs/x-03.webp" alt="The Tea Ride: 81.6s 3D Film" width="100%"></a><br>
+<a href="./prompts/x-03.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-03-65aa1bfd580f.webp" alt="The Tea Ride: 81.6s 3D Film" width="100%"></a><br>
 <a href="./prompts/x-03.md"><strong>The Tea Ride: 81.6s 3D Film</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125253343480275008">@chetaslua</a> · <a href="./prompts/x-03.md">Details</a><br>
-<sub>Three.js · 525.2K views</sub>
+<sub>Archive · Three.js · 525.2K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-27.md"><img src="./assets/thumbs/x-27.webp" alt="Sunset Pirate Ship 3D Scene" width="100%"></a><br>
+<a href="./prompts/x-27.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-27-c4ff2345120f.webp" alt="Sunset Pirate Ship 3D Scene" width="100%"></a><br>
 <a href="./prompts/x-27.md"><strong>Sunset Pirate Ship 3D Scene</strong></a><br>
 <a href="https://x.com/notjazii/status/2125249122685129131">@notjazii</a> · <a href="./prompts/x-27.md">Details</a><br>
-<sub>Three.js · 176.5K views</sub>
+<sub>Archive · Three.js · 176.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-36.md"><img src="./assets/thumbs/x-36.webp" alt="Dodge Tomahawk 3D Concept Render" width="100%"></a><br>
+<a href="./prompts/x-36.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-36-6f6ef617a3fa.webp" alt="Dodge Tomahawk 3D Concept Render" width="100%"></a><br>
 <a href="./prompts/x-36.md"><strong>Dodge Tomahawk 3D Concept Render</strong></a><br>
 <a href="https://x.com/exploraX_/status/2127456306814386571">@exploraX_</a> · <a href="./prompts/x-36.md">Details</a><br>
-<sub>Three.js / 3D Rendering · 2.7K views</sub>
+<sub>Archive · Three.js / 3D Rendering · 2.7K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-28.md"><img src="./assets/thumbs/x-28.webp" alt="Entire 3D Sci-Fi World in 2h" width="100%"></a><br>
+<a href="./prompts/x-28.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-28-d8973283de52.webp" alt="Entire 3D Sci-Fi World in 2h" width="100%"></a><br>
 <a href="./prompts/x-28.md"><strong>Entire 3D Sci-Fi World in 2h</strong></a><br>
 <a href="https://x.com/Ainthropos/status/2127051476904063206">@Ainthropos</a> · <a href="./prompts/x-28.md">Details</a><br>
-<sub>Three.js · 175.9K views</sub>
+<sub>Archive · Three.js · 175.9K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-31.md"><img src="./assets/thumbs/x-31.webp" alt="One-Shot Three.js Live 3D City" width="100%"></a><br>
+<a href="./prompts/x-31.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-31-3594c7837e47.webp" alt="One-Shot Three.js Live 3D City" width="100%"></a><br>
 <a href="./prompts/x-31.md"><strong>One-Shot Three.js Live 3D City</strong></a><br>
 <a href="https://x.com/RezAIT00/status/2125584762710466881">@RezAIT00</a> · <a href="./prompts/x-31.md">Details</a><br>
-<sub>Three.js · 26.5K views</sub>
+<sub>Archive · Three.js · 26.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-32.md"><img src="./assets/thumbs/x-32.webp" alt="Single-HTML Voxel World Clone" width="100%"></a><br>
+<a href="./prompts/x-32.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-32-7230996eb6ae.webp" alt="Single-HTML Voxel World Clone" width="100%"></a><br>
 <a href="./prompts/x-32.md"><strong>Single-HTML Voxel World Clone</strong></a><br>
 <a href="https://x.com/intheworldofai/status/2125385407806284196">@intheworldofai</a> · <a href="./prompts/x-32.md">Details</a><br>
-<sub>Single-File HTML · 26.1K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-34.md"><img src="./assets/thumbs/x-34.webp" alt="First-Person 3D Windmill Meadow" width="100%"></a><br>
-<a href="./prompts/x-34.md"><strong>First-Person 3D Windmill Meadow</strong></a><br>
-<a href="https://x.com/notjazii/status/2125583440859037877">@notjazii</a> · <a href="./prompts/x-34.md">Details</a><br>
-<sub>Three.js · 21.1K views</sub>
+<sub>Archive · Single-File HTML · 26.1K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-35.md"><img src="./assets/thumbs/x-35.webp" alt="WWII B-25 Bomber Engine 3D" width="100%"></a><br>
+<a href="./prompts/x-34.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-34-eb67faeee183.webp" alt="First-Person 3D Windmill Meadow" width="100%"></a><br>
+<a href="./prompts/x-34.md"><strong>First-Person 3D Windmill Meadow</strong></a><br>
+<a href="https://x.com/notjazii/status/2125583440859037877">@notjazii</a> · <a href="./prompts/x-34.md">Details</a><br>
+<sub>Archive · Three.js · 21.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-35.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-35-dade0831eef9.webp" alt="WWII B-25 Bomber Engine 3D" width="100%"></a><br>
 <a href="./prompts/x-35.md"><strong>WWII B-25 Bomber Engine 3D</strong></a><br>
 <a href="https://x.com/exploraX_/status/2128152511726891075">@exploraX_</a> · <a href="./prompts/x-35.md">Details</a><br>
-<sub>Three.js · 4.0K views</sub>
+<sub>Archive · Three.js · 4.0K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-33.md"><img src="./assets/thumbs/x-33.webp" alt="Leopard 2A7 3D Tank Build" width="100%"></a><br>
+<a href="./prompts/x-33.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-33-827ae398cb4f.webp" alt="Leopard 2A7 3D Tank Build" width="100%"></a><br>
 <a href="./prompts/x-33.md"><strong>Leopard 2A7 3D Tank Build</strong></a><br>
 <a href="https://x.com/vib3coded/status/2126070591015026855">@vib3coded</a> · <a href="./prompts/x-33.md">Details</a><br>
-<sub>Three.js / Procedural 3D · 23.1K views</sub>
+<sub>Archive · Three.js / Procedural 3D · 23.1K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-01.md"><img src="./assets/thumbs/x-01.webp" alt="Custom WebGPU Renderer From Scratch" width="100%"></a><br>
+<a href="./prompts/x-01.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-01-74d6f2ffa68b.webp" alt="Custom WebGPU Renderer From Scratch" width="100%"></a><br>
 <a href="./prompts/x-01.md"><strong>Custom WebGPU Renderer From Scratch</strong></a><br>
 <a href="https://x.com/RezAIT00/status/2125766502985224495">@RezAIT00</a> · <a href="./prompts/x-01.md">Details</a><br>
-<sub>WebGPU · 2026-11-26</sub>
+<sub>Archive · WebGPU · 2026-11-26</sub>
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 | ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
 | `x-02` | 2026-11-26 | [@sonuv_dev](https://x.com/sonuv_dev/status/2125956769000415519) — **100m Tidal Wave WebGPU Sequence** | `WebGPU`, `Native JavaScript`, `Procedural Shaders` | [Details](./prompts/x-02.md) |
-| `x-04` | 2026-12-08 | [@phosphenq](https://x.com/phosphenq/status/2130280345501143433) — **Prompt teardown of December stealth** | `Three.js`, `Single-File HTML`, `Blender Python` | [Details](./prompts/x-04.md) |
+| `x-04` | 2026-12-08 | [@phosphenq](https://x.com/phosphenq/status/2130280345501143433) — **Prompt teardown of December stealth checkpoints: Sky** | `Three.js`, `Single-File HTML`, `Blender Python` | [Details](./prompts/x-04.md) |
 
-## SVG Motion & Pure-Code Films
+## Physics Simulation
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-07.md"><img src="./assets/thumbs/x-07.webp" alt="Phoenix Pure-Code Particle Animation" width="100%"></a><br>
+<a href="./prompts/x-123.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-123-b7301fdd669c.webp" alt="26 letters evolve to walk and race in a physics..." width="100%"></a><br>
+<a href="./prompts/x-123.md"><strong>26 letters evolve to walk and race in a physics...</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145195868155910">@claudeai</a> · <a href="./prompts/x-123.md">Details</a><br>
+<sub>Official · Physics Engine · 308.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-124.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-124-3d21f92f834b.webp" alt="Official hardware simulation" width="100%"></a><br>
+<a href="./prompts/x-124.md"><strong>Official hardware simulation</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145209017118991">@claudeai</a> · <a href="./prompts/x-124.md">Details</a><br>
+<sub>Official · Physics Engine · 10.5K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-125.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-125-9b0a52a3ab3b.webp" alt="3D pixel-art browser flight simulator with..." width="100%"></a><br>
+<a href="./prompts/x-125.md"><strong>3D pixel-art browser flight simulator with...</strong></a><br>
+<a href="https://x.com/vib3coded/status/2135111568174055601">@vib3coded</a> · <a href="./prompts/x-125.md">Details</a><br>
+<sub>GA · Physics Engine · 16.2K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-126.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-126-263706d39123.webp" alt="Slow-motion multi-phenomenon physics reel" width="100%"></a><br>
+<a href="./prompts/x-126.md"><strong>Slow-motion multi-phenomenon physics reel</strong></a><br>
+<a href="https://x.com/alexmichael/status/2135099854766682270">@alexmichael</a> · <a href="./prompts/x-126.md">Details</a><br>
+<sub>GA · Physics Engine · 61.6K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-127.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-127-c9b30ccd2d69.webp" alt="Third-person samurai combat cloth physics comparison" width="100%"></a><br>
+<a href="./prompts/x-127.md"><strong>Third-person samurai combat cloth physics comparison</strong></a><br>
+<a href="https://x.com/birmeya/status/2135121008453710057">@birmeya</a> · <a href="./prompts/x-127.md">Details</a><br>
+<sub>GA · Physics Engine · 6.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-128.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-128-01a18af91fc2.webp" alt="Colored-pencil 3D Formula 1 racer with 240 Hz..." width="100%"></a><br>
+<a href="./prompts/x-128.md"><strong>Colored-pencil 3D Formula 1 racer with 240 Hz...</strong></a><br>
+<a href="https://x.com/vib3coded/status/2135143573309772287">@vib3coded</a> · <a href="./prompts/x-128.md">Details</a><br>
+<sub>GA · Three.js · 3.1K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-129.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-129-30511916b2d6.webp" alt="Emerald Wave ocean physics benchmark" width="100%"></a><br>
+<a href="./prompts/x-129.md"><strong>Emerald Wave ocean physics benchmark</strong></a><br>
+<a href="https://x.com/EnvolDev/status/2135148353919050235">@EnvolDev</a> · <a href="./prompts/x-129.md">Details</a><br>
+<sub>GA · Physics Engine · 13.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-130.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-130-e6ba1e554755.webp" alt="Fire-breathing 3D dragon particle simulation" width="100%"></a><br>
+<a href="./prompts/x-130.md"><strong>Fire-breathing 3D dragon particle simulation</strong></a><br>
+<a href="https://x.com/RetroChainer/status/2135108303512273152">@RetroChainer</a> · <a href="./prompts/x-130.md">Details</a><br>
+<sub>GA · Single-File HTML · 6.7K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-131.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-131-e59abc6b0395.webp" alt="Sub-1-minute single-HTML interactive 3D physics..." width="100%"></a><br>
+<a href="./prompts/x-131.md"><strong>Sub-1-minute single-HTML interactive 3D physics...</strong></a><br>
+<a href="https://x.com/samuel_spitz/status/2135124939078574419">@samuel_spitz</a> · <a href="./prompts/x-131.md">Details</a><br>
+<sub>GA · WebGL · 1.1K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-132.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-132-fe6e84bec7de.webp" alt="Interactive physical placement and real-world scale..." width="100%"></a><br>
+<a href="./prompts/x-132.md"><strong>Interactive physical placement and real-world scale...</strong></a><br>
+<a href="https://x.com/TeslaEnthusist/status/2135123977442078995">@TeslaEnthusist</a> · <a href="./prompts/x-132.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-133.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-133-e7702bc0d82e.webp" alt="Realistic tactical war physics simulation built..." width="100%"></a><br>
+<a href="./prompts/x-133.md"><strong>Realistic tactical war physics simulation built...</strong></a><br>
+<a href="https://x.com/ForkedPush/status/2135180160970145794">@ForkedPush</a> · <a href="./prompts/x-133.md">Details</a><br>
+<sub>GA · WebGL · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-134.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-134-a018e42e066c.webp" alt="Code-generated Navier-Stokes fluid physics..." width="100%"></a><br>
+<a href="./prompts/x-134.md"><strong>Code-generated Navier-Stokes fluid physics...</strong></a><br>
+<a href="https://x.com/aollivier82/status/2135164453486539252">@aollivier82</a> · <a href="./prompts/x-134.md">Details</a><br>
+<sub>GA · Physics Engine · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-135.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-135-0e11cb42040a.webp" alt="Single reference image to controllable Blender..." width="100%"></a><br>
+<a href="./prompts/x-135.md"><strong>Single reference image to controllable Blender...</strong></a><br>
+<a href="https://x.com/edgecase411/status/2135192190926410018">@edgecase411</a> · <a href="./prompts/x-135.md">Details</a><br>
+<sub>GA · Blender · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-136.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-136-a778180de0e9.webp" alt="550 KB zero-asset single-HTML god simulation with..." width="100%"></a><br>
+<a href="./prompts/x-136.md"><strong>550 KB zero-asset single-HTML god simulation with...</strong></a><br>
+<a href="https://x.com/ediz_mercan/status/2135188130395234750">@ediz_mercan</a> · <a href="./prompts/x-136.md">Details</a><br>
+<sub>GA · Single-File HTML · 1.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-137.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-137-d7fb15a06ae1.webp" alt="Self-printing 3D JavaScript physics simulation quine" width="100%"></a><br>
+<a href="./prompts/x-137.md"><strong>Self-printing 3D JavaScript physics simulation quine</strong></a><br>
+<a href="https://x.com/avontell/status/2135177329244844324">@avontell</a> · <a href="./prompts/x-137.md">Details</a><br>
+<sub>GA · Physics Engine · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-138.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-138-9e3c16542d19.webp" alt="One million falling balls GPU fluid wave" width="100%"></a><br>
+<a href="./prompts/x-138.md"><strong>One million falling balls GPU fluid wave</strong></a><br>
+<a href="https://x.com/ScarletKc/status/2135175346899263573">@ScarletKc</a> · <a href="./prompts/x-138.md">Details</a><br>
+<sub>GA · Blender · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-139.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-139-d6417f9668ef.webp" alt="Diegetic physics landing page" width="100%"></a><br>
+<a href="./prompts/x-139.md"><strong>Diegetic physics landing page</strong></a><br>
+<a href="https://x.com/satvikps/status/2135194700147785895">@satvikps</a> · <a href="./prompts/x-139.md">Details</a><br>
+<sub>GA · Physics Engine · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+## Animation, SVG, Canvas and WebGPU Films
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-140.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-140-99b19e47be64.webp" alt="Official continuous code zoom from a redwood..." width="100%"></a><br>
+<a href="./prompts/x-140.md"><strong>Official continuous code zoom from a redwood...</strong></a><br>
+<a href="https://x.com/claudeai/status/2135097194029949001">@claudeai</a> · <a href="./prompts/x-140.md">Details</a><br>
+<sub>Official · Data Visualization · 829.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-141.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-141-80d3960a8692.webp" alt="Turning a static screen grab into fluid animation..." width="100%"></a><br>
+<a href="./prompts/x-141.md"><strong>Turning a static screen grab into fluid animation...</strong></a><br>
+<a href="https://x.com/0sebo/status/2135099071190991237">@0sebo</a> · <a href="./prompts/x-141.md">Details</a><br>
+<sub>GA · Physics Engine · 18.4K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-142.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-142-dc44110170bf.webp" alt="One-shot extreme Pelican Riding a Bicycle..." width="100%"></a><br>
+<a href="./prompts/x-142.md"><strong>One-shot extreme Pelican Riding a Bicycle...</strong></a><br>
+<a href="https://x.com/alexboge/status/2135183539247419886">@alexboge</a> · <a href="./prompts/x-142.md">Details</a><br>
+<sub>GA · SVG · 4.5K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-143.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-143-59fade9f4fc5.webp" alt="Sub-10-minute pure-code motion graphics animation..." width="100%"></a><br>
+<a href="./prompts/x-143.md"><strong>Sub-10-minute pure-code motion graphics animation...</strong></a><br>
+<a href="https://x.com/alexmichael/status/2135119080671564022">@alexmichael</a> · <a href="./prompts/x-143.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 1.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-144.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-144-b5afa8ba9edc.webp" alt="75-second narrative animated short film written..." width="100%"></a><br>
+<a href="./prompts/x-144.md"><strong>75-second narrative animated short film written...</strong></a><br>
+<a href="https://x.com/satyaXBT/status/2135173150866554903">@satyaXBT</a> · <a href="./prompts/x-144.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 1.6K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-145.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-145-2afde0ddcab5.webp" alt="Side-by-side Pelican Riding a Bike benchmark" width="100%"></a><br>
+<a href="./prompts/x-145.md"><strong>Side-by-side Pelican Riding a Bike benchmark</strong></a><br>
+<a href="https://x.com/markksantos/status/2135109313345864173">@markksantos</a> · <a href="./prompts/x-145.md">Details</a><br>
+<sub>GA · Data Visualization · 9.9K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-146.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-146-20b588c26d79.webp" alt="Three-way Running Fox animation benchmark" width="100%"></a><br>
+<a href="./prompts/x-146.md"><strong>Three-way Running Fox animation benchmark</strong></a><br>
+<a href="https://x.com/srikanthvaluri/status/2135112421429977351">@srikanthvaluri</a> · <a href="./prompts/x-146.md">Details</a><br>
+<sub>GA · Data Visualization · 3.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-147.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-147-3232f8a80537.webp" alt="Running red fox animated frame-by-frame in plain..." width="100%"></a><br>
+<a href="./prompts/x-147.md"><strong>Running red fox animated frame-by-frame in plain...</strong></a><br>
+<a href="https://x.com/srikanthvaluri/status/2135101644681756692">@srikanthvaluri</a> · <a href="./prompts/x-147.md">Details</a><br>
+<sub>GA · HTML5 Canvas · 2.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-148.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-148-a1decf899ffd.webp" alt="60-second emotional pure-SVG short film" width="100%"></a><br>
+<a href="./prompts/x-148.md"><strong>60-second emotional pure-SVG short film</strong></a><br>
+<a href="https://x.com/studio_yebisu/status/2135166995490656569">@studio_yebisu</a> · <a href="./prompts/x-148.md">Details</a><br>
+<sub>GA · SVG · 4.1K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-149.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-149-d251bff74acf.webp" alt="'How the Power Grid Works' educational explainer..." width="100%"></a><br>
+<a href="./prompts/x-149.md"><strong>'How the Power Grid Works' educational explainer...</strong></a><br>
+<a href="https://x.com/mikepat711/status/2135183970408988875">@mikepat711</a> · <a href="./prompts/x-149.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-150.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-150-2dd51a7de9db.webp" alt="Tactile first-person weapon reload animation built..." width="100%"></a><br>
+<a href="./prompts/x-150.md"><strong>Tactile first-person weapon reload animation built...</strong></a><br>
+<a href="https://x.com/That1AiGuy/status/2135182648779637141">@That1AiGuy</a> · <a href="./prompts/x-150.md">Details</a><br>
+<sub>GA · Data Visualization · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-151.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-151-738f60899a3c.webp" alt="37-second SaaS product launch video coded from one..." width="100%"></a><br>
+<a href="./prompts/x-151.md"><strong>37-second SaaS product launch video coded from one...</strong></a><br>
+<a href="https://x.com/khalil__ghalem/status/2135129538770124958">@khalil__ghalem</a> · <a href="./prompts/x-151.md">Details</a><br>
+<sub>GA · Data Visualization · 2026-12-21</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-152.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-152-f42e84c2f4f3.webp" alt="AA-grade humanoid character rigging and animation..." width="100%"></a><br>
+<a href="./prompts/x-152.md"><strong>AA-grade humanoid character rigging and animation...</strong></a><br>
+<a href="https://x.com/DaraChaww/status/2135192622696415632">@DaraChaww</a> · <a href="./prompts/x-152.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-153.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-153-42a07e53d3cc.webp" alt="43-second marketing film directed from a single..." width="100%"></a><br>
+<a href="./prompts/x-153.md"><strong>43-second marketing film directed from a single...</strong></a><br>
+<a href="https://x.com/Anish_m/status/2135162205041762626">@Anish_m</a> · <a href="./prompts/x-153.md">Details</a><br>
+<sub>GA · UI / CSS · 2.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-154.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-154-f00e3a52d0d7.webp" alt="One-shot F-35 fighter jet procedural animation..." width="100%"></a><br>
+<a href="./prompts/x-154.md"><strong>One-shot F-35 fighter jet procedural animation...</strong></a><br>
+<a href="https://x.com/__poopsy/status/2135185318106304562">@__poopsy</a> · <a href="./prompts/x-154.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-155.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-155-b7552c18616b.webp" alt="46-second New Year's Eve snowy harbor town film in..." width="100%"></a><br>
+<a href="./prompts/x-155.md"><strong>46-second New Year's Eve snowy harbor town film in...</strong></a><br>
+<a href="https://x.com/oziyavvo/status/2135156323280941237">@oziyavvo</a> · <a href="./prompts/x-155.md">Details</a><br>
+<sub>GA · Three.js · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-07.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-07-532d68e1be40.webp" alt="Phoenix Pure-Code Particle Animation" width="100%"></a><br>
 <a href="./prompts/x-07.md"><strong>Phoenix Pure-Code Particle Animation</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125226204764733481">@chetaslua</a> · <a href="./prompts/x-07.md">Details</a><br>
-<sub>HTML/CSS/JS · 397.4K views</sub>
+<sub>Archive · HTML/CSS/JS · 397.4K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-50.md"><img src="./assets/thumbs/x-50.webp" alt="Whale Cloud Harbor Vector Triptych" width="100%"></a><br>
+<a href="./prompts/x-50.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-50-0d843025fa7a.webp" alt="Whale Cloud Harbor Vector Triptych" width="100%"></a><br>
 <a href="./prompts/x-50.md"><strong>Whale Cloud Harbor Vector Triptych</strong></a><br>
 <a href="https://x.com/legit_api/status/2125226009444110536">@legit_api</a> · <a href="./prompts/x-50.md">Details</a><br>
-<sub>SVG · 10.0K views</sub>
+<sub>Archive · SVG · 10.0K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-41.md"><img src="./assets/thumbs/x-41.webp" alt="Aurora Glacial Lake Procedural Art" width="100%"></a><br>
+<a href="./prompts/x-41.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-41-b878b26053c6.webp" alt="Aurora Glacial Lake Procedural Art" width="100%"></a><br>
 <a href="./prompts/x-41.md"><strong>Aurora Glacial Lake Procedural Art</strong></a><br>
 <a href="https://x.com/blueemi99/status/2125271089031070098">@blueemi99</a> · <a href="./prompts/x-41.md">Details</a><br>
-<sub>SVG · 48.8K views</sub>
+<sub>Archive · SVG · 48.8K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-48.md"><img src="./assets/thumbs/x-48.webp" alt="Xbox Controller in Pure SVG" width="100%"></a><br>
+<a href="./prompts/x-48.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-48-64627d43253a.webp" alt="Xbox Controller in Pure SVG" width="100%"></a><br>
 <a href="./prompts/x-48.md"><strong>Xbox Controller in Pure SVG</strong></a><br>
 <a href="https://x.com/chetaslua/status/2127719634229219588">@chetaslua</a> · <a href="./prompts/x-48.md">Details</a><br>
-<sub>Pure SVG · 21.7K views</sub>
+<sub>Archive · Pure SVG · 21.7K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-54.md"><img src="./assets/thumbs/x-54.webp" alt="Cyberpunk Neon Rain Action Short" width="100%"></a><br>
+<a href="./prompts/x-54.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-54-2d8f15028c30.webp" alt="Cyberpunk Neon Rain Action Short" width="100%"></a><br>
 <a href="./prompts/x-54.md"><strong>Cyberpunk Neon Rain Action Short</strong></a><br>
 <a href="https://x.com/seeconvm/status/2125952796251861416">@seeconvm</a> · <a href="./prompts/x-54.md">Details</a><br>
-<sub>Single-File HTML · 1.8K views</sub>
+<sub>Archive · Single-File HTML · 1.8K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-53.md"><img src="./assets/thumbs/x-53.webp" alt="Coastal Pelican Bicycle Vector Art" width="100%"></a><br>
+<a href="./prompts/x-53.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-53-c22bd0d16b7a.webp" alt="Coastal Pelican Bicycle Vector Art" width="100%"></a><br>
 <a href="./prompts/x-53.md"><strong>Coastal Pelican Bicycle Vector Art</strong></a><br>
 <a href="https://x.com/blueemi99/status/2125232783631216905">@blueemi99</a> · <a href="./prompts/x-53.md">Details</a><br>
-<sub>SVG · 4.3K views</sub>
+<sub>Archive · SVG · 4.3K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-43.md"><img src="./assets/thumbs/x-43.webp" alt="Editing Reality: Sunset 3D Skyline" width="100%"></a><br>
+<a href="./prompts/x-43.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-43-99de72aac31a.webp" alt="Editing Reality: Sunset 3D Skyline" width="100%"></a><br>
 <a href="./prompts/x-43.md"><strong>Editing Reality: Sunset 3D Skyline</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2125578816529805529">@pankajkumar_dev</a> · <a href="./prompts/x-43.md">Details</a><br>
-<sub>HTML/CSS/JS · 46.1K views</sub>
+<sub>Archive · HTML/CSS/JS · 46.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-38.md"><img src="./assets/thumbs/x-38.webp" alt="Pelican Riding a Bicycle Animation" width="100%"></a><br>
+<a href="./prompts/x-38.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-38-7bc6c73bf2fc.webp" alt="Pelican Riding a Bicycle Animation" width="100%"></a><br>
 <a href="./prompts/x-38.md"><strong>Pelican Riding a Bicycle Animation</strong></a><br>
 <a href="https://x.com/notjazii/status/2125235869716287677">@notjazii</a> · <a href="./prompts/x-38.md">Details</a><br>
-<sub>SVG · 120.4K views</sub>
+<sub>Archive · SVG · 120.4K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-45.md"><img src="./assets/thumbs/x-45.webp" alt="78s Three.js Multi-Agent Anime Fight" width="100%"></a><br>
+<a href="./prompts/x-45.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-45-61df77f24082.webp" alt="78s Three.js Multi-Agent Anime Fight" width="100%"></a><br>
 <a href="./prompts/x-45.md"><strong>78s Three.js Multi-Agent Anime Fight</strong></a><br>
 <a href="https://x.com/anstapnever/status/2125334916305231885">@anstapnever</a> · <a href="./prompts/x-45.md">Details</a><br>
-<sub>Three.js · 30.6K views</sub>
+<sub>Archive · Three.js · 30.6K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-49.md"><img src="./assets/thumbs/x-49.webp" alt="7-Agent Painterly Cave Short Film" width="100%"></a><br>
+<a href="./prompts/x-49.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-49-92afd8eb8def.webp" alt="7-Agent Painterly Cave Short Film" width="100%"></a><br>
 <a href="./prompts/x-49.md"><strong>7-Agent Painterly Cave Short Film</strong></a><br>
 <a href="https://x.com/anstapnever/status/2126775685859721314">@anstapnever</a> · <a href="./prompts/x-49.md">Details</a><br>
-<sub>Multi-Agent Pipeline · 16.8K views</sub>
+<sub>Archive · Multi-Agent Pipeline · 16.8K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-40.md"><img src="./assets/thumbs/x-40.webp" alt="Painterly Pure-Code Emotional Short" width="100%"></a><br>
+<a href="./prompts/x-40.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-40-bdd0f5ad4071.webp" alt="Painterly Pure-Code Emotional Short" width="100%"></a><br>
 <a href="./prompts/x-40.md"><strong>Painterly Pure-Code Emotional Short</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125288009990103316">@chetaslua</a> · <a href="./prompts/x-40.md">Details</a><br>
-<sub>HTML5 Canvas · 67.8K views</sub>
+<sub>Archive · HTML5 Canvas · 67.8K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-39.md"><img src="./assets/thumbs/x-39.webp" alt="Pure-Code Raindrop &amp; Anime Short" width="100%"></a><br>
+<a href="./prompts/x-39.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-39-84cb9a058222.webp" alt="Pure-Code Raindrop &amp; Anime Short" width="100%"></a><br>
 <a href="./prompts/x-39.md"><strong>Pure-Code Raindrop &amp; Anime Short</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125533613907382396">@chetaslua</a> · <a href="./prompts/x-39.md">Details</a><br>
-<sub>HTML5 Canvas · 118.9K views</sub>
+<sub>Archive · HTML5 Canvas · 118.9K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-06.md"><img src="./assets/thumbs/x-06.webp" alt="Pure-Code Anime With Procedural Audio" width="100%"></a><br>
+<a href="./prompts/x-06.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-06-c5787d7067de.webp" alt="Pure-Code Anime With Procedural Audio" width="100%"></a><br>
 <a href="./prompts/x-06.md"><strong>Pure-Code Anime With Procedural Audio</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125331978891461023">@chetaslua</a> · <a href="./prompts/x-06.md">Details</a><br>
-<sub>HTML5 Canvas · 740.1K views</sub>
+<sub>Archive · HTML5 Canvas · 740.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-08.md"><img src="./assets/thumbs/x-08.webp" alt="Hands-on impressions: SVG polish, lighting" width="100%"></a><br>
-<a href="./prompts/x-08.md"><strong>Hands-on impressions: SVG polish, lighting</strong></a><br>
+<a href="./prompts/x-08.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-08-7c8c00c77df8.webp" alt="Hands-on impressions: SVG polish, lighting details" width="100%"></a><br>
+<a href="./prompts/x-08.md"><strong>Hands-on impressions: SVG polish, lighting details</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2125312581812498477">@pankajkumar_dev</a> · <a href="./prompts/x-08.md">Details</a><br>
-<sub>SVG · 2026-11-24</sub>
+<sub>Archive · SVG · 2026-11-24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-37.md"><img src="./assets/thumbs/x-37.webp" alt="711K-view spoof Anthropic launch ad for" width="100%"></a><br>
-<a href="./prompts/x-37.md"><strong>711K-view spoof Anthropic launch ad for</strong></a><br>
+<a href="./prompts/x-37.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-37-998ffe0a2e77.webp" alt="711K-view spoof Anthropic launch ad for Claude" width="100%"></a><br>
+<a href="./prompts/x-37.md"><strong>711K-view spoof Anthropic launch ad for Claude</strong></a><br>
 <a href="https://x.com/shneural/status/2125658847323017291">@shneural</a> · <a href="./prompts/x-37.md">Details</a><br>
-<sub>Motion Graphics Code · 711.2K views</sub>
+<sub>Archive · Motion Graphics Code · 711.2K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-42.md"><img src="./assets/thumbs/x-42.webp" alt="Day-1 Claude Code sighting: hyper-detailed" width="100%"></a><br>
-<a href="./prompts/x-42.md"><strong>Day-1 Claude Code sighting: hyper-detailed</strong></a><br>
+<a href="./prompts/x-42.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-42-2ebb46d19a74.webp" alt="Day-1 Claude Code sighting: hyper-detailed pelican" width="100%"></a><br>
+<a href="./prompts/x-42.md"><strong>Day-1 Claude Code sighting: hyper-detailed pelican</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125182766501564598">@chetaslua</a> · <a href="./prompts/x-42.md">Details</a><br>
-<sub>Claude Code · 46.7K views</sub>
+<sub>Archive · Claude Code · 46.7K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-44.md"><img src="./assets/thumbs/x-44.webp" alt="2D stick-figure martial arts choreography" width="100%"></a><br>
-<a href="./prompts/x-44.md"><strong>2D stick-figure martial arts choreography</strong></a><br>
+<a href="./prompts/x-44.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-44-03a290b26b63.webp" alt="2D stick-figure martial arts choreography animation" width="100%"></a><br>
+<a href="./prompts/x-44.md"><strong>2D stick-figure martial arts choreography animation</strong></a><br>
 <a href="https://x.com/legit_api/status/2125613576396104034">@legit_api</a> · <a href="./prompts/x-44.md">Details</a><br>
-<sub>HTML5 Canvas · 32.1K views</sub>
+<sub>Archive · HTML5 Canvas · 32.1K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-46.md"><img src="./assets/thumbs/x-46.webp" alt="Minimal showreel prompt yields zero-AI-slop" width="100%"></a><br>
-<a href="./prompts/x-46.md"><strong>Minimal showreel prompt yields zero-AI-slop</strong></a><br>
+<a href="./prompts/x-46.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-46-38bf66b8956a.webp" alt="Minimal showreel prompt yields zero-AI-slop editorial" width="100%"></a><br>
+<a href="./prompts/x-46.md"><strong>Minimal showreel prompt yields zero-AI-slop editorial</strong></a><br>
 <a href="https://x.com/shneural/status/2125609960952242194">@shneural</a> · <a href="./prompts/x-46.md">Details</a><br>
-<sub>HTML/CSS/JS · 23.5K views</sub>
+<sub>Archive · HTML/CSS/JS · 23.5K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-47.md"><img src="./assets/thumbs/x-47.webp" alt="Single-HTML pure-code music animation recreating" width="100%"></a><br>
-<a href="./prompts/x-47.md"><strong>Single-HTML pure-code music animation recreating</strong></a><br>
+<a href="./prompts/x-47.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-47-3187c00bdc86.webp" alt="Single-HTML pure-code music animation recreating a" width="100%"></a><br>
+<a href="./prompts/x-47.md"><strong>Single-HTML pure-code music animation recreating a</strong></a><br>
 <a href="https://x.com/notjazii/status/2125517704031621562">@notjazii</a> · <a href="./prompts/x-47.md">Details</a><br>
-<sub>Single-File HTML · 21.9K views</sub>
+<sub>Archive · Single-File HTML · 21.9K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-51.md"><img src="./assets/thumbs/x-51.webp" alt="Dec 3 checkpoint test: self-directed What" width="100%"></a><br>
-<a href="./prompts/x-51.md"><strong>Dec 3 checkpoint test: self-directed What</strong></a><br>
+<a href="./prompts/x-51.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-51-b91e58f6886f.webp" alt="Dec 3 checkpoint test: self-directed What if" width="100%"></a><br>
+<a href="./prompts/x-51.md"><strong>Dec 3 checkpoint test: self-directed What if</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2128483793573163158">@pankajkumar_dev</a> · <a href="./prompts/x-51.md">Details</a><br>
-<sub>Agentic Video Assembly · 7.4K views</sub>
+<sub>Archive · Agentic Video Assembly · 7.4K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-52.md"><img src="./assets/thumbs/x-52.webp" alt="THE WORLD IN REVERSE: Opus 5.6" width="100%"></a><br>
-<a href="./prompts/x-52.md"><strong>THE WORLD IN REVERSE: Opus 5.6</strong></a><br>
+<a href="./prompts/x-52.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-52-ae232d1df14f.webp" alt="THE WORLD IN REVERSE: Opus 5.6 directs" width="100%"></a><br>
+<a href="./prompts/x-52.md"><strong>THE WORLD IN REVERSE: Opus 5.6 directs</strong></a><br>
 <a href="https://x.com/pankajkumar_dev/status/2127994091267100914">@pankajkumar_dev</a> · <a href="./prompts/x-52.md">Details</a><br>
-<sub>Claude Code / Tool Use · 4.5K views</sub>
-</td>
-</tr>
-</table>
-
-| ID | Date | Creator & Case | Tech Stack | Details |
-| --- | --- | --- | --- | --- |
-| `x-05` | 2026-11-25 | [@fluxxrider](https://x.com/fluxxrider/status/2125622238481371372) — **The Last Boring Slide: 12.8M-view** | `Claude Artifacts`, `HTML/CSS/JS`, `Interactive SVG` | [Details](./prompts/x-05.md) |
-
-## Interactive Apps & Playable Games
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/x-56.md"><img src="./assets/thumbs/x-56.webp" alt="Desert Gas Station UI &amp; Scene" width="100%"></a><br>
-<a href="./prompts/x-56.md"><strong>Desert Gas Station UI &amp; Scene</strong></a><br>
-<a href="https://x.com/EnvolDev/status/2125346684997914869">@EnvolDev</a> · <a href="./prompts/x-56.md">Details</a><br>
-<sub>Frontend UI · 53.5K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-57.md"><img src="./assets/thumbs/x-57.webp" alt="Iron Meridian Playable Space Game" width="100%"></a><br>
-<a href="./prompts/x-57.md"><strong>Iron Meridian Playable Space Game</strong></a><br>
-<a href="https://x.com/Octoberry/status/2129954704050295031">@Octoberry</a> · <a href="./prompts/x-57.md">Details</a><br>
-<sub>HTML5 / Three.js Game · 21.1K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-58.md"><img src="./assets/thumbs/x-58.webp" alt="20-Word Prompt Tower Defense Game" width="100%"></a><br>
-<a href="./prompts/x-58.md"><strong>20-Word Prompt Tower Defense Game</strong></a><br>
-<a href="https://x.com/Mr_Salio/status/2125222399809409109">@Mr_Salio</a> · <a href="./prompts/x-58.md">Details</a><br>
-<sub>HTML5 Canvas / JS · 6.8K views</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/x-60.md"><img src="./assets/thumbs/x-60.webp" alt="Dec 8 UI observation: live" width="100%"></a><br>
-<a href="./prompts/x-60.md"><strong>Dec 8 UI observation: live</strong></a><br>
-<a href="https://x.com/follistatindev/status/2130431874229059593">@follistatindev</a> · <a href="./prompts/x-60.md">Details</a><br>
-<sub>Claude Interactive Preview · 2026-12-08</sub>
+<sub>Archive · Claude Code / Tool Use · 4.5K views</sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -288,382 +609,765 @@
 
 | ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
-| `x-55` | 2026-11-27 | [@RitOnchain](https://x.com/RitOnchain/status/2126360158188306656) — **1.33M-view viral interactive Claude Artifact** | `Claude Artifacts`, `Interactive HTML/CSS/JS`, `Motion Presentation` | [Details](./prompts/x-55.md) |
-| `x-59` | 2026-11-24 | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ/status/2125334723287515197) — **Aether OS: browser operating system** | `Claude Artifacts`, `Browser OS Simulation`, `Virtual Filesystem` | [Details](./prompts/x-59.md) |
+| `x-05` | 2026-11-25 | [@fluxxrider](https://x.com/fluxxrider/status/2125622238481371372) — **The Last Boring Slide: 12.8M-view self-editing** | `Claude Artifacts`, `HTML/CSS/JS`, `Interactive SVG` | [Details](./prompts/x-05.md) |
 
-## Coding Agents, MCP & 3D Pipelines
+## Frontend and UI Design
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-62.md"><img src="./assets/thumbs/x-62.webp" alt="Clockwork Victorian Street 3D Scene" width="100%"></a><br>
+<a href="./prompts/x-157.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-157-403e2171d6ad.webp" alt="Official design showcase" width="100%"></a><br>
+<a href="./prompts/x-157.md"><strong>Official design showcase</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145207641317587">@claudeai</a> · <a href="./prompts/x-157.md">Details</a><br>
+<sub>Official · UI / CSS · 10.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-159.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp" alt="Official sketch-to-app" width="100%"></a><br>
+<a href="./prompts/x-159.md"><strong>Official sketch-to-app</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145202864337094">@claudeai</a> · <a href="./prompts/x-159.md">Details</a><br>
+<sub>Official · UI / CSS · 13.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-158.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-158-31a26dde5bb6.webp" alt="Reimagining 12 everyday UI controls" width="100%"></a><br>
+<a href="./prompts/x-158.md"><strong>Reimagining 12 everyday UI controls</strong></a><br>
+<a href="https://x.com/alexmichael/status/2135100164943569213">@alexmichael</a> · <a href="./prompts/x-158.md">Details</a><br>
+<sub>GA · UI / CSS · 2.8K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-161.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-161-d596b2d03b1e.webp" alt="Game shop UI head-to-head: Roblox Studs Shop interface" width="100%"></a><br>
+<a href="./prompts/x-161.md"><strong>Game shop UI head-to-head: Roblox Studs Shop interface</strong></a><br>
+<a href="https://x.com/DMiner_rbx/status/2135109142134046896">@DMiner_rbx</a> · <a href="./prompts/x-161.md">Details</a><br>
+<sub>GA · UI / CSS · 23.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-162.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-162-bc22ff53fd4c.webp" alt="Laravel creator Taylor Otwell builds the 'Apple..." width="100%"></a><br>
+<a href="./prompts/x-162.md"><strong>Laravel creator Taylor Otwell builds the 'Apple...</strong></a><br>
+<a href="https://x.com/taylorotwell/status/2135164484125622775">@taylorotwell</a> · <a href="./prompts/x-162.md">Details</a><br>
+<sub>GA · UI / CSS · 13.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-163.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-163-740c673213a4.webp" alt="Pure-code glassmorphism lighting and motion UI..." width="100%"></a><br>
+<a href="./prompts/x-163.md"><strong>Pure-code glassmorphism lighting and motion UI...</strong></a><br>
+<a href="https://x.com/AsaadMahmood5/status/2135127835463368902">@AsaadMahmood5</a> · <a href="./prompts/x-163.md">Details</a><br>
+<sub>GA · GLSL Shaders · 4.2K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-164.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-164-5278c4c973df.webp" alt="Opus 5.6 Frontend Test" width="100%"></a><br>
+<a href="./prompts/x-164.md"><strong>Opus 5.6 Frontend Test</strong></a><br>
+<a href="https://x.com/AdamHoltererer/status/2135120464196645020">@AdamHoltererer</a> · <a href="./prompts/x-164.md">Details</a><br>
+<sub>GA · UI / CSS · 3.4K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-165.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-165-9103c4acb90c.webp" alt="Zero-skill raw frontend landing page output from..." width="100%"></a><br>
+<a href="./prompts/x-165.md"><strong>Zero-skill raw frontend landing page output from...</strong></a><br>
+<a href="https://x.com/olegglmn/status/2135106263730225602">@olegglmn</a> · <a href="./prompts/x-165.md">Details</a><br>
+<sub>GA · UI / CSS · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-166.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-166-03651745545d.webp" alt="Open-ended 'most creative website based on your..." width="100%"></a><br>
+<a href="./prompts/x-166.md"><strong>Open-ended 'most creative website based on your...</strong></a><br>
+<a href="https://x.com/mehmet_mly/status/2135171485702721889">@mehmet_mly</a> · <a href="./prompts/x-166.md">Details</a><br>
+<sub>GA · UI / CSS · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-167.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-167-0810ff7e8835.webp" alt="One-prompt plus one-screenshot interactive..." width="100%"></a><br>
+<a href="./prompts/x-167.md"><strong>One-prompt plus one-screenshot interactive...</strong></a><br>
+<a href="https://x.com/ThAIBlueprint/status/2135114459656171976">@ThAIBlueprint</a> · <a href="./prompts/x-167.md">Details</a><br>
+<sub>GA · Claude Artifacts · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-168.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-168-b75fd23c34ba.webp" alt="Figma-to-browser pixel-art booster pack opening UI..." width="100%"></a><br>
+<a href="./prompts/x-168.md"><strong>Figma-to-browser pixel-art booster pack opening UI...</strong></a><br>
+<a href="https://x.com/Ayoubka_/status/2135178758181331258">@Ayoubka_</a> · <a href="./prompts/x-168.md">Details</a><br>
+<sub>GA · Physics Engine · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-169.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-169-8413a95323ae.webp" alt="One-shot Figma-style interactive whiteboard canvas..." width="100%"></a><br>
+<a href="./prompts/x-169.md"><strong>One-shot Figma-style interactive whiteboard canvas...</strong></a><br>
+<a href="https://x.com/Salman2301/status/2135185230868926680">@Salman2301</a> · <a href="./prompts/x-169.md">Details</a><br>
+<sub>GA · HTML5 Canvas · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-170.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-170-fbef889ae10c.webp" alt="Interactive wax-seal rooftop party invitation site..." width="100%"></a><br>
+<a href="./prompts/x-170.md"><strong>Interactive wax-seal rooftop party invitation site...</strong></a><br>
+<a href="https://x.com/ElevenCreative/status/2135171191363273146">@ElevenCreative</a> · <a href="./prompts/x-170.md">Details</a><br>
+<sub>GA · Single-File HTML · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-171.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-171-0dfe8ffa21c5.webp" alt="spotting all 7 screen differences in 6s vs Opus..." width="100%"></a><br>
+<a href="./prompts/x-171.md"><strong>spotting all 7 screen differences in 6s vs Opus...</strong></a><br>
+<a href="https://x.com/Blum_OG/status/2135143274080035285">@Blum_OG</a> · <a href="./prompts/x-171.md">Details</a><br>
+<sub>GA · UI / CSS · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+## Agentic Coding, MCP and Hardware Labs
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-172.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-172-8240c88f31c6.webp" alt="Official computer-use benchmark" width="100%"></a><br>
+<a href="./prompts/x-172.md"><strong>Official computer-use benchmark</strong></a><br>
+<a href="https://x.com/claudeai/status/2135097195284324682">@claudeai</a> · <a href="./prompts/x-172.md">Details</a><br>
+<sub>Official · Computer Use · 578.6K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-173.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-173-e8c59532d48d.webp" alt="Official embodied robotics match" width="100%"></a><br>
+<a href="./prompts/x-173.md"><strong>Official embodied robotics match</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145197570859121">@claudeai</a> · <a href="./prompts/x-173.md">Details</a><br>
+<sub>Official · Data Visualization · 63.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-174.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-174-ec38200f3f4a.webp" alt="Official hardware lab agent" width="100%"></a><br>
+<a href="./prompts/x-174.md"><strong>Official hardware lab agent</strong></a><br>
+<a href="https://x.com/claudeai/status/2135145204839497902">@claudeai</a> · <a href="./prompts/x-174.md">Details</a><br>
+<sub>Official · Claude Opus 5.6 · 13.1K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-175.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-175-51e4f19a6bb8.webp" alt="Year-in-review coding leap: Opus 4.5" width="100%"></a><br>
+<a href="./prompts/x-175.md"><strong>Year-in-review coding leap: Opus 4.5</strong></a><br>
+<a href="https://x.com/alexalbert__/status/2135100921264971953">@alexalbert__</a> · <a href="./prompts/x-175.md">Details</a><br>
+<sub>GA · Data Visualization · 1.20M views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-177.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-177-fb44af3ce338.webp" alt="iOS Simulator agentic coding benchmark" width="100%"></a><br>
+<a href="./prompts/x-177.md"><strong>iOS Simulator agentic coding benchmark</strong></a><br>
+<a href="https://x.com/blazejkustra_/status/2135114552974979192">@blazejkustra_</a> · <a href="./prompts/x-177.md">Details</a><br>
+<sub>GA · Data Visualization · 2026-12-21</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-62.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-62-5336b8329428.webp" alt="Clockwork Victorian Street 3D Scene" width="100%"></a><br>
 <a href="./prompts/x-62.md"><strong>Clockwork Victorian Street 3D Scene</strong></a><br>
 <a href="https://x.com/tuskedfriend/status/2130236664102502465">@tuskedfriend</a> · <a href="./prompts/x-62.md">Details</a><br>
-<sub>Blender Python · 183.7K views</sub>
+<sub>Archive · Blender Python · 183.7K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-66.md"><img src="./assets/thumbs/x-66.webp" alt="Blender Pixar-Style Roller Robot" width="100%"></a><br>
+<a href="./prompts/x-66.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-66-53dc514c2c3c.webp" alt="Blender Pixar-Style Roller Robot" width="100%"></a><br>
 <a href="./prompts/x-66.md"><strong>Blender Pixar-Style Roller Robot</strong></a><br>
 <a href="https://x.com/marmaduke091/status/2127462527126937820">@marmaduke091</a> · <a href="./prompts/x-66.md">Details</a><br>
-<sub>Unreal Engine 5.9 · 5.9K views</sub>
+<sub>Archive · Unreal Engine 5.9 · 5.9K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-65.md"><img src="./assets/thumbs/x-65.webp" alt="Studio Emerald SUV 3D Render" width="100%"></a><br>
+<a href="./prompts/x-65.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-65-913b415add27.webp" alt="Studio Emerald SUV 3D Render" width="100%"></a><br>
 <a href="./prompts/x-65.md"><strong>Studio Emerald SUV 3D Render</strong></a><br>
 <a href="https://x.com/shmopixbzn/status/2126823979008610332">@shmopixbzn</a> · <a href="./prompts/x-65.md">Details</a><br>
-<sub>Blender Python · 13.0K views</sub>
+<sub>Archive · Blender Python · 13.0K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-61.md"><img src="./assets/thumbs/x-61.webp" alt="793K-view viral Blender + Opus 5.6/Next" width="100%"></a><br>
-<a href="./prompts/x-61.md"><strong>793K-view viral Blender + Opus 5.6/Next</strong></a><br>
+<a href="./prompts/x-61.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-61-75a91f695226.webp" alt="793K-view viral Blender + Opus 5.6/Next pure-code" width="100%"></a><br>
+<a href="./prompts/x-61.md"><strong>793K-view viral Blender + Opus 5.6/Next pure-code</strong></a><br>
 <a href="https://x.com/chetaslua/status/2127470136512954771">@chetaslua</a> · <a href="./prompts/x-61.md">Details</a><br>
-<sub>Blender Python · 793.1K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-63.md"><img src="./assets/thumbs/x-63.webp" alt="173K-view Blender flexible-rope physics test" width="100%"></a><br>
-<a href="./prompts/x-63.md"><strong>173K-view Blender flexible-rope physics test</strong></a><br>
-<a href="https://x.com/defimeron/status/2131149331616911527">@defimeron</a> · <a href="./prompts/x-63.md">Details</a><br>
-<sub>Blender Python · 173.2K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-64.md"><img src="./assets/thumbs/x-64.webp" alt="Skeptical Blender blind test: questioning" width="100%"></a><br>
-<a href="./prompts/x-64.md"><strong>Skeptical Blender blind test: questioning</strong></a><br>
-<a href="https://x.com/ChrisGPT/status/2126074296279699733">@ChrisGPT</a> · <a href="./prompts/x-64.md">Details</a><br>
-<sub>Blender Python · 21.8K views</sub>
+<sub>Archive · Blender Python · 793.1K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-21.md"><img src="./assets/thumbs/x-21.webp" alt="Pure-code Blender nested game console" width="100%"></a><br>
-<a href="./prompts/x-21.md"><strong>Pure-code Blender nested game console</strong></a><br>
+<a href="./prompts/x-63.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-63-b901f6b8d4e8.webp" alt="173K-view Blender flexible-rope physics test: android" width="100%"></a><br>
+<a href="./prompts/x-63.md"><strong>173K-view Blender flexible-rope physics test: android</strong></a><br>
+<a href="https://x.com/defimeron/status/2131149331616911527">@defimeron</a> · <a href="./prompts/x-63.md">Details</a><br>
+<sub>Archive · Blender Python · 173.2K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-64.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-64-e650676c2139.webp" alt="Skeptical Blender blind test: questioning whether" width="100%"></a><br>
+<a href="./prompts/x-64.md"><strong>Skeptical Blender blind test: questioning whether</strong></a><br>
+<a href="https://x.com/ChrisGPT/status/2126074296279699733">@ChrisGPT</a> · <a href="./prompts/x-64.md">Details</a><br>
+<sub>Archive · Blender Python · 21.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-21.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-21-7afe62be69d7.webp" alt="Pure-code Blender nested game console simulation" width="100%"></a><br>
+<a href="./prompts/x-21.md"><strong>Pure-code Blender nested game console simulation</strong></a><br>
 <a href="https://x.com/ChrisGPT/status/2126435377409921507">@ChrisGPT</a> · <a href="./prompts/x-21.md">Details</a><br>
-<sub>Blender Python · 21.7K views</sub>
+<sub>Archive · Blender Python · 21.7K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-19.md"><img src="./assets/thumbs/x-19.webp" alt="Blender + Opus 5.6 3-prompt iteration" width="100%"></a><br>
-<a href="./prompts/x-19.md"><strong>Blender + Opus 5.6 3-prompt iteration</strong></a><br>
+<a href="./prompts/x-19.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-19-8c514a8c557f.webp" alt="Blender + Opus 5.6 3-prompt iteration proof" width="100%"></a><br>
+<a href="./prompts/x-19.md"><strong>Blender + Opus 5.6 3-prompt iteration proof</strong></a><br>
 <a href="https://x.com/0xRhinoX/status/2127816264097636454">@0xRhinoX</a> · <a href="./prompts/x-19.md">Details</a><br>
-<sub>Blender Python · 440.2K views</sub>
+<sub>Archive · Blender Python · 440.2K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-20.md"><img src="./assets/thumbs/x-20.webp" alt="Official Blender connector + Opus 5.6" width="100%"></a><br>
-<a href="./prompts/x-20.md"><strong>Official Blender connector + Opus 5.6</strong></a><br>
+<a href="./prompts/x-20.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-20-add75891c4b8.webp" alt="Official Blender connector + Opus 5.6 two-pass" width="100%"></a><br>
+<a href="./prompts/x-20.md"><strong>Official Blender connector + Opus 5.6 two-pass</strong></a><br>
 <a href="https://x.com/semichenkko/status/2127108014154920206">@semichenkko</a> · <a href="./prompts/x-20.md">Details</a><br>
-<sub>Official Blender Claude Connector · 48.6K views</sub>
+<sub>Archive · Official Blender Claude Connector · 48.6K views</sub>
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 | ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
-| `x-22` | 2026-12-08 | [@lumenxbt](https://x.com/lumenxbt/status/2130103290490765788) — **Claude Code + Blender Connector +** | `Claude Code`, `Blender Official Connector`, `Unreal Engine 5.8 MCP` | [Details](./prompts/x-22.md) |
+| `x-22` | 2026-12-08 | [@lumenxbt](https://x.com/lumenxbt/status/2130103290490765788) — **Claude Code + Blender Connector + Unreal** | `Claude Code`, `Blender Official Connector`, `Unreal Engine 5.8 MCP` | [Details](./prompts/x-22.md) |
 
-## Side-by-Side Comparisons
+## Interactive Apps and Playable Games
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-87.md"><img src="./assets/thumbs/x-87.webp" alt="Dark Studio Orange Supercar 3D" width="100%"></a><br>
+<a href="./prompts/x-178.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-178-604390263732.webp" alt="20 Opus 5.6 subagents build a 2.16M-triangle..." width="100%"></a><br>
+<a href="./prompts/x-178.md"><strong>20 Opus 5.6 subagents build a 2.16M-triangle...</strong></a><br>
+<a href="https://x.com/dummerspast39/status/2135111025188065743">@dummerspast39</a> · <a href="./prompts/x-178.md">Details</a><br>
+<sub>GA · Blender · 62.4K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-179.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-179-a9b872827084.webp" alt="One-shot pure-code browser racing simulator by..." width="100%"></a><br>
+<a href="./prompts/x-179.md"><strong>One-shot pure-code browser racing simulator by...</strong></a><br>
+<a href="https://x.com/alexalbert__/status/2135115179168072052">@alexalbert__</a> · <a href="./prompts/x-179.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 675.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-180.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-180-62f7e7510148.webp" alt="Big-wave browser surfing game built in 1 hour with..." width="100%"></a><br>
+<a href="./prompts/x-180.md"><strong>Big-wave browser surfing game built in 1 hour with...</strong></a><br>
+<a href="https://x.com/Leo_Elory/status/2135137966590984366">@Leo_Elory</a> · <a href="./prompts/x-180.md">Details</a><br>
+<sub>GA · Physics Engine · 365.4K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-181.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-181-0d05b79a46d6.webp" alt="Webcam body-controlled snowboarding game running..." width="100%"></a><br>
+<a href="./prompts/x-181.md"><strong>Webcam body-controlled snowboarding game running...</strong></a><br>
+<a href="https://x.com/maxleiter/status/2135110195638628677">@maxleiter</a> · <a href="./prompts/x-181.md">Details</a><br>
+<sub>GA · Claude Artifacts · 56.9K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-182.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-182-2d547779295f.webp" alt="48-minute playable 3D first-person shooter built..." width="100%"></a><br>
+<a href="./prompts/x-182.md"><strong>48-minute playable 3D first-person shooter built...</strong></a><br>
+<a href="https://x.com/RezAIT00/status/2135112945306857615">@RezAIT00</a> · <a href="./prompts/x-182.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 29.0K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-183.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-183-a8d61c2e91fb.webp" alt="2-hour browser Soulslike action RPG with two boss..." width="100%"></a><br>
+<a href="./prompts/x-183.md"><strong>2-hour browser Soulslike action RPG with two boss...</strong></a><br>
+<a href="https://x.com/Haruk9an/status/2135132018451087450">@Haruk9an</a> · <a href="./prompts/x-183.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 25.4K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-184.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-184-3f05b9812d7d.webp" alt="Alpine snowplow one-shot shootout: Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-184.md"><strong>Alpine snowplow one-shot shootout: Opus 5.6</strong></a><br>
+<a href="https://x.com/ridark_eth/status/2135116628467810666">@ridark_eth</a> · <a href="./prompts/x-184.md">Details</a><br>
+<sub>GA · Claude 3D Builds · 116.2K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-185.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-185-87ae672a642a.webp" alt="Playable browser game where pressing a single key..." width="100%"></a><br>
+<a href="./prompts/x-185.md"><strong>Playable browser game where pressing a single key...</strong></a><br>
+<a href="https://x.com/dfeinition/status/2135103027962908938">@dfeinition</a> · <a href="./prompts/x-185.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 6.7K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-186.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-186-a51cc54e3d16.webp" alt="Tidebreak 2040: full indie 3D game modeled in..." width="100%"></a><br>
+<a href="./prompts/x-186.md"><strong>Tidebreak 2040: full indie 3D game modeled in...</strong></a><br>
+<a href="https://x.com/SPAC89/status/2135079545456017602">@SPAC89</a> · <a href="./prompts/x-186.md">Details</a><br>
+<sub>GA · Blender · 30.7K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-187.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-187-fd55fff51814.webp" alt="Playable winter browser game plus promotional..." width="100%"></a><br>
+<a href="./prompts/x-187.md"><strong>Playable winter browser game plus promotional...</strong></a><br>
+<a href="https://x.com/flxrnc/status/2135162447145169323">@flxrnc</a> · <a href="./prompts/x-187.md">Details</a><br>
+<sub>GA · Blender · 3.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-188.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-188-3523deef7120.webp" alt="49.5 KB zero-dependency browser desktop OS built..." width="100%"></a><br>
+<a href="./prompts/x-188.md"><strong>49.5 KB zero-dependency browser desktop OS built...</strong></a><br>
+<a href="https://x.com/robertiuoras/status/2135178521886724336">@robertiuoras</a> · <a href="./prompts/x-188.md">Details</a><br>
+<sub>GA · Single-File HTML · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-189.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-189-7ef1c2c72d4d.webp" alt="Single illustration turned into a walkable 3D..." width="100%"></a><br>
+<a href="./prompts/x-189.md"><strong>Single illustration turned into a walkable 3D...</strong></a><br>
+<a href="https://x.com/raja_saikia_/status/2135192723246530930">@raja_saikia_</a> · <a href="./prompts/x-189.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-56.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-56-30159083d768.webp" alt="Desert Gas Station UI &amp; Scene" width="100%"></a><br>
+<a href="./prompts/x-56.md"><strong>Desert Gas Station UI &amp; Scene</strong></a><br>
+<a href="https://x.com/EnvolDev/status/2125346684997914869">@EnvolDev</a> · <a href="./prompts/x-56.md">Details</a><br>
+<sub>Archive · Frontend UI · 53.5K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-57.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-57-2e2ec55020b0.webp" alt="Iron Meridian Playable Space Game" width="100%"></a><br>
+<a href="./prompts/x-57.md"><strong>Iron Meridian Playable Space Game</strong></a><br>
+<a href="https://x.com/Octoberry/status/2129954704050295031">@Octoberry</a> · <a href="./prompts/x-57.md">Details</a><br>
+<sub>Archive · HTML5 / Three.js Game · 21.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-58.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-58-e38972e80019.webp" alt="20-Word Prompt Tower Defense Game" width="100%"></a><br>
+<a href="./prompts/x-58.md"><strong>20-Word Prompt Tower Defense Game</strong></a><br>
+<a href="https://x.com/Mr_Salio/status/2125222399809409109">@Mr_Salio</a> · <a href="./prompts/x-58.md">Details</a><br>
+<sub>Archive · HTML5 Canvas / JS · 6.8K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-60.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-60-c6ef90d8f451.webp" alt="Dec 8 UI observation: live work-in-progress preview" width="100%"></a><br>
+<a href="./prompts/x-60.md"><strong>Dec 8 UI observation: live work-in-progress preview</strong></a><br>
+<a href="https://x.com/follistatindev/status/2130431874229059593">@follistatindev</a> · <a href="./prompts/x-60.md">Details</a><br>
+<sub>Archive · Claude Interactive Preview · 2026-12-08</sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+| ID | Date | Creator & Case | Tech Stack | Details |
+| --- | --- | --- | --- | --- |
+| `x-55` | 2026-11-27 | [@RitOnchain](https://x.com/RitOnchain/status/2126360158188306656) — **1.33M-view viral interactive Claude Artifact slide** | `Claude Artifacts`, `Interactive HTML/CSS/JS`, `Motion Presentation` | [Details](./prompts/x-55.md) |
+| `x-59` | 2026-11-24 | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ/status/2125334723287515197) — **Aether OS: browser operating system Artifact with** | `Claude Artifacts`, `Browser OS Simulation`, `Virtual Filesystem` | [Details](./prompts/x-59.md) |
+
+## Complex Docs, Research and Data Viz
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-190.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-190-67a47e19c818.webp" alt="Official launch film introducing Claude Opus 5.6..." width="100%"></a><br>
+<a href="./prompts/x-190.md"><strong>Official launch film introducing Claude Opus 5.6...</strong></a><br>
+<a href="https://x.com/claudeai/status/2135097185549070631">@claudeai</a> · <a href="./prompts/x-190.md">Details</a><br>
+<sub>Official · Claude Opus 5.6 · 8.26M views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-191.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-191-ee0eb0e3074b.webp" alt="Official benchmark scorecard" width="100%"></a><br>
+<a href="./prompts/x-191.md"><strong>Official benchmark scorecard</strong></a><br>
+<a href="https://x.com/claudeai/status/2135097186740224220">@claudeai</a> · <a href="./prompts/x-191.md">Details</a><br>
+<sub>Official · Data Visualization · 1.92M views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-192.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-192-05b9fd8f6d5f.webp" alt="Official cost-vs-intelligence Pareto chart across..." width="100%"></a><br>
+<a href="./prompts/x-192.md"><strong>Official cost-vs-intelligence Pareto chart across...</strong></a><br>
+<a href="https://x.com/claudeai/status/2135097188522901882">@claudeai</a> · <a href="./prompts/x-192.md">Details</a><br>
+<sub>Official · Data Visualization · 776.9K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-194.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-194-7d2e389b47ee.webp" alt="SemiAnalysis GDPx economic-value leaderboard" width="100%"></a><br>
+<a href="./prompts/x-194.md"><strong>SemiAnalysis GDPx economic-value leaderboard</strong></a><br>
+<a href="https://x.com/SemiAnalysis_/status/2135097998149394837">@SemiAnalysis_</a> · <a href="./prompts/x-194.md">Details</a><br>
+<sub>GA · Data Visualization · 158.1K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-195.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-195-96115d083e4d.webp" alt="METR Capability Index confirmation" width="100%"></a><br>
+<a href="./prompts/x-195.md"><strong>METR Capability Index confirmation</strong></a><br>
+<a href="https://x.com/choblin29/status/2135095062426276236">@choblin29</a> · <a href="./prompts/x-195.md">Details</a><br>
+<sub>GA · Data Visualization · 16.7K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-196.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-196-500ccbc68140.webp" alt="Complete original humanities research paper..." width="100%"></a><br>
+<a href="./prompts/x-196.md"><strong>Complete original humanities research paper...</strong></a><br>
+<a href="https://x.com/MushtaqBilalPhD/status/2135143556008571080">@MushtaqBilalPhD</a> · <a href="./prompts/x-196.md">Details</a><br>
+<sub>GA · Claude Opus 5.6 · 25.1K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-197.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-197-ef817493a4cb.webp" alt="Effort-scaling chart: Opus 5.6 shows a tight..." width="100%"></a><br>
+<a href="./prompts/x-197.md"><strong>Effort-scaling chart: Opus 5.6 shows a tight...</strong></a><br>
+<a href="https://x.com/analogalok/status/2135111922999836700">@analogalok</a> · <a href="./prompts/x-197.md">Details</a><br>
+<sub>GA · Data Visualization · 42.2K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-198.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-198-1e9e12cf5a5c.webp" alt="MediaPipe biometric &amp; voice lie-detector analytics..." width="100%"></a><br>
+<a href="./prompts/x-198.md"><strong>MediaPipe biometric &amp; voice lie-detector analytics...</strong></a><br>
+<a href="https://x.com/0x_kern/status/2135114746814672974">@0x_kern</a> · <a href="./prompts/x-198.md">Details</a><br>
+<sub>GA · Claude Code · 5.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-199.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-199-53ba331cabde.webp" alt="3D geospatial ski-run visualization fusing IGN..." width="100%"></a><br>
+<a href="./prompts/x-199.md"><strong>3D geospatial ski-run visualization fusing IGN...</strong></a><br>
+<a href="https://x.com/alecwilcock/status/2135166136287121728">@alecwilcock</a> · <a href="./prompts/x-199.md">Details</a><br>
+<sub>GA · Data Visualization · 2026-12-22</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-200.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-200-723771c5b524.webp" alt="why Opus 5.6 Xhigh beats Max on real cost-per-task" width="100%"></a><br>
+<a href="./prompts/x-200.md"><strong>why Opus 5.6 Xhigh beats Max on real cost-per-task</strong></a><br>
+<a href="https://x.com/DrivenByNikiG/status/2135191470449553417">@DrivenByNikiG</a> · <a href="./prompts/x-200.md">Details</a><br>
+<sub>GA · Data Visualization · 2026-12-22</sub>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+## Claude Duet
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-201.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-201-20a70b39ac2c.webp" alt="Claude Duet exits research preview across 150+..." width="100%"></a><br>
+<a href="./prompts/x-201.md"><strong>Claude Duet exits research preview across 150+...</strong></a><br>
+<a href="https://x.com/claudeai/status/2131090969177334183">@claudeai</a> · <a href="./prompts/x-201.md">Details</a><br>
+<sub>Official · Claude Duet · 6.09M views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-202.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-202-26f53a1abf1c.webp" alt="Anthropic's Lydia Hallie explains how Claude Duet..." width="100%"></a><br>
+<a href="./prompts/x-202.md"><strong>Anthropic's Lydia Hallie explains how Claude Duet...</strong></a><br>
+<a href="https://x.com/lydiahallie/status/2131108642862854295">@lydiahallie</a> · <a href="./prompts/x-202.md">Details</a><br>
+<sub>GA · Claude Code · 529.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-203.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-203-d54fd6c6d301.webp" alt="Claude Duet Lead announces Opus 5.6 &amp; Sonnet 5.6..." width="100%"></a><br>
+<a href="./prompts/x-203.md"><strong>Claude Duet Lead announces Opus 5.6 &amp; Sonnet 5.6...</strong></a><br>
+<a href="https://x.com/ahuja_karan/status/2135149391501467830">@ahuja_karan</a> · <a href="./prompts/x-203.md">Details</a><br>
+<sub>GA · Claude Duet · 10.5K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-204.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-204-269eaabd1b60.webp" alt="Production channel architecture lesson" width="100%"></a><br>
+<a href="./prompts/x-204.md"><strong>Production channel architecture lesson</strong></a><br>
+<a href="https://x.com/dani_avila7/status/2134708822023266670">@dani_avila7</a> · <a href="./prompts/x-204.md">Details</a><br>
+<sub>GA · Claude Duet · 47.2K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-205.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-205-4b67f2a3d05e.webp" alt="9-channel e-commerce operating system running daily..." width="100%"></a><br>
+<a href="./prompts/x-205.md"><strong>9-channel e-commerce operating system running daily...</strong></a><br>
+<a href="https://x.com/nischalsharma_/status/2127054647064162477">@nischalsharma_</a> · <a href="./prompts/x-205.md">Details</a><br>
+<sub>GA · Claude Duet · 78.4K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-206.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-206-a5f2ecf4aee3.webp" alt="How non-technical SMB owners run 12 restaurants and..." width="100%"></a><br>
+<a href="./prompts/x-206.md"><strong>How non-technical SMB owners run 12 restaurants and...</strong></a><br>
+<a href="https://x.com/petergyang/status/2134816154845904897">@petergyang</a> · <a href="./prompts/x-206.md">Details</a><br>
+<sub>GA · Claude Duet · 9.7K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-208.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-208-aaf85ab50e83.webp" alt="Spatial AR glasses prototype controlling Claude..." width="100%"></a><br>
+<a href="./prompts/x-208.md"><strong>Spatial AR glasses prototype controlling Claude...</strong></a><br>
+<a href="https://x.com/simonleon_xr/status/2135053343789609110">@simonleon_xr</a> · <a href="./prompts/x-208.md">Details</a><br>
+<sub>GA · Claude Duet · 2.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-209.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-209-6f8be279eaa7.webp" alt="Replacing 9-step inbox and calendar automations..." width="100%"></a><br>
+<a href="./prompts/x-209.md"><strong>Replacing 9-step inbox and calendar automations...</strong></a><br>
+<a href="https://x.com/Slonski_rt/status/2131104361128579219">@Slonski_rt</a> · <a href="./prompts/x-209.md">Details</a><br>
+<sub>GA · Claude Duet · 21.3K views</sub>
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+## Side-by-Side Comparisons (Pre-Launch Archive)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-87.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-87-b8ba42bd4d53.webp" alt="Dark Studio Orange Supercar 3D" width="100%"></a><br>
 <a href="./prompts/x-87.md"><strong>Dark Studio Orange Supercar 3D</strong></a><br>
 <a href="https://x.com/shmopixbzn/status/2129353558512611505">@shmopixbzn</a> · <a href="./prompts/x-87.md">Details</a><br>
-<sub>Blender Python · 6.5K views</sub>
+<sub>Archive · Blender Python · 6.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-85.md"><img src="./assets/thumbs/x-85.webp" alt="xhigh Three.js pure-code comparison: Opus" width="100%"></a><br>
-<a href="./prompts/x-85.md"><strong>xhigh Three.js pure-code comparison: Opus</strong></a><br>
+<a href="./prompts/x-85.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-85-95f6df503aaa.webp" alt="xhigh Three.js pure-code comparison: Opus 5.6 (30" width="100%"></a><br>
+<a href="./prompts/x-85.md"><strong>xhigh Three.js pure-code comparison: Opus 5.6 (30</strong></a><br>
 <a href="https://x.com/RezAIT00/status/2125161952263442564">@RezAIT00</a> · <a href="./prompts/x-85.md">Details</a><br>
-<sub>Three.js · 15.5K views</sub>
+<sub>Archive · Three.js · 15.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-86.md"><img src="./assets/thumbs/x-86.webp" alt="48-hour A/B routing discovery: exact same" width="100%"></a><br>
-<a href="./prompts/x-86.md"><strong>48-hour A/B routing discovery: exact same</strong></a><br>
+<a href="./prompts/x-86.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-86-1d37caacbc26.webp" alt="48-hour A/B routing discovery: exact same prompt" width="100%"></a><br>
+<a href="./prompts/x-86.md"><strong>48-hour A/B routing discovery: exact same prompt</strong></a><br>
 <a href="https://x.com/StefanoGPT/status/2125674424674173093">@StefanoGPT</a> · <a href="./prompts/x-86.md">Details</a><br>
-<sub>Claude Web · 10.1K views</sub>
+<sub>Archive · Claude Web · 10.1K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-79.md"><img src="./assets/thumbs/x-79.webp" alt="Three-way SVG face-off: Opus-next vs Fable" width="100%"></a><br>
-<a href="./prompts/x-79.md"><strong>Three-way SVG face-off: Opus-next vs Fable</strong></a><br>
+<a href="./prompts/x-79.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-79-3105554ee298.webp" alt="Three-way SVG face-off: Opus-next vs Fable 5.2" width="100%"></a><br>
+<a href="./prompts/x-79.md"><strong>Three-way SVG face-off: Opus-next vs Fable 5.2</strong></a><br>
 <a href="https://x.com/legit_api/status/2125215156380557656">@legit_api</a> · <a href="./prompts/x-79.md">Details</a><br>
-<sub>Pure SVG · 39.7K views</sub>
+<sub>Archive · Pure SVG · 39.7K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-80.md"><img src="./assets/thumbs/x-80.webp" alt="Dec 3 checkpoint leap: Opus Next" width="100%"></a><br>
-<a href="./prompts/x-80.md"><strong>Dec 3 checkpoint leap: Opus Next</strong></a><br>
+<a href="./prompts/x-80.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-80-5b1abfdd762d.webp" alt="Dec 3 checkpoint leap: Opus Next Latest" width="100%"></a><br>
+<a href="./prompts/x-80.md"><strong>Dec 3 checkpoint leap: Opus Next Latest</strong></a><br>
 <a href="https://x.com/legit_api/status/2128452185990062459">@legit_api</a> · <a href="./prompts/x-80.md">Details</a><br>
-<sub>Checkpoint Evolution Eval · 33.2K views</sub>
+<sub>Archive · Checkpoint Evolution Eval · 33.2K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-77.md"><img src="./assets/thumbs/x-77.webp" alt="Opus 5.6 vs Gemini 4 Neon" width="100%"></a><br>
-<a href="./prompts/x-77.md"><strong>Opus 5.6 vs Gemini 4 Neon</strong></a><br>
+<a href="./prompts/x-77.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-77-9ef699cbf919.webp" alt="Opus 5.6 vs Gemini 4 Neon: same-prompt" width="100%"></a><br>
+<a href="./prompts/x-77.md"><strong>Opus 5.6 vs Gemini 4 Neon: same-prompt</strong></a><br>
 <a href="https://x.com/JamesMalsawm/status/2125779072470986927">@JamesMalsawm</a> · <a href="./prompts/x-77.md">Details</a><br>
-<sub>Animated SVG · 54.5K views</sub>
+<sub>Archive · Animated SVG · 54.5K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-78.md"><img src="./assets/thumbs/x-78.webp" alt="Nov 24 origin baseline reply: Opus" width="100%"></a><br>
-<a href="./prompts/x-78.md"><strong>Nov 24 origin baseline reply: Opus</strong></a><br>
-<a href="https://x.com/synthwavedd/status/2125018877897666696">@synthwavedd</a> · <a href="./prompts/x-78.md">Details</a><br>
-<sub>Claude Code · 52.5K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-10.md"><img src="./assets/thumbs/x-10.webp" alt="Word-for-word same prompt: Chinese junk in" width="100%"></a><br>
-<a href="./prompts/x-10.md"><strong>Word-for-word same prompt: Chinese junk in</strong></a><br>
+<a href="./prompts/x-10.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-10-0e760248031c.webp" alt="Word-for-word same prompt: Chinese junk in misty" width="100%"></a><br>
+<a href="./prompts/x-10.md"><strong>Word-for-word same prompt: Chinese junk in misty</strong></a><br>
 <a href="https://x.com/N1njaCodex/status/2125563003462615488">@N1njaCodex</a> · <a href="./prompts/x-10.md">Details</a><br>
-<sub>Three.js · 24.7K views</sub>
+<sub>Archive · Three.js · 24.7K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-11.md"><img src="./assets/thumbs/x-11.webp" alt="Quality-vs-latency tradeoff: Opus 5.6 (1h" width="100%"></a><br>
-<a href="./prompts/x-11.md"><strong>Quality-vs-latency tradeoff: Opus 5.6 (1h</strong></a><br>
+<a href="./prompts/x-11.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-11-1c7a5c1f4524.webp" alt="Quality-vs-latency tradeoff: Opus 5.6 (1h 15m) vs" width="100%"></a><br>
+<a href="./prompts/x-11.md"><strong>Quality-vs-latency tradeoff: Opus 5.6 (1h 15m) vs</strong></a><br>
 <a href="https://x.com/N1njaCodex/status/2125671456948597154">@N1njaCodex</a> · <a href="./prompts/x-11.md">Details</a><br>
-<sub>Three.js · 75 min</sub>
+<sub>Archive · Three.js · 75 min</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-09.md"><img src="./assets/thumbs/x-09.webp" alt="Opus 5.6 vs Opus 5.5 same-prompt" width="100%"></a><br>
-<a href="./prompts/x-09.md"><strong>Opus 5.6 vs Opus 5.5 same-prompt</strong></a><br>
+<a href="./prompts/x-09.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-09-3fd71a384308.webp" alt="Opus 5.6 vs Opus 5.5 same-prompt animated" width="100%"></a><br>
+<a href="./prompts/x-09.md"><strong>Opus 5.6 vs Opus 5.5 same-prompt animated</strong></a><br>
 <a href="https://x.com/marcthecreatorr/status/2125254550416175477">@marcthecreatorr</a> · <a href="./prompts/x-09.md">Details</a><br>
-<sub>Animated SVG · 2026-11-24</sub>
+<sub>Archive · Animated SVG · 2026-11-24</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-12.md"><img src="./assets/thumbs/x-12.webp" alt="Faster AND higher fidelity in Nov" width="100%"></a><br>
-<a href="./prompts/x-12.md"><strong>Faster AND higher fidelity in Nov</strong></a><br>
+<a href="./prompts/x-12.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-12-8c9ee8667061.webp" alt="Faster AND higher fidelity in Nov 25" width="100%"></a><br>
+<a href="./prompts/x-12.md"><strong>Faster AND higher fidelity in Nov 25</strong></a><br>
 <a href="https://x.com/pr0mptcat/status/2125665412885200938">@pr0mptcat</a> · <a href="./prompts/x-12.md">Details</a><br>
-<sub>Three.js / Blender 3D · 29.8K views</sub>
+<sub>Archive · Three.js / Blender 3D · 29.8K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-13.md"><img src="./assets/thumbs/x-13.webp" alt="Dec 1 Medium-effort test: Opus 5.6" width="100%"></a><br>
-<a href="./prompts/x-13.md"><strong>Dec 1 Medium-effort test: Opus 5.6</strong></a><br>
+<a href="./prompts/x-13.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-13-972a82dbf3bc.webp" alt="Dec 1 Medium-effort test: Opus 5.6 (55" width="100%"></a><br>
+<a href="./prompts/x-13.md"><strong>Dec 1 Medium-effort test: Opus 5.6 (55</strong></a><br>
 <a href="https://x.com/pr0mptcat/status/2127696590420795501">@pr0mptcat</a> · <a href="./prompts/x-13.md">Details</a><br>
-<sub>Three.js / Blender 3D · 129.6K views</sub>
+<sub>Archive · Three.js / Blender 3D · 129.6K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-14.md"><img src="./assets/thumbs/x-14.webp" alt="Opus-next vs Opus 5.5 pure-code creative" width="100%"></a><br>
-<a href="./prompts/x-14.md"><strong>Opus-next vs Opus 5.5 pure-code creative</strong></a><br>
+<a href="./prompts/x-14.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-14-ff9d39855c0b.webp" alt="Opus-next vs Opus 5.5 pure-code creative coding" width="100%"></a><br>
+<a href="./prompts/x-14.md"><strong>Opus-next vs Opus 5.5 pure-code creative coding</strong></a><br>
 <a href="https://x.com/Mr_Salio/status/2125960442388324570">@Mr_Salio</a> · <a href="./prompts/x-14.md">Details</a><br>
-<sub>Pure Code HTML/JS · 2026-11-26</sub>
+<sub>Archive · Pure Code HTML/JS · 2026-11-26</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-15.md"><img src="./assets/thumbs/x-15.webp" alt="Account-level A/B test: higher output" width="100%"></a><br>
-<a href="./prompts/x-15.md"><strong>Account-level A/B test: higher output</strong></a><br>
+<a href="./prompts/x-15.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-15-7cbb84d484a2.webp" alt="Account-level A/B test: higher output quality at" width="100%"></a><br>
+<a href="./prompts/x-15.md"><strong>Account-level A/B test: higher output quality at</strong></a><br>
 <a href="https://x.com/SPAC89/status/2125260198654644288">@SPAC89</a> · <a href="./prompts/x-15.md">Details</a><br>
-<sub>Claude Web · 2026-11-24</sub>
+<sub>Archive · Claude Web · 2026-11-24</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-67.md"><img src="./assets/thumbs/x-67.webp" alt="Counter-example (434K views): GPT-6.3 Astra" width="100%"></a><br>
-<a href="./prompts/x-67.md"><strong>Counter-example (434K views): GPT-6.3 Astra</strong></a><br>
+<a href="./prompts/x-67.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-67-25223a132863.webp" alt="Counter-example (434K views): GPT-6.3 Astra beats" width="100%"></a><br>
+<a href="./prompts/x-67.md"><strong>Counter-example (434K views): GPT-6.3 Astra beats</strong></a><br>
 <a href="https://x.com/0chob/status/2130723847787712981">@0chob</a> · <a href="./prompts/x-67.md">Details</a><br>
-<sub>Three.js · 434.1K views</sub>
+<sub>Archive · Three.js · 434.1K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-68.md"><img src="./assets/thumbs/x-68.webp" alt="Dec 14 Blender character sculpt face-off" width="100%"></a><br>
-<a href="./prompts/x-68.md"><strong>Dec 14 Blender character sculpt face-off</strong></a><br>
+<a href="./prompts/x-68.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-68-0f6788946bed.webp" alt="Dec 14 Blender character sculpt face-off: Opus" width="100%"></a><br>
+<a href="./prompts/x-68.md"><strong>Dec 14 Blender character sculpt face-off: Opus</strong></a><br>
 <a href="https://x.com/meent0/status/2132477523631948176">@meent0</a> · <a href="./prompts/x-68.md">Details</a><br>
-<sub>Blender Python · 345.8K views</sub>
+<sub>Archive · Blender Python · 345.8K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-69.md"><img src="./assets/thumbs/x-69.webp" alt="Counter-example (336K views): GPT-6.3 Astra" width="100%"></a><br>
-<a href="./prompts/x-69.md"><strong>Counter-example (336K views): GPT-6.3 Astra</strong></a><br>
+<a href="./prompts/x-69.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-69-dfb3e82594d7.webp" alt="Counter-example (336.5K views): GPT-6.3 Astra..." width="100%"></a><br>
+<a href="./prompts/x-69.md"><strong>Counter-example (336.5K views): GPT-6.3 Astra...</strong></a><br>
 <a href="https://x.com/0xRhinoX/status/2129305583815729182">@0xRhinoX</a> · <a href="./prompts/x-69.md">Details</a><br>
-<sub>Blender Python · 336.5K views</sub>
+<sub>Archive · Blender Python · 336.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-70.md"><img src="./assets/thumbs/x-70.webp" alt="301K-view raw split-screen: Opus 5.6 beats" width="100%"></a><br>
-<a href="./prompts/x-70.md"><strong>301K-view raw split-screen: Opus 5.6 beats</strong></a><br>
+<a href="./prompts/x-70.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-70-0297493c77bf.webp" alt="301K-view raw split-screen: Opus 5.6 beats Astra" width="100%"></a><br>
+<a href="./prompts/x-70.md"><strong>301K-view raw split-screen: Opus 5.6 beats Astra</strong></a><br>
 <a href="https://x.com/semichenkko/status/2126043501057994862">@semichenkko</a> · <a href="./prompts/x-70.md">Details</a><br>
-<sub>Blender Python · 301.5K views</sub>
+<sub>Archive · Blender Python · 301.5K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-71.md"><img src="./assets/thumbs/x-71.webp" alt="Counter-example (234K views): MiniMax M4" width="100%"></a><br>
-<a href="./prompts/x-71.md"><strong>Counter-example (234K views): MiniMax M4</strong></a><br>
+<a href="./prompts/x-71.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-71-5b77ddd18bbe.webp" alt="Counter-example (234K views): MiniMax M4 vs Opus" width="100%"></a><br>
+<a href="./prompts/x-71.md"><strong>Counter-example (234K views): MiniMax M4 vs Opus</strong></a><br>
 <a href="https://x.com/0xRhinoX/status/2129162286090625478">@0xRhinoX</a> · <a href="./prompts/x-71.md">Details</a><br>
-<sub>Blender Python · 234.7K views</sub>
+<sub>Archive · Blender Python · 234.7K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-72.md"><img src="./assets/thumbs/x-72.webp" alt="212K-view Chinese community test: GPT-6.3" width="100%"></a><br>
-<a href="./prompts/x-72.md"><strong>212K-view Chinese community test: GPT-6.3</strong></a><br>
+<a href="./prompts/x-72.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-72-b1b643338f78.webp" alt="212K-view Chinese community test: GPT-6.3 Astra vs" width="100%"></a><br>
+<a href="./prompts/x-72.md"><strong>212K-view Chinese community test: GPT-6.3 Astra vs</strong></a><br>
 <a href="https://x.com/mylesBaiM/status/2129258230702583829">@mylesBaiM</a> · <a href="./prompts/x-72.md">Details</a><br>
-<sub>Pure Code / Anime Scene Recreation · 212.3K views</sub>
+<sub>Archive · Pure Code / Anime Scene Recreation · 212.3K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-73.md"><img src="./assets/thumbs/x-73.webp" alt="Counter-example (188K views): MiniMax M4" width="100%"></a><br>
-<a href="./prompts/x-73.md"><strong>Counter-example (188K views): MiniMax M4</strong></a><br>
+<a href="./prompts/x-73.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-73-e6c9d7c1f664.webp" alt="Counter-example (188K views): MiniMax M4 vs Opus" width="100%"></a><br>
+<a href="./prompts/x-73.md"><strong>Counter-example (188K views): MiniMax M4 vs Opus</strong></a><br>
 <a href="https://x.com/0xRhinoX/status/2128786014760013898">@0xRhinoX</a> · <a href="./prompts/x-73.md">Details</a><br>
-<sub>Blender Python · 188.6K views</sub>
+<sub>Archive · Blender Python · 188.6K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-74.md"><img src="./assets/thumbs/x-74.webp" alt="Counter-example (164K views): MiniMax M4" width="100%"></a><br>
-<a href="./prompts/x-74.md"><strong>Counter-example (164K views): MiniMax M4</strong></a><br>
+<a href="./prompts/x-74.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-74-c1072ea0bf29.webp" alt="Counter-example (164K views): MiniMax M4 vs Opus" width="100%"></a><br>
+<a href="./prompts/x-74.md"><strong>Counter-example (164K views): MiniMax M4 vs Opus</strong></a><br>
 <a href="https://x.com/0xRhinoX/status/2128410542515552304">@0xRhinoX</a> · <a href="./prompts/x-74.md">Details</a><br>
-<sub>Blender Python · 164.5K views</sub>
+<sub>Archive · Blender Python · 164.5K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-75.md"><img src="./assets/thumbs/x-75.webp" alt="Cost &amp; time Blender audit: GPT-6.3" width="100%"></a><br>
-<a href="./prompts/x-75.md"><strong>Cost &amp; time Blender audit: GPT-6.3</strong></a><br>
+<a href="./prompts/x-75.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-75-c0203edd9003.webp" alt="Cost &amp; time Blender audit: GPT-6.3 Astra" width="100%"></a><br>
+<a href="./prompts/x-75.md"><strong>Cost &amp; time Blender audit: GPT-6.3 Astra</strong></a><br>
 <a href="https://x.com/andreysuperior/status/2129701397130358853">@andreysuperior</a> · <a href="./prompts/x-75.md">Details</a><br>
-<sub>Blender Python · 62.2K views</sub>
+<sub>Archive · Blender Python · 62.2K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-76.md"><img src="./assets/thumbs/x-76.webp" alt="Red-hot ball vs 8 objects in" width="100%"></a><br>
-<a href="./prompts/x-76.md"><strong>Red-hot ball vs 8 objects in</strong></a><br>
+<a href="./prompts/x-76.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-76-f93e8a163262.webp" alt="Red-hot ball vs 8 objects in pure" width="100%"></a><br>
+<a href="./prompts/x-76.md"><strong>Red-hot ball vs 8 objects in pure</strong></a><br>
 <a href="https://x.com/noclipepe/status/2125548561890771349">@noclipepe</a> · <a href="./prompts/x-76.md">Details</a><br>
-<sub>Three.js · 59.5K views</sub>
+<sub>Archive · Three.js · 59.5K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-81.md"><img src="./assets/thumbs/x-81.webp" alt="LEGO fighter pilot in Blender: Opus" width="100%"></a><br>
-<a href="./prompts/x-81.md"><strong>LEGO fighter pilot in Blender: Opus</strong></a><br>
+<a href="./prompts/x-81.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-81-1bf73c96b6d5.webp" alt="LEGO fighter pilot in Blender: Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-81.md"><strong>LEGO fighter pilot in Blender: Opus 5.6</strong></a><br>
 <a href="https://x.com/N1njaCodex/status/2127766490543784392">@N1njaCodex</a> · <a href="./prompts/x-81.md">Details</a><br>
-<sub>Blender Python · 25.3K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-82.md"><img src="./assets/thumbs/x-82.webp" alt="WALL-E Blender face-off: Opus 5.6" width="100%"></a><br>
-<a href="./prompts/x-82.md"><strong>WALL-E Blender face-off: Opus 5.6</strong></a><br>
-<a href="https://x.com/0xCodder/status/2127789646042042791">@0xCodder</a> · <a href="./prompts/x-82.md">Details</a><br>
-<sub>Blender Python · 22.5K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-83.md"><img src="./assets/thumbs/x-83.webp" alt="Snow scene 3D comparison: Opus 5.6" width="100%"></a><br>
-<a href="./prompts/x-83.md"><strong>Snow scene 3D comparison: Opus 5.6</strong></a><br>
-<a href="https://x.com/pr0mptcat/status/2127447181577900387">@pr0mptcat</a> · <a href="./prompts/x-83.md">Details</a><br>
-<sub>Three.js / Blender 3D · 15.8K views</sub>
+<sub>Archive · Blender Python · 25.3K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-84.md"><img src="./assets/thumbs/x-84.webp" alt="Code-to-3D vs Native-3D: Opus 5.6 (41m)" width="100%"></a><br>
-<a href="./prompts/x-84.md"><strong>Code-to-3D vs Native-3D: Opus 5.6 (41m)</strong></a><br>
+<a href="./prompts/x-82.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-82-9eb74273fb4d.webp" alt="WALL-E Blender face-off: Opus 5.6 mechanical rust" width="100%"></a><br>
+<a href="./prompts/x-82.md"><strong>WALL-E Blender face-off: Opus 5.6 mechanical rust</strong></a><br>
+<a href="https://x.com/0xCodder/status/2127789646042042791">@0xCodder</a> · <a href="./prompts/x-82.md">Details</a><br>
+<sub>Archive · Blender Python · 22.5K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-83.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-83-cf9bd78f7e2b.webp" alt="Snow scene 3D comparison: Opus 5.6 (30" width="100%"></a><br>
+<a href="./prompts/x-83.md"><strong>Snow scene 3D comparison: Opus 5.6 (30</strong></a><br>
+<a href="https://x.com/pr0mptcat/status/2127447181577900387">@pr0mptcat</a> · <a href="./prompts/x-83.md">Details</a><br>
+<sub>Archive · Three.js / Blender 3D · 15.8K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-84.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-84-172599b38cb1.webp" alt="Code-to-3D vs Native-3D: Opus 5.6 (41m) &amp;" width="100%"></a><br>
+<a href="./prompts/x-84.md"><strong>Code-to-3D vs Native-3D: Opus 5.6 (41m) &amp;</strong></a><br>
 <a href="https://x.com/N1njaCodex/status/2127682865315942455">@N1njaCodex</a> · <a href="./prompts/x-84.md">Details</a><br>
-<sub>Blender Python · 15.8K views</sub>
+<sub>Archive · Blender Python · 15.8K views</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-88.md"><img src="./assets/thumbs/x-88.webp" alt="Antique pocket watch in Blender: Opus" width="100%"></a><br>
-<a href="./prompts/x-88.md"><strong>Antique pocket watch in Blender: Opus</strong></a><br>
+<a href="./prompts/x-88.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-88-24ffcc28ccdb.webp" alt="Antique pocket watch in Blender: Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-88.md"><strong>Antique pocket watch in Blender: Opus 5.6</strong></a><br>
 <a href="https://x.com/Marlenuii/status/2127409611061784891">@Marlenuii</a> · <a href="./prompts/x-88.md">Details</a><br>
-<sub>Blender Python · 6.3K views</sub>
+<sub>Archive · Blender Python · 6.3K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-89.md"><img src="./assets/thumbs/x-89.webp" alt="Objective regression finding: Dec 2" width="100%"></a><br>
-<a href="./prompts/x-89.md"><strong>Objective regression finding: Dec 2</strong></a><br>
+<a href="./prompts/x-89.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-89-68a6675cafaf.webp" alt="Objective regression finding: Dec 2 Opus-Next (d38)" width="100%"></a><br>
+<a href="./prompts/x-89.md"><strong>Objective regression finding: Dec 2 Opus-Next (d38)</strong></a><br>
 <a href="https://x.com/follistatindev/status/2128260077513752852">@follistatindev</a> · <a href="./prompts/x-89.md">Details</a><br>
-<sub>SVG Icon Benchmark · 4.4K views</sub>
+<sub>Archive · SVG Icon Benchmark · 4.4K views</sub>
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-## Speed & Token Efficiency
+## Speed and Token Efficiency (Pre-Launch Archive)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-16.md"><img src="./assets/thumbs/x-16.webp" alt="Throughput &amp; latency report: 291 tok/s" width="100%"></a><br>
-<a href="./prompts/x-16.md"><strong>Throughput &amp; latency report: 291 tok/s</strong></a><br>
+<a href="./prompts/x-16.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-16-4c563d1dbd63.webp" alt="Throughput &amp; latency report: 291 tok/s peak" width="100%"></a><br>
+<a href="./prompts/x-16.md"><strong>Throughput &amp; latency report: 291 tok/s peak</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125871189537218930">@chetaslua</a> · <a href="./prompts/x-16.md">Details</a><br>
-<sub>Claude Code · 85.5K views</sub>
+<sub>Archive · Claude Code · 85.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-18.md"><img src="./assets/thumbs/x-18.webp" alt="Heavy 3D build runtime divergence: Opus" width="100%"></a><br>
-<a href="./prompts/x-18.md"><strong>Heavy 3D build runtime divergence: Opus</strong></a><br>
+<a href="./prompts/x-18.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-18-9de9602fbd97.webp" alt="Heavy 3D build runtime divergence: Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-18.md"><strong>Heavy 3D build runtime divergence: Opus 5.6</strong></a><br>
 <a href="https://x.com/pr0mptcat/status/2127084673738133825">@pr0mptcat</a> · <a href="./prompts/x-18.md">Details</a><br>
-<sub>Three.js / Blender 3D · 63.1K views</sub>
+<sub>Archive · Three.js / Blender 3D · 63.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-90.md"><img src="./assets/thumbs/x-90.webp" alt="61K-view Dec 2 benchmark preview: Opus" width="100%"></a><br>
-<a href="./prompts/x-90.md"><strong>61K-view Dec 2 benchmark preview: Opus</strong></a><br>
+<a href="./prompts/x-90.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-90-1f3b7e056ac1.webp" alt="61K-view Dec 2 benchmark preview: Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-90.md"><strong>61K-view Dec 2 benchmark preview: Opus 5.6</strong></a><br>
 <a href="https://x.com/follistatindev/status/2128202694925898106">@follistatindev</a> · <a href="./prompts/x-90.md">Details</a><br>
-<sub>Gamefeel Benchmark · 61.3K views</sub>
+<sub>Archive · Gamefeel Benchmark · 61.3K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-91.md"><img src="./assets/thumbs/x-91.webp" alt="Dec 2 checkpoint refresh: new internal" width="100%"></a><br>
-<a href="./prompts/x-91.md"><strong>Dec 2 checkpoint refresh: new internal</strong></a><br>
+<a href="./prompts/x-91.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-91-2a97e666115a.webp" alt="Dec 2 checkpoint refresh: new internal hashes" width="100%"></a><br>
+<a href="./prompts/x-91.md"><strong>Dec 2 checkpoint refresh: new internal hashes</strong></a><br>
 <a href="https://x.com/legit_api/status/2128198970266497338">@legit_api</a> · <a href="./prompts/x-91.md">Details</a><br>
-<sub>Checkpoint Telemetry · 40.5K views</sub>
+<sub>Archive · Checkpoint Telemetry · 40.5K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-92.md"><img src="./assets/thumbs/x-92.webp" alt="Full Gamefeel Bench v1.5.3 breakdown for" width="100%"></a><br>
+<a href="./prompts/x-92.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-92-0510b180e9da.webp" alt="Full Gamefeel Bench v1.5.3 breakdown for" width="100%"></a><br>
 <a href="./prompts/x-92.md"><strong>Full Gamefeel Bench v1.5.3 breakdown for</strong></a><br>
 <a href="https://x.com/follistatindev/status/2128298620738793857">@follistatindev</a> · <a href="./prompts/x-92.md">Details</a><br>
-<sub>Gamefeel Bench v1.5.3 · 27.1K views</sub>
+<sub>Archive · Gamefeel Bench v1.5.3 · 27.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-94.md"><img src="./assets/thumbs/x-94.webp" alt="Opus-next (d38) dominates Gamefeel Blind" width="100%"></a><br>
-<a href="./prompts/x-94.md"><strong>Opus-next (d38) dominates Gamefeel Blind</strong></a><br>
+<a href="./prompts/x-94.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-94-61c0a0c6141d.webp" alt="Opus-next (d38) dominates Gamefeel Blind Hard" width="100%"></a><br>
+<a href="./prompts/x-94.md"><strong>Opus-next (d38) dominates Gamefeel Blind Hard</strong></a><br>
 <a href="https://x.com/follistatindev/status/2128209483738591481">@follistatindev</a> · <a href="./prompts/x-94.md">Details</a><br>
-<sub>Gamefeel Benchmark · 6.0K views</sub>
+<sub>Archive · Gamefeel Benchmark · 6.0K views</sub>
 </td>
 </tr>
 </table>
 
 | ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
-| `x-17` | 2026-12-08 | [@akshdeeps_001](https://x.com/akshdeeps_001/status/2130334349220626868) — **44-hour Dec 3-5 Claude Code telemetry** | `Claude Code`, `Agentic Tool Calling`, `Long-Horizon Engineering` | [Details](./prompts/x-17.md) |
-| `x-93` | 2026-12-02 | [@follistatindev](https://x.com/follistatindev/status/2128194332419293666) — **Dec 2 stealth checkpoint speed &** | `Inference Speed Telemetry`, `Long-Context UI (400K/1M/5M)` | [Details](./prompts/x-93.md) |
+| `x-93` | 2026-12-02 | [@follistatindev](https://x.com/follistatindev/status/2128194332419293666) — **Dec 2 stealth checkpoint speed & context** | `Inference Speed Telemetry`, `Long-Context UI (400K/1M/5M)` | [Details](./prompts/x-93.md) |
 
-## Verification, Diffs & Benchmarks
+## Verification, Diffs and Telemetry (Pre-Launch Archive)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-23.md"><img src="./assets/thumbs/x-23.webp" alt="Nov 24 origin alert: stealth Opus" width="100%"></a><br>
-<a href="./prompts/x-23.md"><strong>Nov 24 origin alert: stealth Opus</strong></a><br>
+<a href="./prompts/x-23.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-23-056eb5efe626.webp" alt="Nov 24 origin alert: stealth Opus 5.6" width="100%"></a><br>
+<a href="./prompts/x-23.md"><strong>Nov 24 origin alert: stealth Opus 5.6</strong></a><br>
 <a href="https://x.com/synthwavedd/status/2125018875217547382">@synthwavedd</a> · <a href="./prompts/x-23.md">Details</a><br>
-<sub>Claude Code · 491.1K views</sub>
+<sub>Archive · Claude Code · 491.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-24.md"><img src="./assets/thumbs/x-24.webp" alt="Quantitative no-search knowledge cutoff probe" width="100%"></a><br>
-<a href="./prompts/x-24.md"><strong>Quantitative no-search knowledge cutoff probe</strong></a><br>
+<a href="./prompts/x-24.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-24-bcdb51650e6a.webp" alt="Quantitative no-search knowledge cutoff probe: Claude" width="100%"></a><br>
+<a href="./prompts/x-24.md"><strong>Quantitative no-search knowledge cutoff probe: Claude</strong></a><br>
 <a href="https://x.com/chetaslua/status/2125328807699820740">@chetaslua</a> · <a href="./prompts/x-24.md">Details</a><br>
-<sub>Claude Code · 24/24</sub>
+<sub>Archive · Claude Code · 24/24</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-96.md"><img src="./assets/thumbs/x-96.webp" alt="Safety &amp; refusal audit: Opus-Next shows" width="100%"></a><br>
-<a href="./prompts/x-96.md"><strong>Safety &amp; refusal audit: Opus-Next shows</strong></a><br>
+<a href="./prompts/x-96.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-96-77aad0d08ac8.webp" alt="Safety &amp; refusal audit: Opus-Next shows noticeably" width="100%"></a><br>
+<a href="./prompts/x-96.md"><strong>Safety &amp; refusal audit: Opus-Next shows noticeably</strong></a><br>
 <a href="https://x.com/follistatindev/status/2128525857774047496">@follistatindev</a> · <a href="./prompts/x-96.md">Details</a><br>
-<sub>Safety &amp; Refusal Auditing · 37.1K views</sub>
+<sub>Archive · Safety &amp; Refusal Auditing · 37.1K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-97.md"><img src="./assets/thumbs/x-97.webp" alt="Dec 8 multi-model stealth verification" width="100%"></a><br>
-<a href="./prompts/x-97.md"><strong>Dec 8 multi-model stealth verification</strong></a><br>
+<a href="./prompts/x-97.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-97-4fee29b76c5f.webp" alt="Dec 8 multi-model stealth verification sheet (Opus" width="100%"></a><br>
+<a href="./prompts/x-97.md"><strong>Dec 8 multi-model stealth verification sheet (Opus</strong></a><br>
 <a href="https://x.com/ChrisGPT/status/2130156788620111964">@ChrisGPT</a> · <a href="./prompts/x-97.md">Details</a><br>
-<sub>Routing Verification Sheet · 30.3K views</sub>
+<sub>Archive · Routing Verification Sheet · 30.3K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-98.md"><img src="./assets/thumbs/x-98.webp" alt="Dec 10 IDE sighting: claude-nougat-eap" width="100%"></a><br>
-<a href="./prompts/x-98.md"><strong>Dec 10 IDE sighting: claude-nougat-eap</strong></a><br>
+<a href="./prompts/x-98.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-98-87cb6266c946.webp" alt="Dec 10 IDE sighting: claude-nougat-eap codename" width="100%"></a><br>
+<a href="./prompts/x-98.md"><strong>Dec 10 IDE sighting: claude-nougat-eap codename</strong></a><br>
 <a href="https://x.com/shownotover/status/2130976824318644555">@shownotover</a> · <a href="./prompts/x-98.md">Details</a><br>
-<sub>Cursor IDE · 22.1K views</sub>
+<sub>Archive · Cursor IDE · 22.1K views</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/x-101.md"><img src="./assets/thumbs/x-101.webp" alt="Dec 16 Claude Code system-prompt diff" width="100%"></a><br>
-<a href="./prompts/x-101.md"><strong>Dec 16 Claude Code system-prompt diff</strong></a><br>
+<a href="./prompts/x-101.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-101-361c50b0aca1.webp" alt="Dec 16 Claude Code system-prompt diff: updated" width="100%"></a><br>
+<a href="./prompts/x-101.md"><strong>Dec 16 Claude Code system-prompt diff: updated</strong></a><br>
 <a href="https://x.com/bebuu_ai/status/2133070650885787752">@bebuu_ai</a> · <a href="./prompts/x-101.md">Details</a><br>
-<sub>Claude Code System Prompt Diff · 15.9K views</sub>
+<sub>Archive · Claude Code System Prompt Diff · 15.9K views</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-102.md"><img src="./assets/thumbs/x-102.webp" alt="Dec 1 viral-vs-official reality check" width="100%"></a><br>
-<a href="./prompts/x-102.md"><strong>Dec 1 viral-vs-official reality check</strong></a><br>
+<a href="./prompts/x-102.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-102-eeacf1af8888.webp" alt="Dec 1 viral-vs-official reality check: 12.6M demo" width="100%"></a><br>
+<a href="./prompts/x-102.md"><strong>Dec 1 viral-vs-official reality check: 12.6M demo</strong></a><br>
 <a href="https://x.com/alphabatcher/status/2127839298170876235">@alphabatcher</a> · <a href="./prompts/x-102.md">Details</a><br>
-<sub>Official Docs Fact-Check · 1.7K views</sub>
+<sub>Archive · Official Docs Fact-Check · 1.7K views</sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -672,11 +1376,11 @@
 
 | ID | Date | Creator & Case | Tech Stack | Details |
 | --- | --- | --- | --- | --- |
-| `x-25` | 2026-11-24 | [@koltregaskes](https://x.com/koltregaskes/status/2125163165583561068) — **Karpathy cutoff check & critical** | `Claude Code`, `Claude Web`, `Evaluation Rigor` | [Details](./prompts/x-25.md) |
-| `x-26` | 2026-11-24 | [@N1njaCodex](https://x.com/N1njaCodex/status/2125285452274126856) — **Controversial gas-station sunset comparison sparks** | `Community Fact-Checking`, `Reproducibility Verification` | [Details](./prompts/x-26.md) |
-| `x-95` | 2026-12-02 | [@legit_api](https://x.com/legit_api/status/2128079930550362297) — **103K-view routing tracker: Anthropic paused** | `Stealth Routing Monitoring`, `Release Timeline Audit` | [Details](./prompts/x-95.md) |
-| `x-99` | 2026-12-09 | [@pankajkumar_dev](https://x.com/pankajkumar_dev/status/2130649360967020846) — **Dec 9 withdrawal check: stealth routing** | `Stealth Routing Audit`, `Timeline Tracking` | [Details](./prompts/x-99.md) |
-| `x-100` | 2026-12-15 | [@TekonBurns](https://x.com/TekonBurns/status/2132886203548786941) — **Dec 15 official-facts audit: Enterprise** | `Anthropic API Docs`, `AWS Bedrock Audit`, `Fact-Checking` | [Details](./prompts/x-100.md) |
+| `x-25` | 2026-11-24 | [@koltregaskes](https://x.com/koltregaskes/status/2125163165583561068) — **Karpathy cutoff check & critical engineering caveat** | `Claude Code`, `Claude Web`, `Evaluation Rigor` | [Details](./prompts/x-25.md) |
+| `x-26` | 2026-11-24 | [@N1njaCodex](https://x.com/N1njaCodex/status/2125285452274126856) — **Controversial gas-station sunset comparison sparks...** | `Community Fact-Checking`, `Reproducibility Verification` | [Details](./prompts/x-26.md) |
+| `x-95` | 2026-12-02 | [@legit_api](https://x.com/legit_api/status/2128079930550362297) — **103K-view routing tracker: Anthropic paused Opus** | `Stealth Routing Monitoring`, `Release Timeline Audit` | [Details](./prompts/x-95.md) |
+| `x-99` | 2026-12-09 | [@pankajkumar_dev](https://x.com/pankajkumar_dev/status/2130649360967020846) — **Dec 9 withdrawal check: stealth routing pulled** | `Stealth Routing Audit`, `Timeline Tracking` | [Details](./prompts/x-99.md) |
+| `x-100` | 2026-12-15 | [@TekonBurns](https://x.com/TekonBurns/status/2132886203548786941) — **Dec 15 official-facts audit: Enterprise Auto router** | `Anthropic API Docs`, `AWS Bedrock Audit`, `Fact-Checking` | [Details](./prompts/x-100.md) |
 
 ---
 
@@ -685,8 +1389,8 @@
 
 | Model ID | Input | Cached Input | Cache Write (5m) | Cache Write (1h) | Output | vs. Official |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| **`claude-opus-5-6`** | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF** (official `$4.00 / $20.00`) |
-| **`claude-sonnet-5-6`** | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF** (official `$2.00 / $10.00`) |
+| **`claude-opus-5-6`** ([API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)) | **`$1.40`** | **`$0.07`** | **`$1.75`** | **`$2.80`** | **`$7.00`** | **65% OFF** (official `$4.00 / $20.00`) |
+| **`claude-sonnet-5-6`** ([API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)) | **`$0.70`** | **`$0.07`** | **`$0.875`** | **`$1.40`** | **`$3.50`** | **65% OFF** (official `$2.00 / $10.00`) |
 
 - **Base URL**: `https://direct.beatapi.io` (fallback `https://api.beatapi.io`) via the Anthropic Messages endpoint ([Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)). `claude-opus-5-5` and `claude-sonnet-5-5` remain live in parallel at the same rates.
 - **8-pass pure-code video math** (120K uncached input + 800K cached read + 48K output on `claude-opus-5-6`): **$0.56** on BeatAPI vs **$1.76** standard official estimate. See [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) and [Pure-Code Video Guide](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos).

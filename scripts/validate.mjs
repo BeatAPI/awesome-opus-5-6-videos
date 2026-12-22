@@ -6,7 +6,8 @@ const BLOCKLIST = [
   'fal.ai', 'kie.ai', 'replicate.com', 'openrouter', 'cometapi', 'evolink',
   'gptproto', 'seedrouter', 'apiyi', '4sapi', 'teamorouter', 'apimaster',
   'anyrouter', 'vercel ai gateway', 'ai-gateway.vercel', 'orcarouter', 'apimart',
-  'reddit.com', 'redd.it',
+  'together.ai', 'siliconflow', 'novita.ai', 'aimlapi', 'poe.com', '302.ai', 'yunwu',
+  'reddit.com', 'redd.it', 'shields.io',
 ];
 // Decoded at runtime so regression guard literals never appear verbatim in source
 const STALE_PATTERNS = [
@@ -17,6 +18,8 @@ const STALE_PATTERNS = [
   'bW9kZWwgaWQgcGVuZGluZw==',
   'cHJlcGFyZSBvbiBvcHVzLTUtNQ==',
   'Y2hhdC1hcGkvY2xhdWRlLW9wdXMtNS02',
+  'dGV4dC1hcGkvY2xhdWRlL21lc3NhZ2Vz',
+  'cHJpY2luZy5tZA==',
 ].map((b64) => Buffer.from(b64, 'base64').toString('utf8'));
 
 const ALLOWED_BEATAPI_PREFIXES = [
@@ -27,6 +30,7 @@ const ALLOWED_BEATAPI_PREFIXES = [
   'https://beatapi.io/claude-opus-5-6-prompts',
   'https://beatapi.io/zh/claude-opus-5-6-prompts',
   'https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5',
+  'https://beatapi.io/blog/claude-opus-5-6-release-date',
   'https://beatapi.io/muse-video-2-api',
   'https://beatapi.io/muse-image-2-api',
   'https://beatapi.io/pricing',
@@ -34,6 +38,7 @@ const ALLOWED_BEATAPI_PREFIXES = [
   'https://docs.beatapi.io/api-reference/video-api/muse-video-2',
   'https://docs.beatapi.io/api-reference/image-api/muse-image-2',
   'https://docs.beatapi.io/text-api',
+  'https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/',
   'https://direct.beatapi.io',
   'https://api.beatapi.io',
 ];
@@ -82,18 +87,39 @@ for (const rel of files) {
 
 const pack = JSON.parse(await readFile(join(root, 'data/x-sightings.json'), 'utf8'));
 const sightings = pack.sightings || [];
-if (sightings.length !== 102) {
-  console.error(`Expected 102 cases, got ${sightings.length}`);
+if (sightings.length !== 201) {
+  console.error(`Expected 201 cases, got ${sightings.length}`);
   errors++;
 }
-if (promptFiles.length !== 102) {
-  console.error(`Expected 102 detail pages in prompts/, got ${promptFiles.length}`);
+const gaCount = sightings.filter((s) => s.release_phase === 'post-launch-ga').length;
+const offCount = sightings.filter((s) => s.source_role === 'opus-5-6-official').length;
+const preCount = sightings.filter((s) => s.release_phase === 'pre-launch-archive').length;
+if (gaCount !== 102 || offCount !== 16 || preCount !== 99) {
+  console.error(`Unexpected phase split: ga=${gaCount}, official=${offCount}, pre=${preCount}`);
   errors++;
 }
-const thumbs = (await readdir(join(root, 'assets/thumbs'))).filter((f) => f.endsWith('.webp'));
-if (thumbs.length < 85) {
-  console.error(`Too few uniform 16:9 thumbs: ${thumbs.length}`);
+const visualItems = sightings.filter((s) => Boolean(s.media_preview_url));
+const textItems = sightings.filter((s) => !s.media_preview_url);
+if (visualItems.length !== 189 || textItems.length !== 12) {
+  console.error(`Expected 189 visual + 12 text cases, got ${visualItems.length} + ${textItems.length}`);
+  errors++;
+}
+for (const s of visualItems) {
+  if (!s.media_preview_url.startsWith('https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/') || !s.media_preview_url.endsWith('.webp')) {
+    console.error(`Invalid R2 WebP URL on ${s.id}: ${s.media_preview_url}`);
+    errors++;
+  }
+}
+const categories = new Set(sightings.map((s) => s.category));
+if (categories.size !== 11) {
+  console.error(`Expected 11 categories, got ${categories.size}`);
+  errors++;
+}
+if (promptFiles.length !== 201) {
+  console.error(`Expected 201 detail pages in prompts/, got ${promptFiles.length}`);
   errors++;
 }
 if (errors > 0) process.exit(1);
-console.log(`VALIDATE PASS: ${files.length} files, ${sightings.length} Opus 5.6 cases, ${thumbs.length} uniform 16:9 thumbs, 0 blocklist/stale hits.`);
+console.log(
+  `VALIDATE PASS: ${files.length} files, ${sightings.length} Opus 5.6 cases (${gaCount} GA incl. ${offCount} @claudeai official + ${preCount} archive; ${visualItems.length} R2 WebP + ${textItems.length} text; ${categories.size} categories), 0 blocklist/stale hits.`
+);

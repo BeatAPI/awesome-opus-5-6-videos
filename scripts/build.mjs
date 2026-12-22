@@ -31,7 +31,7 @@ function readme(zh) {
  '<p align="center"><a href="'+esc(gallery)+'"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>',
  text('# Claude Opus 5.6 Prompts & API Gallery — '+n+' Verified Official & Community Showcases (BeatAPI)', '# Claude Opus 5.6 提示词与 API 画廊 — '+n+' 个已核实来源的官方与社区作品（BeatAPI）'),
  cta(zh)+' · [Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://docs.beatapi.io/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')',
- text('[中文说明](./README.zh-CN.md)','[English](./README.md)')+' · [中文画廊]('+site+'/zh'+path+campaign+') · [日本語の作例集]('+site+'/ja'+path+campaign+')',
+ text('[中文说明](./README.zh-CN.md)','[English README](./README.md)')+' · [English gallery]('+gallery+') · [中文画廊]('+site+'/zh'+path+campaign+') · [日本語の作例集]('+site+'/ja'+path+campaign+') · [한국어 갤러리]('+site+'/ko'+path+campaign+')',
  siblings,
  text('Click a preview for the project and its original X post. '+promptCount+' entries include the creator’s verbatim prompt (11 in post text, one on video). Verification covers the source and attribution. We did not rerun the projects.', '点击预览图查看作品和作者的 X 原帖。其中 '+promptCount+' 个作品附作者公开的提示词原文，11 条来自正文，1 条来自视频。核验范围为原帖及作品归属，未重新运行项目。'),
  text('Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65% below the standard Anthropic rate as of December 22, 2026.', '截至 2026 年 12 月 22 日，BeatAPI 上的 Opus 5.6 每百万 token **输入 $1.40，输出 $7.00**，比 Anthropic 标准价省 65%。'),

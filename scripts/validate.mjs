@@ -48,7 +48,12 @@ for(const lang of ['README.md','README.zh-CN.md']) {
   for(const path of ['api','prompts'])
    assert(part.includes('https://beatapi.io/claude-opus-5-6-'+path+'?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'));
  }
- assert(!s.includes('beatapi.io/ko/'));
+ const locales = sections[0].split('\n').find(line => line.includes('[中文画廊]'));
+ assert(locales, lang+' missing gallery navigation');
+ for (const [prefix, label] of [['', 'English gallery'], ['/zh', '中文画廊'], ['/ja', '日本語の作例集'], ['/ko', '한국어 갤러리']]) {
+  const url = 'https://beatapi.io'+prefix+'/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos';
+  assert(locales.includes('['+label+']('+url+')'), lang+' missing '+label);
+ }
  for(const url of s.match(/https:\/\/(?:docs\.)?beatapi\.io\/[^")]+/g))
   assert(url.replaceAll('&amp;','&').endsWith('?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'),url);
  assert.equal(s.match(/<td /g).length,rows.length);

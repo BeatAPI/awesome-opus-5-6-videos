@@ -28,11 +28,50 @@ for (const [id, url] of Object.entries(pack.prompt_replies)) {
  assert(read('prompts/'+id+'.md').includes(']('+url+')'));
 }
 // Any change to the previously reviewed rows must be explicitly reconciled.
-assert.equal(digest(JSON.stringify(rows.slice(0,151))),'7a399c1562981f1ee89b911fb72a7af65f92fe1c4d3208df00680a35b4d727c3');
+// The five replacement previews and one leading space are the only approved legacy field changes.
+const legacyImages = {
+  "x-104": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp",
+  "x-120": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp",
+  "x-159": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp",
+  "x-237": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-daa1e211d89b.webp",
+  "x-253": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp"
+};
+const historical = rows.slice(0,151).map(c => {
+ if (legacyImages[c.id]) return {...c, thumbnail:legacyImages[c.id]};
+ if (c.id==='x-291') {
+  assert.equal(c.promptHint.length,88);
+  assert.equal(c.promptHint.charCodeAt(0),32);
+  return {...c,promptHint:c.promptHint.slice(1)};
+ }
+ return c;
+});
+assert.equal(digest(JSON.stringify(rows.slice(0,151))),'42cbb3bbbee8d5cbff960bdcd021d31ef2a090c1909b13dcaf8f474af24f4a77');
+assert.equal(digest(JSON.stringify(rows.slice(151))),'3936ab0e9b7940fc7fcf79c0a975d18c91b6896ea6a2f8b43142ddb5635a88eb');
+assert.equal(digest(JSON.stringify(pack.prompt_sources)),'3b5c00a99192e62738b48680175330143340d1255c20db9b2aef55b2ec34d733');
+assert.equal(digest(JSON.stringify(historical)),'7a399c1562981f1ee89b911fb72a7af65f92fe1c4d3208df00680a35b4d727c3');
 assert.deepEqual(rows.slice(151).map(c=>c.id),Array.from({length:50},(_,i)=>'x-'+(615+i)));
 for (const c of rows) {
  for (const field of ['title','titleZh','titleJa','titleKo','summaryEn','summaryZh','summaryJa','summaryKo']) assert(c[field].trim());
  assert.equal(c.sourceRole,c.authorHandle.toLowerCase()==='@claudeai'?'opus-5-6-official':'opus-5-6-ga');
+}
+const sources=pack.prompt_sources;
+assert.equal(Object.keys(sources).length,25);
+assert.equal(Object.values(sources).filter(x=>x.copyable && x.availability==='online-at-review').length,22);
+assert.equal(sources['x-286'].availability,'archive-only');
+assert.equal(sources['x-622'].url,'https://x.com/ImaginzeRoblox/status/2135370855979061561');
+assert.equal(sources['x-652'].kind,'video-multiturn');
+assert(rows.find(c=>c.id==='x-621').promptHint.includes('@viktor_com  year'));
+assert.equal(rows.find(c=>c.id==='x-286').promptHint,'build a cool infinite canvas ADE.');
+for (const c of rows) {
+ const src=sources[c.id];
+ assert.equal(!!src?.copyable,!!c.promptHint);
+ if (!src) continue;
+ if(c.id!=='x-622') assert.equal(src.url,pack.prompt_replies[c.id]||c.sourceUrl);
+ const detail=read('prompts/'+c.id+'.md');
+ if (['x-286','x-622','x-650','x-652'].includes(c.id)) {
+  for (const value of [src.notes.en,src.notes.zh,src.url]) assert(detail.includes(value));
+ }
+ if(!src.copyable) assert(!detail.includes('~~~text'));
 }
 const filmed=rows.find(c=>c.id==='x-153');
 assert.equal(filmed.promptHint,JSON.parse(video).transcript);
@@ -71,6 +110,9 @@ for(const lang of ['README.md','README.zh-CN.md']) {
  for(const category of new Set(rows.map(c=>c.category))) {
   assert(s.includes('](#'+category+')') && s.includes('<a id="'+category+'"></a>'));
  }
+ assert(s.includes(lang==='README.md'?'22 online and one from a saved copy':'22 段在核查时可在线核对，1 段仅能核对原帖存档'));
+ assert(index.includes(lang==='README.md'?'(saved copy)':'（存档）'));
+ for(const id of ['x-622','x-652']) assert(s.split('\n')[10].includes('./prompts/'+id+'.md'));
  const sections=[s.split('<table>')[0],s.split('</table>').at(-1)];
  for(const part of sections) {
   for(const repo of ['claude-opus-5-6-api','claude-opus-5-6-mcp','n8n-nodes-claude-opus-5-6'])

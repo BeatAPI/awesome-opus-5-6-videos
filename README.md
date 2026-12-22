@@ -4,9 +4,11 @@
 
 [Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
-**200+ projects** · 201 in this repository (9 official, 192 community). **23 verbatim prompts** from the creators. Click a preview for the project and its original X post. We checked attribution and did not rerun the projects.
+**200+ projects** · 201 in this repository (9 official, 192 community). **23 verbatim prompts** from the creators. We verified 22 online and one from a saved copy of the original post. Click a preview for the project and its original X post. We checked attribution and did not rerun the projects.
 
-**Copy a prompt** · [Unravel the page](./prompts/x-139.md#original-prompt--原提示词) · [Website to film](./prompts/x-153.md#original-prompt--原提示词) · [New Year's harbor](./prompts/x-155.md#original-prompt--原提示词) · [Rooftop invitation](./prompts/x-170.md#original-prompt--原提示词) · [Ruined Tokyo](./prompts/x-220.md#original-prompt--原提示词) · [Walking airport](./prompts/x-237.md#original-prompt--原提示词) · [Tiny planet](./prompts/x-242.md#original-prompt--原提示词) · [Watch mechanics](./prompts/x-265.md#original-prompt--原提示词) · [Infinite canvas](./prompts/x-286.md#original-prompt--原提示词) · [Repair shop](./prompts/x-291.md#original-prompt--原提示词) · [Racing through time](./prompts/x-304.md#original-prompt--原提示词) · [Milky Way to quark](./prompts/x-317.md#original-prompt--原提示词) · [Pelican at sunset](./prompts/x-616.md#original-prompt--原提示词) · [Walkable floor plan](./prompts/x-617.md#original-prompt--原提示词) · [Alpine Descent](./prompts/x-618.md#original-prompt--原提示词) · [Crane on a bicycle](./prompts/x-619.md#original-prompt--原提示词) · [Luminous wake](./prompts/x-620.md#original-prompt--原提示词) · [Viktor in 2026](./prompts/x-621.md#original-prompt--原提示词) · [Biscuit heist](./prompts/x-623.md#original-prompt--原提示词) · [Rainy night drive](./prompts/x-624.md#original-prompt--原提示词) · [Animals in motion](./prompts/x-650.md#original-prompt--原提示词) · [Wheelchair derby](./prompts/x-653.md#original-prompt--原提示词) · [Paper plane in orbit](./prompts/x-664.md#original-prompt--原提示词)
+**Copy a prompt** · [Unravel the page](./prompts/x-139.md#original-prompt--原提示词) · [Website to film](./prompts/x-153.md#original-prompt--原提示词) · [New Year's harbor](./prompts/x-155.md#original-prompt--原提示词) · [Rooftop invitation](./prompts/x-170.md#original-prompt--原提示词) · [Ruined Tokyo](./prompts/x-220.md#original-prompt--原提示词) · [Walking airport](./prompts/x-237.md#original-prompt--原提示词) · [Tiny planet](./prompts/x-242.md#original-prompt--原提示词) · [Watch mechanics](./prompts/x-265.md#original-prompt--原提示词) · [Infinite canvas (saved copy)](./prompts/x-286.md#original-prompt--原提示词) · [Repair shop](./prompts/x-291.md#original-prompt--原提示词) · [Racing through time](./prompts/x-304.md#original-prompt--原提示词) · [Milky Way to quark](./prompts/x-317.md#original-prompt--原提示词) · [Pelican at sunset](./prompts/x-616.md#original-prompt--原提示词) · [Walkable floor plan](./prompts/x-617.md#original-prompt--原提示词) · [Alpine Descent](./prompts/x-618.md#original-prompt--原提示词) · [Crane on a bicycle](./prompts/x-619.md#original-prompt--原提示词) · [Luminous wake](./prompts/x-620.md#original-prompt--原提示词) · [Viktor in 2026](./prompts/x-621.md#original-prompt--原提示词) · [Biscuit heist](./prompts/x-623.md#original-prompt--原提示词) · [Rainy night drive](./prompts/x-624.md#original-prompt--原提示词) · [Animals in motion](./prompts/x-650.md#original-prompt--原提示词) · [Wheelchair derby](./prompts/x-653.md#original-prompt--原提示词) · [Paper plane in orbit](./prompts/x-664.md#original-prompt--原提示词)
+
+Other sources · [Four prompt images](./prompts/x-622.md) · [Multi-turn video with photos](./prompts/x-652.md)
 
 [中文说明](./README.zh-CN.md) · [English gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [中文画廊](https://beatapi.io/zh/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [日本語の作例集](https://beatapi.io/ja/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [한국어 갤러리](https://beatapi.io/ko/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
@@ -23,7 +25,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <table>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-103.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-103-77cc3b8660d3.webp" width="100%" alt="Forest dinosaur" /><br /><b>Forest dinosaur</b></a><br /><a href="https://x.com/claudeai/status/2135145199773073510">@claud<wbr>eai</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-104.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp" width="100%" alt="Golden Gate Bridge" /><br /><b>Golden Gate Bridge</b></a><br /><a href="https://x.com/claudeai/status/2135145201278599414">@claud<wbr>eai</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-104.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-e19db18d6ca9.webp" width="100%" alt="Golden Gate Bridge" /><br /><b>Golden Gate Bridge</b></a><br /><a href="https://x.com/claudeai/status/2135145201278599414">@claud<wbr>eai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-105.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-105-a2628fc4e7ad.webp" width="100%" alt="Inside a watch" /><br /><b>Inside a watch</b></a><br /><a href="https://x.com/claudeai/status/2135145210166251836">@claud<wbr>eai</a></td>
 </tr>
 <tr>
@@ -33,7 +35,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-119.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-119-16b920b42f55.webp" width="100%" alt="Manhattan in HTML" /><br /><b>Manhat<wbr>tan in HTML</b></a><br /><a href="https://x.com/aipulseda1ly/status/2135130750949208214">@aipul<wbr>seda1l<wbr>y</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-120.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp" width="100%" alt="FreeCAD planetary gearbox" /><br /><b>FreeCAD planet<wbr>ary gearbox</b></a><br /><a href="https://x.com/KuusiToni/status/2135103582558970057">@Kuusi<wbr>Toni</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-120.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-a6c2c27a5eb5.webp" width="100%" alt="FreeCAD planetary gearbox" /><br /><b>FreeCAD planet<wbr>ary gearbox</b></a><br /><a href="https://x.com/KuusiToni/status/2135103582558970057">@Kuusi<wbr>Toni</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-122.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-122-94b4ec4c540c.webp" width="100%" alt="Felt village" /><br /><b>Felt village</b></a><br /><a href="https://x.com/kaireceipts/status/2135192460888559752">@kaire<wbr>ceipts</a></td>
 </tr>
 <tr>
@@ -52,7 +54,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <td width="33%" valign="top"><a href="./prompts/x-235.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-235-a271ca3d964c.webp" width="100%" alt="Race car assembly" /><br /><b>Race car assembly</b></a><br /><a href="https://x.com/Siyi_Chen1/status/2135149493095985348">@Siyi_<wbr>Chen1</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-237.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-daa1e211d89b.webp" width="100%" alt="Walking airport" /><br /><b>Walking airport</b></a><br /><a href="https://x.com/lateascent/status/2135110626682839278">@latea<wbr>scent</a> · Prompt</td>
+<td width="33%" valign="top"><a href="./prompts/x-237.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-c827c1b49a90.webp" width="100%" alt="Walking airport" /><br /><b>Walking airport</b></a><br /><a href="https://x.com/lateascent/status/2135110626682839278">@latea<wbr>scent</a> · Prompt</td>
 <td width="33%" valign="top"><a href="./prompts/x-238.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-238-3f463bcecd05.webp" width="100%" alt="Tea garden" /><br /><b>Tea garden</b></a><br /><a href="https://x.com/WescheNex1q/status/2135148811152752948">@Wesch<wbr>eNex1q</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-239.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-239-92052ed21f5b.webp" width="100%" alt="ESP32-C6 enclosure" /><br /><b>ESP32-C6 enclos<wbr>ure</b></a><br /><a href="https://x.com/kanekro_x/status/2135147644401971354">@kanek<wbr>ro_x</a></td>
 </tr>
@@ -119,7 +121,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-252.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-252-82d2490a3098.webp" width="100%" alt="Flight trails" /><br /><b>Flight trails</b></a><br /><a href="https://x.com/kumi0708/status/2135207711520460809">@kumi0<wbr>708</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp" width="100%" alt="Black hole notebook" /><br /><b>Black hole notebook</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-233c4a983edd.webp" width="100%" alt="Black hole notebook" /><br /><b>Black hole notebook</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="Floating island" /><br /><b>Floating island</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srika<wbr>nthval<wbr>uri</a></td>
 </tr>
 <tr>
@@ -247,7 +249,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 <table>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-139.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-139-d6417f9668ef.webp" width="100%" alt="Unravel the page" /><br /><b>Unravel the page</b></a><br /><a href="https://x.com/satvikps/status/2135194700147785895">@satvi<wbr>kps</a> · Prompt</td>
-<td width="33%" valign="top"><a href="./prompts/x-159.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp" width="100%" alt="Garden planner" /><br /><b>Garden planner</b></a><br /><a href="https://x.com/claudeai/status/2135145202864337094">@claud<wbr>eai</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-159.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-b4ec9b55f5c0.webp" width="100%" alt="Garden planner" /><br /><b>Garden planner</b></a><br /><a href="https://x.com/claudeai/status/2135145202864337094">@claud<wbr>eai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-162.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-162-bc22ff53fd4c.webp" width="100%" alt="Native spreadsheet" /><br /><b>Native spread<wbr>sheet</b></a><br /><a href="https://x.com/taylorotwell/status/2135164484125622775">@taylo<wbr>rotwel<wbr>l</a></td>
 </tr>
 <tr>

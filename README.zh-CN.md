@@ -4,9 +4,11 @@
 
 [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
-**200+ 件作品** · 本仓库现收录 201 件（官方 9 件，社区 192 件），其中 **23 件附作者公开的提示词原文**。点击预览图查看详情和 X 原帖。已核对出处与作者，未复跑项目。
+**200+ 件作品** · 本仓库现收录 201 件（官方 9 件，社区 192 件），其中 **23 件附作者公开的提示词原文**。其中 22 段在核查时可在线核对，1 段仅能核对原帖存档。点击预览图查看详情和 X 原帖。已核对出处与作者，未复跑项目。
 
-**直接查看原文** · [拆开毛衣网页](./prompts/x-139.md#original-prompt--原提示词) · [从网址到宣传片](./prompts/x-153.md#original-prompt--原提示词) · [跨年雪港](./prompts/x-155.md#original-prompt--原提示词) · [屋顶派对请柬](./prompts/x-170.md#original-prompt--原提示词) · [废墟中的东京](./prompts/x-220.md#original-prompt--原提示词) · [会走路的机场](./prompts/x-237.md#original-prompt--原提示词) · [微缩星球](./prompts/x-242.md#original-prompt--原提示词) · [腕表拆解](./prompts/x-265.md#original-prompt--原提示词) · [无限画布](./prompts/x-286.md#original-prompt--原提示词) · [电子维修店](./prompts/x-291.md#original-prompt--原提示词) · [穿越年代的赛车](./prompts/x-304.md#original-prompt--原提示词) · [从银河到夸克](./prompts/x-317.md#original-prompt--原提示词) · [日落骑行的鹈鹕](./prompts/x-616.md#original-prompt--原提示词) · [从户型图到样板间](./prompts/x-617.md#original-prompt--原提示词) · [高山速降](./prompts/x-618.md#original-prompt--原提示词) · [骑车的灰鹤](./prompts/x-619.md#original-prompt--原提示词) · [发光的船尾波](./prompts/x-620.md#original-prompt--原提示词) · [Viktor 年度回顾](./prompts/x-621.md#original-prompt--原提示词) · [双狗偷饼干](./prompts/x-623.md#original-prompt--原提示词) · [雨夜行车](./prompts/x-624.md#original-prompt--原提示词) · [老照片里的动物](./prompts/x-650.md#original-prompt--原提示词) · [轮椅碰撞赛](./prompts/x-653.md#original-prompt--原提示词) · [纸飞机飞向太空](./prompts/x-664.md#original-prompt--原提示词)
+**直接查看原文** · [拆开毛衣网页](./prompts/x-139.md#original-prompt--原提示词) · [从网址到宣传片](./prompts/x-153.md#original-prompt--原提示词) · [跨年雪港](./prompts/x-155.md#original-prompt--原提示词) · [屋顶派对请柬](./prompts/x-170.md#original-prompt--原提示词) · [废墟中的东京](./prompts/x-220.md#original-prompt--原提示词) · [会走路的机场](./prompts/x-237.md#original-prompt--原提示词) · [微缩星球](./prompts/x-242.md#original-prompt--原提示词) · [腕表拆解](./prompts/x-265.md#original-prompt--原提示词) · [无限画布（存档）](./prompts/x-286.md#original-prompt--原提示词) · [电子维修店](./prompts/x-291.md#original-prompt--原提示词) · [穿越年代的赛车](./prompts/x-304.md#original-prompt--原提示词) · [从银河到夸克](./prompts/x-317.md#original-prompt--原提示词) · [日落骑行的鹈鹕](./prompts/x-616.md#original-prompt--原提示词) · [从户型图到样板间](./prompts/x-617.md#original-prompt--原提示词) · [高山速降](./prompts/x-618.md#original-prompt--原提示词) · [骑车的灰鹤](./prompts/x-619.md#original-prompt--原提示词) · [发光的船尾波](./prompts/x-620.md#original-prompt--原提示词) · [Viktor 年度回顾](./prompts/x-621.md#original-prompt--原提示词) · [双狗偷饼干](./prompts/x-623.md#original-prompt--原提示词) · [雨夜行车](./prompts/x-624.md#original-prompt--原提示词) · [老照片里的动物](./prompts/x-650.md#original-prompt--原提示词) · [轮椅碰撞赛](./prompts/x-653.md#original-prompt--原提示词) · [纸飞机飞向太空](./prompts/x-664.md#original-prompt--原提示词)
+
+其他来源 · [四图提示词](./prompts/x-622.md) · [含照片的多轮对话视频](./prompts/x-652.md)
 
 [English README](./README.md) · [English gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [中文画廊](https://beatapi.io/zh/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [日本語の作例集](https://beatapi.io/ja/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [한국어 갤러리](https://beatapi.io/ko/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
@@ -23,7 +25,7 @@
 <table>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-103.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-103-77cc3b8660d3.webp" width="100%" alt="森林恐龙" /><br /><b>森林恐龙</b></a><br /><a href="https://x.com/claudeai/status/2135145199773073510">@claud<wbr>eai</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-104.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp" width="100%" alt="金门大桥" /><br /><b>金门大桥</b></a><br /><a href="https://x.com/claudeai/status/2135145201278599414">@claud<wbr>eai</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-104.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-e19db18d6ca9.webp" width="100%" alt="金门大桥" /><br /><b>金门大桥</b></a><br /><a href="https://x.com/claudeai/status/2135145201278599414">@claud<wbr>eai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-105.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-105-a2628fc4e7ad.webp" width="100%" alt="机械腕表内部" /><br /><b>机械腕表内部</b></a><br /><a href="https://x.com/claudeai/status/2135145210166251836">@claud<wbr>eai</a></td>
 </tr>
 <tr>
@@ -33,7 +35,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-119.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-119-16b920b42f55.webp" width="100%" alt="单文件曼哈顿" /><br /><b>单文件曼哈顿</b></a><br /><a href="https://x.com/aipulseda1ly/status/2135130750949208214">@aipul<wbr>seda1l<wbr>y</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-120.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp" width="100%" alt="FreeCAD 行星齿轮箱" /><br /><b>FreeCAD 行星齿轮箱</b></a><br /><a href="https://x.com/KuusiToni/status/2135103582558970057">@Kuusi<wbr>Toni</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-120.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-a6c2c27a5eb5.webp" width="100%" alt="FreeCAD 行星齿轮箱" /><br /><b>FreeCAD 行星齿轮箱</b></a><br /><a href="https://x.com/KuusiToni/status/2135103582558970057">@Kuusi<wbr>Toni</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-122.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-122-94b4ec4c540c.webp" width="100%" alt="羊毛毡村庄" /><br /><b>羊毛毡村庄</b></a><br /><a href="https://x.com/kaireceipts/status/2135192460888559752">@kaire<wbr>ceipts</a></td>
 </tr>
 <tr>
@@ -52,7 +54,7 @@
 <td width="33%" valign="top"><a href="./prompts/x-235.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-235-a271ca3d964c.webp" width="100%" alt="赛车装配" /><br /><b>赛车装配</b></a><br /><a href="https://x.com/Siyi_Chen1/status/2135149493095985348">@Siyi_<wbr>Chen1</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="./prompts/x-237.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-daa1e211d89b.webp" width="100%" alt="会走路的机场" /><br /><b>会走路的机场</b></a><br /><a href="https://x.com/lateascent/status/2135110626682839278">@latea<wbr>scent</a> · 附提示词</td>
+<td width="33%" valign="top"><a href="./prompts/x-237.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-c827c1b49a90.webp" width="100%" alt="会走路的机场" /><br /><b>会走路的机场</b></a><br /><a href="https://x.com/lateascent/status/2135110626682839278">@latea<wbr>scent</a> · 附提示词</td>
 <td width="33%" valign="top"><a href="./prompts/x-238.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-238-3f463bcecd05.webp" width="100%" alt="茶室与拱桥" /><br /><b>茶室与拱桥</b></a><br /><a href="https://x.com/WescheNex1q/status/2135148811152752948">@Wesch<wbr>eNex1q</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-239.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-239-92052ed21f5b.webp" width="100%" alt="开发板外壳" /><br /><b>开发板外壳</b></a><br /><a href="https://x.com/kanekro_x/status/2135147644401971354">@kanek<wbr>ro_x</a></td>
 </tr>
@@ -119,7 +121,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-252.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-252-82d2490a3098.webp" width="100%" alt="空中轨迹" /><br /><b>空中轨迹</b></a><br /><a href="https://x.com/kumi0708/status/2135207711520460809">@kumi0<wbr>708</a></td>
-<td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp" width="100%" alt="笔记里的黑洞" /><br /><b>笔记里的黑洞</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-253.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-233c4a983edd.webp" width="100%" alt="笔记里的黑洞" /><br /><b>笔记里的黑洞</b></a><br /><a href="https://x.com/dev_mep/status/2135132940770456020">@dev_mep</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-255.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-255-5a53094f2ce6.webp" width="100%" alt="悬浮岛" /><br /><b>悬浮岛</b></a><br /><a href="https://x.com/srikanthvaluri/status/2135208258235429367">@srika<wbr>nthval<wbr>uri</a></td>
 </tr>
 <tr>
@@ -247,7 +249,7 @@
 <table>
 <tr>
 <td width="33%" valign="top"><a href="./prompts/x-139.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-139-d6417f9668ef.webp" width="100%" alt="拆开毛衣网页" /><br /><b>拆开毛衣网页</b></a><br /><a href="https://x.com/satvikps/status/2135194700147785895">@satvi<wbr>kps</a> · 附提示词</td>
-<td width="33%" valign="top"><a href="./prompts/x-159.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp" width="100%" alt="社区花园排班表" /><br /><b>社区花园排班表</b></a><br /><a href="https://x.com/claudeai/status/2135145202864337094">@claud<wbr>eai</a></td>
+<td width="33%" valign="top"><a href="./prompts/x-159.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-b4ec9b55f5c0.webp" width="100%" alt="社区花园排班表" /><br /><b>社区花园排班表</b></a><br /><a href="https://x.com/claudeai/status/2135145202864337094">@claud<wbr>eai</a></td>
 <td width="33%" valign="top"><a href="./prompts/x-162.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-162-bc22ff53fd4c.webp" width="100%" alt="原生电子表格" /><br /><b>原生电子表格</b></a><br /><a href="https://x.com/taylorotwell/status/2135164484125622775">@taylo<wbr>rotwel<wbr>l</a></td>
 </tr>
 <tr>

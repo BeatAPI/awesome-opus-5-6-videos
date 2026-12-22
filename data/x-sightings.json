@@ -45,7 +45,7 @@
   },
   "policy": {
     "source_rule": "Original X posts explicitly crediting Opus 5.6 for a specific project. Dates come from status IDs and post timestamps. Author reports, not independent reruns.",
-    "promptHint": "Exact text from 18 original posts, four same-author replies and the visible Prompt field in the x-153 video at 0.5 and 1.5 seconds. Blank where unavailable or incomplete.",
+    "promptHint": "18 original post texts (including one verified only from a saved copy), four same-author replies and one on-screen prompt. Image-only and multi-turn sources have separate notes and no verbatim text.",
     "rights": "Creator content and previews remain with their authors."
   },
   "sightings": [
@@ -88,7 +88,7 @@
       "authorHandle": "@claudeai",
       "sourceUrl": "https://x.com/claudeai/status/2135145201278599414",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-12e37e479aa2.webp",
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-104-e19db18d6ca9.webp",
       "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
@@ -261,7 +261,7 @@
       "authorHandle": "@KuusiToni",
       "sourceUrl": "https://x.com/KuusiToni/status/2135103582558970057",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-5beb9e669e3d.webp",
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-120-a6c2c27a5eb5.webp",
       "techStack": [
         "FreeCAD"
       ],
@@ -874,7 +874,7 @@
       "authorHandle": "@claudeai",
       "sourceUrl": "https://x.com/claudeai/status/2135145202864337094",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-9babf2be9bad.webp",
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-159-b4ec9b55f5c0.webp",
       "techStack": [],
       "status": "post-launch-live",
       "promptHint": "",
@@ -1711,7 +1711,7 @@
       "authorHandle": "@lateascent",
       "sourceUrl": "https://x.com/lateascent/status/2135110626682839278",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-daa1e211d89b.webp",
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-237-c827c1b49a90.webp",
       "techStack": [],
       "status": "post-launch-live",
       "promptHint": "research the real layout of sfo, then make every terminal stand up into one giant robot and stomp around. keep the physics credible.",
@@ -2056,7 +2056,7 @@
       "authorHandle": "@dev_mep",
       "sourceUrl": "https://x.com/dev_mep/status/2135132940770456020",
       "mediaType": "video",
-      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-8c39e0cbccec.webp",
+      "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-253-233c4a983edd.webp",
       "techStack": [
         "Three.js",
         "GLSL"
@@ -2667,7 +2667,7 @@
       "thumbnail": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-291-d3b8bdb2fd1f.webp",
       "techStack": [],
       "status": "post-launch-live",
-      "promptHint": "make me an awwards winning website that does small electronics repair , use real images",
+      "promptHint": " make me an awwards winning website that does small electronics repair , use real images",
       "title": "Repair shop",
       "shortTitle": "Repair shop",
       "summaryEn": "The brief asks for real photos on a repair shop site.",
@@ -4554,9 +4554,9 @@
       "titleJa": "自転車に乗るクロヅル",
       "shortTitleJa": "自転車に乗るクロヅル",
       "summaryJa": "クロヅルが水辺から宇宙まで自転車で走る。",
-      "titleKo": "자전거 타는 두루미",
-      "shortTitleKo": "자전거 타는 두루미",
-      "summaryKo": "두루미가 물가에서 우주까지 자전거를 탄다."
+      "titleKo": "자전거 타는 검은목두루미",
+      "shortTitleKo": "자전거 타는 검은목두루미",
+      "summaryKo": "검은목두루미가 물가에서 우주까지 자전거를 탄다."
     },
     {
       "id": "x-620",
@@ -5783,7 +5783,7 @@
       "summaryZh": "短片介绍团队的风暴集合模型。",
       "titleJa": "熱帯低気圧の解説",
       "shortTitleJa": "熱帯低気圧の解説",
-      "summaryJa": "研究チームの台風解析用アンサンブルモデルを映像で紹介する。",
+      "summaryJa": "研究チームの熱帯低気圧解析用アンサンブルモデルを映像で紹介する。",
       "titleKo": "열대 저기압 해설",
       "shortTitleKo": "열대 저기압 해설",
       "summaryKo": "연구팀의 폭풍 분석 앙상블 모델을 영상으로 소개한다."
@@ -5853,5 +5853,307 @@
     "x-618": "https://x.com/0xMitto/status/2135384828975382656",
     "x-620": "https://x.com/azygod/status/2135382734008660372",
     "x-624": "https://x.com/mayank0324/status/2135356683329397234"
+  },
+  "prompt_sources": {
+    "x-139": {
+      "kind": "post",
+      "url": "https://x.com/satvikps/status/2135194700147785895",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-153": {
+      "kind": "video",
+      "url": "https://x.com/Anish_m/status/2135162205041762626",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "Transcribed from the Prompt field at 0.5 and 1.5 seconds.",
+        "zh": "逐字转录自原视频 0.5 秒和 1.5 秒的 Prompt 栏。",
+        "ja": "動画の0.5秒と1.5秒のプロンプト欄から書き起こしました。",
+        "ko": "영상 0.5초와 1.5초의 프롬프트 입력란에서 옮겼습니다."
+      }
+    },
+    "x-155": {
+      "kind": "post",
+      "url": "https://x.com/oziyavvo/status/2135156323280941237",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-170": {
+      "kind": "post",
+      "url": "https://x.com/ElevenCreative/status/2135171191363273146",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-220": {
+      "kind": "post",
+      "url": "https://x.com/semichenkko/status/2135118423894225379",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-237": {
+      "kind": "post",
+      "url": "https://x.com/lateascent/status/2135110626682839278",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-242": {
+      "kind": "post",
+      "url": "https://x.com/evgenia_vibes/status/2135107707115819052",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-265": {
+      "kind": "post",
+      "url": "https://x.com/ElevenCreative/status/2135158317517537408",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-286": {
+      "kind": "post",
+      "url": "https://x.com/openmys/status/2135208909904453987",
+      "availability": "archive-only",
+      "copyable": true,
+      "notes": {
+        "en": "Only a saved copy of the original post could be verified. The text below preserves the author’s original wording.",
+        "zh": "目前只能核对原帖存档。下方保留作者当时的原文。",
+        "ja": "現在確認できるのは元の投稿の保存記録のみです。以下は当時の原文です。",
+        "ko": "현재는 원 게시물의 보관본만 확인할 수 있습니다. 아래는 당시의 원문입니다."
+      }
+    },
+    "x-291": {
+      "kind": "post",
+      "url": "https://x.com/Ryo0Saeba/status/2135189525634899980",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-304": {
+      "kind": "post",
+      "url": "https://x.com/Mr_nexp/status/2135161433281216835",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-317": {
+      "kind": "post",
+      "url": "https://x.com/nymboafterdark/status/2135140680284405897",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-616": {
+      "kind": "post",
+      "url": "https://x.com/deweytn/status/2135395248696078342",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-617": {
+      "kind": "reply",
+      "url": "https://x.com/mika_systems/status/2135398957144563842",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "The creator posted the prompt in a reply.",
+        "zh": "作者在同一讨论串的回复中公开了提示词。",
+        "ja": "作者が同じスレッドの返信でプロンプトを公開しました。",
+        "ko": "제작자가 같은 스레드의 답글에 프롬프트를 공개했습니다."
+      }
+    },
+    "x-618": {
+      "kind": "reply",
+      "url": "https://x.com/0xMitto/status/2135384828975382656",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "The creator posted the prompt in a reply.",
+        "zh": "作者在同一讨论串的回复中公开了提示词。",
+        "ja": "作者が同じスレッドの返信でプロンプトを公開しました。",
+        "ko": "제작자가 같은 스레드의 답글에 프롬프트를 공개했습니다."
+      }
+    },
+    "x-619": {
+      "kind": "post",
+      "url": "https://x.com/tell1skivi/status/2135382935444377999",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-620": {
+      "kind": "reply",
+      "url": "https://x.com/azygod/status/2135382734008660372",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "The creator posted the prompt in a reply.",
+        "zh": "作者在同一讨论串的回复中公开了提示词。",
+        "ja": "作者が同じスレッドの返信でプロンプトを公開しました。",
+        "ko": "제작자가 같은 스레드의 답글에 프롬프트를 공개했습니다."
+      }
+    },
+    "x-621": {
+      "kind": "post",
+      "url": "https://x.com/zvierievann/status/2135373525439443219",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-622": {
+      "kind": "image-reply",
+      "url": "https://x.com/ImaginzeRoblox/status/2135370855979061561",
+      "availability": "online-at-review",
+      "copyable": false,
+      "notes": {
+        "en": "The creator shared the full prompt in four images in a reply. Line wrapping is ambiguous, so no text is transcribed here.",
+        "zh": "作者在回复中用四张图片公开了完整提示词。无法区分自动折行和手动换行，因此不转录为文本。",
+        "ja": "作者が返信の4枚の画像でプロンプト全文を公開しています。折り返しと改行を区別できないため、文字起こしはしていません。",
+        "ko": "제작자가 답글에 이미지 네 장으로 전체 프롬프트를 공개했습니다. 자동 줄 바꿈과 직접 넣은 줄 바꿈을 구분할 수 없어 텍스트로 옮기지 않았습니다."
+      }
+    },
+    "x-623": {
+      "kind": "post",
+      "url": "https://x.com/AbhayPerspctve/status/2135365007244419138",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-624": {
+      "kind": "reply",
+      "url": "https://x.com/mayank0324/status/2135356683329397234",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "The creator posted the prompt in a reply.",
+        "zh": "作者在同一讨论串的回复中公开了提示词。",
+        "ja": "作者が同じスレッドの返信でプロンプトを公開しました。",
+        "ko": "제작자가 같은 스레드의 답글에 프롬프트를 공개했습니다."
+      }
+    },
+    "x-650": {
+      "kind": "post",
+      "url": "https://x.com/gangadhar__s/status/2135391848017662130",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "The text below follows the creator’s written post. The video reenactment differs in capitalization and punctuation.",
+        "zh": "下方逐字引用作者帖文。视频重演时的大小写和标点有差异。",
+        "ja": "以下は作者の投稿本文からの引用です。動画の再現場面とは大文字と小文字の使い方や句読点が異なります。",
+        "ko": "아래 원문은 제작자의 게시글에서 인용했습니다. 영상의 재연 장면과는 대소문자 및 문장 부호가 다릅니다."
+      }
+    },
+    "x-652": {
+      "kind": "video-multiturn",
+      "url": "https://x.com/martin_uix/status/2135387996257972339",
+      "availability": "online-at-review",
+      "copyable": false,
+      "notes": {
+        "en": "The opening request is visible at 0.25 seconds. The creator then answered follow-up questions and supplied photos at 8.08 and 15.77 seconds. The first request alone does not cover the workflow.",
+        "zh": "原视频 0.25 秒可读首轮请求。随后还有多轮问答，作者在 8.08 秒和 15.77 秒提供了照片。首轮文字无法涵盖完整流程。",
+        "ja": "元動画の0.25秒地点で最初の依頼を読めます。その後もやり取りが続き、作者は8.08秒と15.77秒の時点で写真を提供しました。最初の依頼だけでは全工程を再現できません。",
+        "ko": "원본 영상 0.25초에 첫 요청이 보입니다. 이후 여러 차례 문답이 이어지고 제작자는 8.08초와 15.77초에 사진을 제공했습니다. 첫 요청만으로는 전체 과정을 재현할 수 없습니다."
+      }
+    },
+    "x-653": {
+      "kind": "post",
+      "url": "https://x.com/RobinDenmark/status/2135387765554458899",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    },
+    "x-664": {
+      "kind": "post",
+      "url": "https://x.com/evachenbuilds/status/2135385451339055571",
+      "availability": "online-at-review",
+      "copyable": true,
+      "notes": {
+        "en": "From the creator’s post.",
+        "zh": "原文来自作者帖文。",
+        "ja": "作者の投稿本文から引用。",
+        "ko": "제작자의 게시글에서 인용했습니다."
+      }
+    }
   }
 }

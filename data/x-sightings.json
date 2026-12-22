@@ -36,17 +36,20 @@
   },
   "total_count": 201,
   "breakdown": {
-    "post_launch_ga": 102,
-    "official_claudeai": 16,
-    "pre_launch_archive": 99,
+    "post_launch_ga": 97,
+    "official_claudeai": 15,
+    "community_post_launch_ga": 82,
+    "pre_launch_archive": 104,
+    "pre_launch_observations": 99,
+    "pre_launch_duet_context": 5,
     "visual_r2_webp": 189,
     "text_only": 12,
     "categories": 11
   },
   "policy": {
-    "source_rule": "201 curated first-party X author status URLs (102 post-launch GA cases including 16 official @claudeai launch demos + 99 verified pre-launch archive cases). Anthropic officially launched Claude Opus 5.6 and Claude Sonnet 5.6 on 2026-12-21; both models are live in production on BeatAPI at 65% off official list pricing.",
+    "source_rule": "201 curated first-party X author status URLs: 97 post-launch GA cases (15 official @claudeai launch demos + 82 community GA cases, 100% UTC posted_date >= 2026-12-21) + 104 pre-launch archive & Claude Duet context cases (99 pre-launch observations + 5 pre-launch Claude Duet context posts, UTC posted_date < 2026-12-21). Anthropic officially launched Claude Opus 5.6 and Claude Sonnet 5.6 on 2026-12-21; both models are live in production on BeatAPI at 65% off official list pricing.",
     "visual_assets": "189 visual entries use permanent cdn.beatapi.io R2 WebP preview frames; 12 text-only entries carry empty media_preview_url and are indexed below their category grids.",
-    "provenance_labels": "Every record explicitly distinguishes post-launch-ga (status: post-launch-live) from pre-launch-archive (status: pre-launch-verified).",
+    "provenance_labels": "Every record enforces UTC date consistency: post-launch-ga (status: post-launch-live, posted_date >= 2026-12-21) vs pre-launch-archive (status: pre-launch-verified, posted_date < 2026-12-21, including 5 duet-context records).",
     "competitor_aggregator_links": "forbidden"
   },
   "sightings": [
@@ -2402,8 +2405,8 @@
     },
     {
       "id": "x-201",
-      "release_phase": "post-launch-ga",
-      "source_role": "opus-5-6-official",
+      "release_phase": "pre-launch-archive",
+      "source_role": "duet-context",
       "category": "claude-duet",
       "scenario": "Claude Duet",
       "posted_date": "2026-12-10",
@@ -2415,20 +2418,19 @@
       "summary_en": "Anthropic announced Claude Duet's general availability with no waitlist across 150+ countries for Pro, Max, Ultra, and Team plans as a proactive agent that monitors connected email and calendar tools and initiates work.",
       "tech_stack": [
         "Claude Duet",
-        "Claude Opus 5.6",
         "Multi-Channel Workspace"
       ],
       "observed_upgrade": "Official @claudeai launch showcase (6.09M+ views, 27.5K+ likes, 9.4K+ bookmarks).",
       "prompt_hint": "Anthropic announced Claude Duet's general availability with no waitlist across 150+ countries for Pro, Max, Ultra, and Team plans as a proactive agent that monitors connected email and calendar tools and initiates work.",
       "metrics_note": "Observed X engagement (2026-12-22): 6.09M views, 27.6K likes, 9.4K bookmarks.",
       "media_type": "video",
-      "status": "post-launch-live",
+      "status": "pre-launch-verified",
       "media_preview_url": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-201-20a70b39ac2c.webp"
     },
     {
       "id": "x-202",
-      "release_phase": "post-launch-ga",
-      "source_role": "opus-5-6-ga",
+      "release_phase": "pre-launch-archive",
+      "source_role": "duet-context",
       "category": "claude-duet",
       "scenario": "Claude Duet",
       "posted_date": "2026-12-10",
@@ -2440,14 +2442,13 @@
       "summary_en": "Practical video walkthrough from Anthropic's Lydia Hallie demonstrating her daily Claude Duet workflows and clarifying when to use proactive Duet channels versus bounded Claude Code Projects.",
       "tech_stack": [
         "Claude Code",
-        "Claude Duet",
-        "Claude Opus 5.6"
+        "Claude Duet"
       ],
       "observed_upgrade": "First-party product guidance (529K+ views, 5.2K+ likes, 3.1K+ bookmarks).",
       "prompt_hint": "Practical video walkthrough from Anthropic's Lydia Hallie demonstrating her daily Claude Duet workflows and clarifying when to use proactive Duet channels versus bounded Claude Code Projects.",
       "metrics_note": "Observed X engagement (2026-12-22): 529.3K views, 5.2K likes, 3.1K bookmarks.",
       "media_type": "video",
-      "status": "post-launch-live",
+      "status": "pre-launch-verified",
       "media_preview_url": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-202-26f53a1abf1c.webp"
     },
     {
@@ -2477,8 +2478,8 @@
     },
     {
       "id": "x-204",
-      "release_phase": "post-launch-ga",
-      "source_role": "opus-5-6-ga",
+      "release_phase": "pre-launch-archive",
+      "source_role": "duet-context",
       "category": "claude-duet",
       "scenario": "Claude Duet",
       "posted_date": "2026-12-20",
@@ -2490,20 +2491,19 @@
       "summary_en": "Power user explains why mirroring Claude Projects with too many narrow Duet channels creates routing friction, recommending fewer broader channels tailored to recurring email, calendar, and subscription sweeps.",
       "tech_stack": [
         "Claude Duet",
-        "Claude Opus 5.6",
         "Multi-Channel Workspace"
       ],
       "observed_upgrade": "High-signal practitioner playbook (47K+ views, 305 bookmarks) for structuring real Duet workspaces.",
       "prompt_hint": "Power user explains why mirroring Claude Projects with too many narrow Duet channels creates routing friction, recommending fewer broader channels tailored to recurring email, calendar, and subscription sweeps.",
       "metrics_note": "Observed X engagement (2026-12-22): 47.2K views, 291 likes, 305 bookmarks.",
       "media_type": "image",
-      "status": "post-launch-live",
+      "status": "pre-launch-verified",
       "media_preview_url": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-204-269eaabd1b60.webp"
     },
     {
       "id": "x-205",
-      "release_phase": "post-launch-ga",
-      "source_role": "opus-5-6-ga",
+      "release_phase": "pre-launch-archive",
+      "source_role": "duet-context",
       "category": "claude-duet",
       "scenario": "Claude Duet",
       "posted_date": "2026-11-29",
@@ -2515,14 +2515,13 @@
       "summary_en": "Operator shares a full 9-channel Claude Duet setup covering Chief of Staff morning briefs, Customer Support inbox sweeps, Store Ops stuck-order alerts, Daily Analytics, Ad Creatives, Partnerships, Supplier Finance, Content Forge, and GTM Lab.",
       "tech_stack": [
         "Claude Duet",
-        "Claude Opus 5.6",
         "Multi-Channel Workspace"
       ],
       "observed_upgrade": "Concrete multi-department SMB operating template (78K+ views, 493 bookmarks).",
       "prompt_hint": "Operator shares a full 9-channel Claude Duet setup covering Chief of Staff morning briefs, Customer Support inbox sweeps, Store Ops stuck-order alerts, Daily Analytics, Ad Creatives, Partnerships, Supplier Finance, Content Forge, and GTM Lab.",
       "metrics_note": "Observed X engagement (2026-12-22): 78.4K views, 287 likes, 493 bookmarks.",
       "media_type": "image",
-      "status": "post-launch-live",
+      "status": "pre-launch-verified",
       "media_preview_url": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-205-4b67f2a3d05e.webp"
     },
     {
@@ -2577,8 +2576,8 @@
     },
     {
       "id": "x-209",
-      "release_phase": "post-launch-ga",
-      "source_role": "opus-5-6-ga",
+      "release_phase": "pre-launch-archive",
+      "source_role": "duet-context",
       "category": "claude-duet",
       "scenario": "Claude Duet",
       "posted_date": "2026-12-10",
@@ -2590,14 +2589,13 @@
       "summary_en": "Breakdown of how Claude Duet consolidates inbox triage, calendar checks, morning briefs, and interactive cloud browser takeover (with human approval before payments or deletions) into a single proactive app.",
       "tech_stack": [
         "Claude Duet",
-        "Claude Opus 5.6",
         "Multi-Channel Workspace"
       ],
       "observed_upgrade": "Clear comparison against fragile multi-step DIY workflow chains (21K+ views, 118 bookmarks).",
       "prompt_hint": "Breakdown of how Claude Duet consolidates inbox triage, calendar checks, morning briefs, and interactive cloud browser takeover (with human approval before payments or deletions) into a single proactive app.",
       "metrics_note": "Observed X engagement (2026-12-22): 21.3K views, 141 likes, 118 bookmarks.",
       "media_type": "video",
-      "status": "post-launch-live",
+      "status": "pre-launch-verified",
       "media_preview_url": "https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-209-6f8be279eaa7.webp"
     },
     {

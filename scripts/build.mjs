@@ -64,6 +64,7 @@ function phaseBadge(s, lang) {
   const isZh = lang === 'zh';
   if (s.source_role === 'opus-5-6-official') return isZh ? '官方' : 'Official';
   if (s.release_phase === 'post-launch-ga') return 'GA';
+  if (s.source_role === 'duet-context') return isZh ? 'Duet 背景' : 'Duet Context';
   return isZh ? '归档' : 'Archive';
 }
 
@@ -80,7 +81,8 @@ function sortCategoryItems(list) {
   const rank = (s) => {
     if (s.source_role === 'opus-5-6-official') return 0;
     if (s.release_phase === 'post-launch-ga') return 1;
-    return 2;
+    if (s.source_role === 'duet-context') return 2;
+    return 3;
   };
   return list
     .map((item, idx) => ({ item, idx }))
@@ -140,7 +142,9 @@ function buildDetailPage(s) {
     ? 'Official @claudeai Launch Demo · GA LIVE'
     : s.release_phase === 'post-launch-ga'
       ? 'Post-Launch GA Showcase · Opus 5.6 LIVE'
-      : 'Pre-Launch Verified Archive · Opus 5.6 LIVE';
+      : s.source_role === 'duet-context'
+        ? 'Pre-Launch Claude Duet Context · Verified'
+        : 'Pre-Launch Verified Archive · Opus 5.6 LIVE';
   const lines = [
     `# ${s.title}`,
     '',
@@ -196,7 +200,10 @@ function buildReadme(lang) {
   const total = sightings.length;
   const gaCount = sightings.filter((s) => s.release_phase === 'post-launch-ga').length;
   const offCount = sightings.filter((s) => s.source_role === 'opus-5-6-official').length;
+  const commGaCount = gaCount - offCount;
   const preCount = sightings.filter((s) => s.release_phase === 'pre-launch-archive').length;
+  const duetCtxCount = sightings.filter((s) => s.source_role === 'duet-context').length;
+  const preObsCount = preCount - duetCtxCount;
   const visualCount = sightings.filter((s) => Boolean(s.media_preview_url)).length;
   const textCount = total - visualCount;
 
@@ -222,8 +229,8 @@ function buildReadme(lang) {
     altLink,
     '',
     isZh
-      ? `精选 **${total} 条**全网一手 X 原作者分享的 **Claude Opus 5.6** 实测案例（前置 **${gaCount} 条正式版 GA 案例**含 **${offCount} 条 \`@claudeai\` 官方演示** + 后置 **${preCount} 条发布前实测归档**；${visualCount} 张永久 \`cdn.beatapi.io\` WebP 视觉卡 + ${textCount} 条纯文字索引，覆盖 11 个场景分类与 7 大官方核心卖点：Claude 3D 构建、物理模拟、动画解说/SVG/Canvas/WebGPU、前端界面与交互设计、Agentic Coding、复杂文档投研、Claude Duet）。**\`claude-opus-5-6\`**（\`$1.40\` 输入 / \`$0.07\` 缓存读 / \`$7.00\` 输出 per 1M tokens，较官价 \`$4.00/$20.00\` 立省 **65% OFF**）与 **\`claude-sonnet-5-6\`**（\`$0.70\` 输入 / \`$0.07\` 缓存读 / \`$3.50\` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) 与 [Claude Sonnet 5.6 API](${URLS.sonnet56Api}) 正式 **LIVE**（原生 Anthropic Messages 协议，Base URL \`https://direct.beatapi.io\`）。`
-      : `**${total} curated first-party X showcases** of **Claude Opus 5.6** (**${gaCount} post-launch GA cases** including **${offCount} official \`@claudeai\` launch demos** + **${preCount} verified pre-launch archive cases**; ${visualCount} visual cards on permanent \`cdn.beatapi.io\` R2 WebP + ${textCount} text-only index rows across 11 tracks covering all 7 official launch pillars: Claude 3D Builds, Physics Simulation, Animation/SVG/Canvas/WebGPU, Frontend & UI Design, Agentic Coding, Complex Docs/Research/Data Viz, and Claude Duet). **\`claude-opus-5-6\`** (\`$1.40\` input / \`$0.07\` cached read / \`$7.00\` output per 1M tokens, **65% off** Anthropic \`$4.00/$20.00\`) and **\`claude-sonnet-5-6\`** (\`$0.70\` input / \`$0.07\` cached read / \`$3.50\` output, **65% off**) are **LIVE** on [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) and [Claude Sonnet 5.6 API](${URLS.sonnet56Api}) via native Anthropic Messages (\`https://direct.beatapi.io\`).`,
+      ? `精选 **${total} 条**全网一手 X 原作者分享的 **Claude Opus 5.6** 实测案例（**${gaCount} 条发布后正式版 GA 案例**含 **${offCount} 条 \`@claudeai\` 官方演示** + **${commGaCount} 条社区正式版**，100% UTC 日期 \`>= 2026-12-21\`；+ **${preCount} 条发布前实测与 Duet 背景资料**，含 **${preObsCount} 条发布前观测** + **${duetCtxCount} 条发布前 Claude Duet 背景**；${visualCount} 张永久 \`cdn.beatapi.io\` WebP 视觉卡 + ${textCount} 条纯文字索引，覆盖 11 个场景分类与 7 大核心方向：Claude 3D 构建、物理模拟、动画解说/SVG/Canvas/WebGPU、前端界面与交互设计、Agentic Coding、复杂文档投研、Claude Duet）。**\`claude-opus-5-6\`**（\`$1.40\` 输入 / \`$0.07\` 缓存读 / \`$7.00\` 输出 per 1M tokens，较官价 \`$4.00/$20.00\` 立省 **65% OFF**）与 **\`claude-sonnet-5-6\`**（\`$0.70\` 输入 / \`$0.07\` 缓存读 / \`$3.50\` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) 与 [Claude Sonnet 5.6 API](${URLS.sonnet56Api}) 正式 **LIVE**（原生 Anthropic Messages 协议，Base URL \`https://direct.beatapi.io\`）。`
+      : `**${total} curated first-party X showcases** of **Claude Opus 5.6** (**${gaCount} post-launch GA cases** — **${offCount} official \`@claudeai\` launch demos** + **${commGaCount} community GA builds**, 100% UTC posted \`>= 2026-12-21\` — plus **${preCount} pre-launch archive & Duet context cases** — **${preObsCount} pre-launch observations** + **${duetCtxCount} pre-launch Claude Duet context posts**; ${visualCount} visual cards on permanent \`cdn.beatapi.io\` R2 WebP + ${textCount} text-only index rows across 11 tracks covering Claude 3D Builds, Physics Simulation, Animation/SVG/Canvas/WebGPU, Frontend & UI Design, Agentic Coding, Complex Docs/Research/Data Viz, and Claude Duet). **\`claude-opus-5-6\`** (\`$1.40\` input / \`$0.07\` cached read / \`$7.00\` output per 1M tokens, **65% off** Anthropic \`$4.00/$20.00\`) and **\`claude-sonnet-5-6\`** (\`$0.70\` input / \`$0.07\` cached read / \`$3.50\` output, **65% off**) are **LIVE** on [BeatAPI Claude Opus 5.6 API](${URLS.opus56Api}) and [Claude Sonnet 5.6 API](${URLS.sonnet56Api}) via native Anthropic Messages (\`https://direct.beatapi.io\`).`,
     '',
     navLine,
     '',
@@ -313,7 +320,7 @@ function buildCatalogIndex() {
   const lines = [
     '# Full Claude Opus 5.6 Community Showcase Index (201 Cases)',
     '',
-    `Machine-readable JSON: [\`data/x-sightings.json\`](../data/x-sightings.json) · Status: \`LIVE on BeatAPI\` · [Claude Opus 5.6 API (65% Off)](${URLS.opus56Api}) · [Claude Sonnet 5.6 API (65% Off)](${URLS.sonnet56Api}) · [Back to Gallery](../README.md)`,
+    `Machine-readable JSON: [\`data/x-sightings.json\`](../data/x-sightings.json) · Status: \`LIVE on BeatAPI\` (97 post-launch GA: 15 official \`@claudeai\` + 82 community; 104 pre-launch archive & Duet context) · [Claude Opus 5.6 API (65% Off)](${URLS.opus56Api}) · [Claude Sonnet 5.6 API (65% Off)](${URLS.sonnet56Api}) · [Back to Gallery](../README.md)`,
     '',
     '| ID | Phase | Date | Track | Creator & X Post | Tech Stack | Details |',
     '| --- | --- | --- | --- | --- | --- | --- |',

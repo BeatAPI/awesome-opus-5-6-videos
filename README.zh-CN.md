@@ -6,7 +6,7 @@
 
 [English](./README.md) · **简体中文**
 
-精选 **201 条**全网一手 X 原作者分享的 **Claude Opus 5.6** 实测案例（前置 **102 条正式版 GA 案例**含 **16 条 `@claudeai` 官方演示** + 后置 **99 条发布前实测归档**；189 张永久 `cdn.beatapi.io` WebP 视觉卡 + 12 条纯文字索引，覆盖 11 个场景分类与 7 大官方核心卖点：Claude 3D 构建、物理模拟、动画解说/SVG/Canvas/WebGPU、前端界面与交互设计、Agentic Coding、复杂文档投研、Claude Duet）。**`claude-opus-5-6`**（`$1.40` 输入 / `$0.07` 缓存读 / `$7.00` 输出 per 1M tokens，较官价 `$4.00/$20.00` 立省 **65% OFF**）与 **`claude-sonnet-5-6`**（`$0.70` 输入 / `$0.07` 缓存读 / `$3.50` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 与 [Claude Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 正式 **LIVE**（原生 Anthropic Messages 协议，Base URL `https://direct.beatapi.io`）。
+精选 **201 条**全网一手 X 原作者分享的 **Claude Opus 5.6** 实测案例（**97 条发布后正式版 GA 案例**含 **15 条 `@claudeai` 官方演示** + **82 条社区正式版**，100% UTC 日期 `>= 2026-12-21`；+ **104 条发布前实测与 Duet 背景资料**，含 **99 条发布前观测** + **5 条发布前 Claude Duet 背景**；189 张永久 `cdn.beatapi.io` WebP 视觉卡 + 12 条纯文字索引，覆盖 11 个场景分类与 7 大核心方向：Claude 3D 构建、物理模拟、动画解说/SVG/Canvas/WebGPU、前端界面与交互设计、Agentic Coding、复杂文档投研、Claude Duet）。**`claude-opus-5-6`**（`$1.40` 输入 / `$0.07` 缓存读 / `$7.00` 输出 per 1M tokens，较官价 `$4.00/$20.00` 立省 **65% OFF**）与 **`claude-sonnet-5-6`**（`$0.70` 输入 / `$0.07` 缓存读 / `$3.50` 输出，立省 **65% OFF**）现已在 [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 与 [Claude Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) 正式 **LIVE**（原生 Anthropic Messages 协议，Base URL `https://direct.beatapi.io`）。
 
 [Claude Opus 5.6 API（已上线 · 立省 65%）](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Sonnet 5.6 API（已上线 · 立省 65%）](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [在线 Opus 5.6 交互画廊](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [Claude Messages API 文档](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [发布说明博客](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [实时透明定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [纯代码视频实战指南](https://beatapi.io/blog/how-to-make-videos-with-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [API Starter Kit](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP Server](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n 工作流](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6) · [YouTube 实战视频](https://www.youtube.com/watch?v=UwExuYZVuOM) · [播客 EP08](https://open.spotify.com/episode/1OjXVWVs8wOvpNYVQay7Dy) · [GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/claude-opus-5-6-api-preview-guide) · [完整 201 条索引表](./prompts/README.md)
 
@@ -1015,36 +1015,10 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/x-201.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-201-20a70b39ac2c.webp" alt="Claude Duet exits research preview across 150+..." width="100%"></a><br>
-<a href="./prompts/x-201.md"><strong>Claude Duet exits research preview across 150+...</strong></a><br>
-<a href="https://x.com/claudeai/status/2131090969177334183">@claudeai</a> · <a href="./prompts/x-201.md">详情</a><br>
-<sub>官方 · Claude Duet · 6.09M views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-202.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-202-26f53a1abf1c.webp" alt="Anthropic's Lydia Hallie explains how Claude Duet..." width="100%"></a><br>
-<a href="./prompts/x-202.md"><strong>Anthropic's Lydia Hallie explains how Claude Duet...</strong></a><br>
-<a href="https://x.com/lydiahallie/status/2131108642862854295">@lydiahallie</a> · <a href="./prompts/x-202.md">详情</a><br>
-<sub>GA · Claude Code · 529.3K views</sub>
-</td>
-<td width="33%" valign="top">
 <a href="./prompts/x-203.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-203-d54fd6c6d301.webp" alt="Claude Duet Lead announces Opus 5.6 &amp; Sonnet 5.6..." width="100%"></a><br>
 <a href="./prompts/x-203.md"><strong>Claude Duet Lead announces Opus 5.6 &amp; Sonnet 5.6...</strong></a><br>
 <a href="https://x.com/ahuja_karan/status/2135149391501467830">@ahuja_karan</a> · <a href="./prompts/x-203.md">详情</a><br>
 <sub>GA · Claude Duet · 10.5K views</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/x-204.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-204-269eaabd1b60.webp" alt="Production channel architecture lesson" width="100%"></a><br>
-<a href="./prompts/x-204.md"><strong>Production channel architecture lesson</strong></a><br>
-<a href="https://x.com/dani_avila7/status/2134708822023266670">@dani_avila7</a> · <a href="./prompts/x-204.md">详情</a><br>
-<sub>GA · Claude Duet · 47.2K views</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/x-205.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-205-4b67f2a3d05e.webp" alt="9-channel e-commerce operating system running daily..." width="100%"></a><br>
-<a href="./prompts/x-205.md"><strong>9-channel e-commerce operating system running daily...</strong></a><br>
-<a href="https://x.com/nischalsharma_/status/2127054647064162477">@nischalsharma_</a> · <a href="./prompts/x-205.md">详情</a><br>
-<sub>GA · Claude Duet · 78.4K views</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/x-206.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-206-a5f2ecf4aee3.webp" alt="How non-technical SMB owners run 12 restaurants and..." width="100%"></a><br>
@@ -1052,19 +1026,45 @@
 <a href="https://x.com/petergyang/status/2134816154845904897">@petergyang</a> · <a href="./prompts/x-206.md">详情</a><br>
 <sub>GA · Claude Duet · 9.7K views</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="./prompts/x-208.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-208-aaf85ab50e83.webp" alt="Spatial AR glasses prototype controlling Claude..." width="100%"></a><br>
 <a href="./prompts/x-208.md"><strong>Spatial AR glasses prototype controlling Claude...</strong></a><br>
 <a href="https://x.com/simonleon_xr/status/2135053343789609110">@simonleon_xr</a> · <a href="./prompts/x-208.md">详情</a><br>
 <sub>GA · Claude Duet · 2.8K views</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-201.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-201-20a70b39ac2c.webp" alt="Claude Duet exits research preview across 150+..." width="100%"></a><br>
+<a href="./prompts/x-201.md"><strong>Claude Duet exits research preview across 150+...</strong></a><br>
+<a href="https://x.com/claudeai/status/2131090969177334183">@claudeai</a> · <a href="./prompts/x-201.md">详情</a><br>
+<sub>Duet 背景 · Claude Duet · 6.09M views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-202.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-202-26f53a1abf1c.webp" alt="Anthropic's Lydia Hallie explains how Claude Duet..." width="100%"></a><br>
+<a href="./prompts/x-202.md"><strong>Anthropic's Lydia Hallie explains how Claude Duet...</strong></a><br>
+<a href="https://x.com/lydiahallie/status/2131108642862854295">@lydiahallie</a> · <a href="./prompts/x-202.md">详情</a><br>
+<sub>Duet 背景 · Claude Code · 529.3K views</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/x-204.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-204-269eaabd1b60.webp" alt="Production channel architecture lesson" width="100%"></a><br>
+<a href="./prompts/x-204.md"><strong>Production channel architecture lesson</strong></a><br>
+<a href="https://x.com/dani_avila7/status/2134708822023266670">@dani_avila7</a> · <a href="./prompts/x-204.md">详情</a><br>
+<sub>Duet 背景 · Claude Duet · 47.2K views</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/x-205.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-205-4b67f2a3d05e.webp" alt="9-channel e-commerce operating system running daily..." width="100%"></a><br>
+<a href="./prompts/x-205.md"><strong>9-channel e-commerce operating system running daily...</strong></a><br>
+<a href="https://x.com/nischalsharma_/status/2127054647064162477">@nischalsharma_</a> · <a href="./prompts/x-205.md">详情</a><br>
+<sub>Duet 背景 · Claude Duet · 78.4K views</sub>
+</td>
 <td width="33%" valign="top">
 <a href="./prompts/x-209.md"><img src="https://cdn.beatapi.io/prompt-gallery/claude-opus-5-6/x-209-6f8be279eaa7.webp" alt="Replacing 9-step inbox and calendar automations..." width="100%"></a><br>
 <a href="./prompts/x-209.md"><strong>Replacing 9-step inbox and calendar automations...</strong></a><br>
 <a href="https://x.com/Slonski_rt/status/2131104361128579219">@Slonski_rt</a> · <a href="./prompts/x-209.md">详情</a><br>
-<sub>GA · Claude Duet · 21.3K views</sub>
+<sub>Duet 背景 · Claude Duet · 21.3K views</sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>

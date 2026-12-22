@@ -2,6 +2,8 @@ import { access, readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
+const LAUNCH_DATE_UTC = '2026-12-21';
+
 const BLOCKLIST = [
   'fal.ai', 'kie.ai', 'replicate.com', 'openrouter', 'cometapi', 'evolink',
   'gptproto', 'seedrouter', 'apiyi', '4sapi', 'teamorouter', 'apimaster',
@@ -91,13 +93,39 @@ if (sightings.length !== 201) {
   console.error(`Expected 201 cases, got ${sightings.length}`);
   errors++;
 }
+
+// Date consistency guard: post-launch-ga MUST have posted_date >= 2026-12-21 UTC;
+// pre-launch-archive MUST have posted_date < 2026-12-21 UTC.
+for (const s of sightings) {
+  const phase = s.release_phase ?? s.releasePhase;
+  const date = s.posted_date ?? s.postedDate;
+  const role = s.source_role ?? s.sourceRole;
+  if (phase === 'post-launch-ga' && !(date >= LAUNCH_DATE_UTC)) {
+    console.error(`DATE VIOLATION: ${s.id} is post-launch-ga with posted_date=${date} < ${LAUNCH_DATE_UTC}`);
+    errors++;
+  }
+  if (role === 'opus-5-6-official' && (phase !== 'post-launch-ga' || !(date >= LAUNCH_DATE_UTC))) {
+    console.error(`OFFICIAL DEMO DATE/PHASE VIOLATION: ${s.id} phase=${phase} posted_date=${date}`);
+    errors++;
+  }
+  if (phase === 'pre-launch-archive' && !(date < LAUNCH_DATE_UTC)) {
+    console.error(`ARCHIVE DATE VIOLATION: ${s.id} is pre-launch-archive with posted_date=${date} >= ${LAUNCH_DATE_UTC}`);
+    errors++;
+  }
+}
+
 const gaCount = sightings.filter((s) => s.release_phase === 'post-launch-ga').length;
 const offCount = sightings.filter((s) => s.source_role === 'opus-5-6-official').length;
+const commGaCount = sightings.filter((s) => s.source_role === 'opus-5-6-ga').length;
 const preCount = sightings.filter((s) => s.release_phase === 'pre-launch-archive').length;
-if (gaCount !== 102 || offCount !== 16 || preCount !== 99) {
-  console.error(`Unexpected phase split: ga=${gaCount}, official=${offCount}, pre=${preCount}`);
+const duetCtxCount = sightings.filter((s) => s.source_role === 'duet-context').length;
+if (gaCount !== 97 || offCount !== 15 || commGaCount !== 82 || preCount !== 104 || duetCtxCount !== 5) {
+  console.error(
+    `Unexpected phase split: ga=${gaCount} (official=${offCount}, community=${commGaCount}), pre=${preCount} (duet_ctx=${duetCtxCount})`
+  );
   errors++;
 }
+
 const visualItems = sightings.filter((s) => Boolean(s.media_preview_url));
 const textItems = sightings.filter((s) => !s.media_preview_url);
 if (visualItems.length !== 189 || textItems.length !== 12) {
@@ -121,5 +149,5 @@ if (promptFiles.length !== 201) {
 }
 if (errors > 0) process.exit(1);
 console.log(
-  `VALIDATE PASS: ${files.length} files, ${sightings.length} Opus 5.6 cases (${gaCount} GA incl. ${offCount} @claudeai official + ${preCount} archive; ${visualItems.length} R2 WebP + ${textItems.length} text; ${categories.size} categories), 0 blocklist/stale hits.`
+  `VALIDATE PASS: ${files.length} files, ${sightings.length} Opus 5.6 cases (${gaCount} GA [${offCount} @claudeai official + ${commGaCount} community, all >= ${LAUNCH_DATE_UTC}] + ${preCount} pre-launch [${preCount - duetCtxCount} archive + ${duetCtxCount} Duet context]; ${visualItems.length} R2 WebP + ${textItems.length} text; ${categories.size} categories), 0 blocklist/stale/date hits.`
 );

@@ -71,7 +71,7 @@ function readme(zh) {
   }
   table.push('</table>');lines.push(table.join('\n'));
  }
- return lines.concat(cta(zh), '[Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://docs.beatapi.io/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')', siblings).join('\n\n')+'\n';
+ return lines.concat(cta(zh), '[Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://beatapi.io/docs/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')', siblings).join('\n\n')+'\n';
 }
 async function emit(file,body) {
  const dest=new URL(file,root);

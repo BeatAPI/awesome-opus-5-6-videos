@@ -406,6 +406,6 @@
 
 [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
-[Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用文档](https://docs.beatapi.io/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [价格](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [发布说明](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
+[Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [调用文档](https://beatapi.io/docs/api-reference/text-api/claude-messages?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [价格](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos) · [发布说明](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos)
 
 [API starter](https://github.com/BeatAPI/claude-opus-5-6-api) · [MCP](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)

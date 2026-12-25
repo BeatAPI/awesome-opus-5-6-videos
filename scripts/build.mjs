@@ -4,7 +4,7 @@ const root = new URL('../', import.meta.url);
 const pack = JSON.parse(await readFile(new URL('data/x-sightings.json',root), 'utf8'));
 const cases = pack.sightings;
 const check = process.argv.includes('--check');
-const campaign = '?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos';
+const campaign = '?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos';
 const site = 'https://beatapi.io';
 const path = '/claude-opus-5-6-prompts';
 const api = site + '/claude-opus-5-6-api' + campaign;

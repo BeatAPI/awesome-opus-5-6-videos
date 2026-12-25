@@ -1,8 +1,8 @@
-<p align="center"><a href="https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
+<p align="center"><a href="https://beatapi.io/claude-opus-5-6-api?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
 
 # Claude Opus 5.6 Prompts & API Gallery — 201 Verified Official & Community Showcases (BeatAPI)
 
-[Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
+[Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 
 **200+ projects** · 201 in this repository (9 official, 192 community). **23 verbatim prompts** from the creators. We verified 22 online and one from a saved copy of the original post. Click a preview for the project and its original X post. We checked attribution and did not rerun the projects.
 
@@ -404,7 +404,7 @@ Opus 5.6 costs **$1.40 input / $7.00 output per million tokens** on BeatAPI, 65%
 </tr>
 </table>
 
-[Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
+[Try the Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Explore the gallery](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 
 [Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Messages docs](https://beatapi.io/docs/api-reference/text-api/claude-messages?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [Release guide](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 

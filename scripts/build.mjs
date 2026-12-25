@@ -42,13 +42,16 @@ for (const [idx, file] of ['README.md','README.zh-CN.md'].entries()) {
 function cta(zh) {
  return zh ? '[浏览全部作品]('+gallery+') · [调用 Claude Opus 5.6 API]('+api+')' : '[Explore the gallery]('+gallery+') · [Try the Claude Opus 5.6 API]('+api+')';
 }
+function mainCta(zh) {
+ return zh ? '[调用 Claude Opus 5.6 API]('+api+') · [浏览全部作品]('+gallery+')' : '[Try the Claude Opus 5.6 API]('+api+') · [Explore the gallery]('+gallery+')';
+}
 function readme(zh) {
  const text=(en,cn)=>zh?cn:en;
  const n=cases.length;
  const lines=[
- '<p align="center"><a href="'+esc(gallery)+'"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>',
+ '<p align="center"><a href="'+esc(api)+'"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>',
  frozen[Number(zh)],
- cta(zh),
+ mainCta(zh),
  text('**200+ projects** · '+n+' in this repository ('+official+' official, '+(n-official)+' community). **'+promptCount+' verbatim prompts** from the creators. We verified 22 online and one from a saved copy of the original post. Click a preview for the project and its original X post. We checked attribution and did not rerun the projects.', '**200+ 件作品** · 本仓库现收录 '+n+' 件（官方 '+official+' 件，社区 '+(n-official)+' 件），其中 **'+promptCount+' 件附作者公开的提示词原文**。其中 22 段在核查时可在线核对，1 段仅能核对原帖存档。点击预览图查看详情和 X 原帖。已核对出处与作者，未复跑项目。'),
  text('**Copy a prompt**','**直接查看原文**')+' · '+prompts.map(c=>'['+text(c.shortTitle,c.shortTitleZh)+(c.id==='x-286'?text(' (saved copy)','（存档）'):'')+'](./prompts/'+c.id+'.md#original-prompt--原提示词)').join(' · '),
  text('Other sources · [Four prompt images](./prompts/x-622.md) · [Multi-turn video with photos](./prompts/x-652.md)', '其他来源 · [四图提示词](./prompts/x-622.md) · [含照片的多轮对话视频](./prompts/x-652.md)'),
@@ -71,7 +74,7 @@ function readme(zh) {
   }
   table.push('</table>');lines.push(table.join('\n'));
  }
- return lines.concat(cta(zh), '[Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://beatapi.io/docs/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')', siblings).join('\n\n')+'\n';
+ return lines.concat(mainCta(zh), '[Sonnet 5.6 API]('+site+'/claude-sonnet-5-6-api'+campaign+') · ['+text('Messages docs','调用文档')+'](https://beatapi.io/docs/api-reference/text-api/claude-messages'+campaign+') · ['+text('Pricing','价格')+']('+site+'/pricing'+campaign+') · ['+text('Release guide','发布说明')+']('+site+'/blog/claude-opus-5-6-release-date'+campaign+')', siblings).join('\n\n')+'\n';
 }
 async function emit(file,body) {
  const dest=new URL(file,root);

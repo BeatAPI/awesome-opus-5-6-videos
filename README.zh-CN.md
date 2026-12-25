@@ -1,8 +1,8 @@
-<p align="center"><a href="https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
+<p align="center"><a href="https://beatapi.io/claude-opus-5-6-api?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-opus-5-6-videos"><img src="./assets/readme-hero.webp" width="100%" alt="Claude Opus 5.6 · BeatAPI" /></a></p>
 
 # Claude Opus 5.6 提示词与 API 画廊 — 201 个已核实来源的官方与社区作品（BeatAPI）
 
-[浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
+[调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 
 **200+ 件作品** · 本仓库现收录 201 件（官方 9 件，社区 192 件），其中 **23 件附作者公开的提示词原文**。其中 22 段在核查时可在线核对，1 段仅能核对原帖存档。点击预览图查看详情和 X 原帖。已核对出处与作者，未复跑项目。
 
@@ -404,7 +404,7 @@
 </tr>
 </table>
 
-[浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
+[调用 Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [浏览全部作品](https://beatapi.io/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 
 [Sonnet 5.6 API](https://beatapi.io/claude-sonnet-5-6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [调用文档](https://beatapi.io/docs/api-reference/text-api/claude-messages?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [价格](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos) · [发布说明](https://beatapi.io/blog/claude-opus-5-6-release-date?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos)
 

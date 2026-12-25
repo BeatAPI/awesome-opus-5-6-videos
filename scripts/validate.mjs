@@ -118,16 +118,16 @@ for(const lang of ['README.md','README.zh-CN.md']) {
   for(const repo of ['claude-opus-5-6-api','claude-opus-5-6-mcp','n8n-nodes-claude-opus-5-6'])
    assert(part.includes('(https://github.com/BeatAPI/'+repo+')'), lang+' missing '+repo);
   for(const path of ['api','prompts'])
-   assert(part.includes('https://beatapi.io/claude-opus-5-6-'+path+'?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'));
+   assert(part.includes('https://beatapi.io/claude-opus-5-6-'+path+'?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos'));
  }
  const locales = sections[0].split('\n').find(line => line.includes('[中文画廊]'));
  assert(locales, lang+' missing gallery navigation');
  for (const [prefix, label] of [['', 'English gallery'], ['/zh', '中文画廊'], ['/ja', '日本語の作例集'], ['/ko', '한국어 갤러리']]) {
-  const url = 'https://beatapi.io'+prefix+'/claude-opus-5-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos';
+  const url = 'https://beatapi.io'+prefix+'/claude-opus-5-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos';
   assert(locales.includes('['+label+']('+url+')'), lang+' missing '+label);
  }
  for(const url of s.match(/https:\/\/(?:docs\.)?beatapi\.io\/[^")]+/g))
-  assert(url.replaceAll('&amp;','&').endsWith('?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-6-videos'),url);
+  assert(url.replaceAll('&amp;','&').endsWith('?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-6-videos'),url);
  assert.equal(s.match(/<td /g).length,rows.length);
  assert(!/duet|archive|stealth|opus-5-5|reddit|openrouter/i.test(s));
  for(const c of rows) assert(s.includes(c.thumbnail)&&s.includes('./prompts/'+c.id+'.md'));
